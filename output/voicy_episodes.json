@@ -1,43 +1,13 @@
 [
   {
-    "id": "6620298",
-    "title": "雑談回・Netflixの刺激的ではない作品",
-    "date": "2025-04-27 06:30:45",
-    "date_iso": "2025-04-26T21:30:45.132028+00:00",
+    "id": "7934824",
+    "title": "【パジしょご#35】Fableと過ごした極上AI体験の3日間と7/9横浜イベント開催など【中編】",
+    "date": "2026-06-23 06:31:04",
+    "date_iso": "2026-06-22T21:31:04.932086+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "7分前",
+    "original_date_text": "【パジしょご#35】Fableと過ごした極上AI体験の3日間と7/9横浜イベント開催など【中編】\n30分・7分前・ 2再生",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6620298"
-  },
-  {
-    "id": "6618296",
-    "title": "AI化される社会でまだ残っている雑務",
-    "date": "2025-04-14 06:30:59",
-    "date_iso": "2025-04-13T21:30:59.591365+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "7分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6618296"
-  },
-  {
-    "id": "6597287",
-    "title": "AI雑感",
-    "date": "2025-04-20 06:31:01",
-    "date_iso": "2025-04-19T21:31:01.129741+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "7分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6597287"
-  },
-  {
-    "id": "6655488",
-    "title": "AIエージェントが他のAIエージェントを動かす時代",
-    "date": "2025-04-28 06:30:48",
-    "date_iso": "2025-04-27T21:30:48.635996+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "7分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6655488"
+    "url": "https://voicy.jp/channel/2834/7934824"
   },
   {
     "id": "6750787",
@@ -50,204 +20,44 @@
     "url": "https://voicy.jp/channel/2834/6750787"
   },
   {
-    "id": "7934824",
-    "title": "【パジしょご#35】Fableと過ごした極上AI体験の3日間と7/9横浜イベント開催など【中編】",
-    "date": "2026-06-23 06:31:04",
-    "date_iso": "2026-06-22T21:31:04.932086+00:00",
+    "id": "6655488",
+    "title": "AIエージェントが他のAIエージェントを動かす時代",
+    "date": "2025-04-28 06:30:48",
+    "date_iso": "2025-04-27T21:30:48.635996+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#35】Fableと過ごした極上AI体験の3日間と7/9横浜イベント開催など【中編】\n30分・7分前・ 2再生",
+    "original_date_text": "7分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/7934824"
+    "url": "https://voicy.jp/channel/2834/6655488"
   },
   {
-    "id": "6702605",
-    "title": "AI時代とベーシックインカム",
-    "date": "2025-05-19 06:30:38",
-    "date_iso": "2025-05-18T21:30:38.945735+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "8分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6702605"
-  },
-  {
-    "id": "6616993",
-    "title": "ブロックチェーンでアニメ製作委員会をアップデートする意義",
-    "date": "2025-05-18 06:30:53",
-    "date_iso": "2025-05-17T21:30:53.165309+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "8分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6616993"
-  },
-  {
-    "id": "6697419",
-    "title": "AI時代の異常な加速",
-    "date": "2025-05-12 06:30:21",
-    "date_iso": "2025-05-11T21:30:21.564466+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "8分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6697419"
-  },
-  {
-    "id": "6625790",
-    "title": "AIクローン時代が近づいている",
-    "date": "2025-04-21 06:31:07",
-    "date_iso": "2025-04-20T21:31:07.254758+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "8分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6625790"
-  },
-  {
-    "id": "6636297",
-    "title": "AIヤバい、o3は何かを超えてきている件",
-    "date": "2025-04-19 06:30:56",
-    "date_iso": "2025-04-18T21:30:56.178876+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "8分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6636297"
-  },
-  {
-    "id": "6561796",
-    "title": "AIエージェントの未来",
-    "date": "2025-04-13 06:30:46",
-    "date_iso": "2025-04-12T21:30:46.743490+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "8分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6561796"
-  },
-  {
-    "id": "6589499",
-    "title": "NFTはここまで簡単に購入できる",
-    "date": "2025-04-07 06:30:52",
-    "date_iso": "2025-04-06T21:30:52.745076+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "8分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6589499"
-  },
-  {
-    "id": "6513786",
+    "id": "6597287",
     "title": "AI雑感",
-    "date": "2025-04-06 06:30:05",
-    "date_iso": "2025-04-05T21:30:05.054645+00:00",
+    "date": "2025-04-20 06:31:01",
+    "date_iso": "2025-04-19T21:31:01.129741+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "8分前",
+    "original_date_text": "7分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6513786"
+    "url": "https://voicy.jp/channel/2834/6597287"
   },
   {
-    "id": "6556324",
-    "title": "AI自動開発「バイブコーティング」の実践",
-    "date": "2025-04-04 06:30:59",
-    "date_iso": "2025-04-03T21:30:59.034434+00:00",
+    "id": "6618296",
+    "title": "AI化される社会でまだ残っている雑務",
+    "date": "2025-04-14 06:30:59",
+    "date_iso": "2025-04-13T21:30:59.591365+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "8分前",
+    "original_date_text": "7分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6556324"
+    "url": "https://voicy.jp/channel/2834/6618296"
   },
   {
-    "id": "6594290",
-    "title": "『メタバース麻雀』二連覇",
-    "date": "2025-04-05 06:30:39",
-    "date_iso": "2025-04-04T21:30:39.861389+00:00",
+    "id": "6620298",
+    "title": "雑談回・Netflixの刺激的ではない作品",
+    "date": "2025-04-27 06:30:45",
+    "date_iso": "2025-04-26T21:30:45.132028+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "8分前",
+    "original_date_text": "7分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6594290"
-  },
-  {
-    "id": "6568290",
-    "title": "AI時代とブロックチェーン",
-    "date": "2025-04-10 06:30:10",
-    "date_iso": "2025-04-09T21:30:10.904960+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "8分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6568290"
-  },
-  {
-    "id": "6591283",
-    "title": "AI自動開発でTikTok向けショート動画を編集しようとした話",
-    "date": "2025-04-12 06:30:46",
-    "date_iso": "2025-04-11T21:30:46.472830+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "8分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6591283"
-  },
-  {
-    "id": "6673793",
-    "title": "AI談義90分、GWのお供にどうぞ",
-    "date": "2025-05-02 06:30:58",
-    "date_iso": "2025-05-01T21:30:58.930890+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "8分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6673793"
-  },
-  {
-    "id": "6639433",
-    "title": "雑談回",
-    "date": "2025-05-04 06:30:17",
-    "date_iso": "2025-05-03T21:30:17.760705+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "8分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6639433"
-  },
-  {
-    "id": "6670060",
-    "title": "雑談回",
-    "date": "2025-05-11 06:30:30",
-    "date_iso": "2025-05-10T21:30:30.472828+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "8分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6670060"
-  },
-  {
-    "id": "6694786",
-    "title": "AIクローン時代は近い",
-    "date": "2025-05-15 06:30:38",
-    "date_iso": "2025-05-14T21:30:38.596743+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "8分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6694786"
-  },
-  {
-    "id": "6696611",
-    "title": "AIに奪われない意外性スキルを磨く方法（AIによる実験的配信）",
-    "date": "2025-05-25 06:30:47",
-    "date_iso": "2025-05-24T21:30:47.552744+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "8分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6696611"
-  },
-  {
-    "id": "6743336",
-    "title": "AI覇権争い、Claude4も凄い",
-    "date": "2025-05-26 06:31:03",
-    "date_iso": "2025-05-25T21:31:03.130900+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "8分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6743336"
-  },
-  {
-    "id": "6989208",
-    "title": "雑談回・舌戦",
-    "date": "2025-08-24 06:30:20",
-    "date_iso": "2025-08-23T21:30:20.377716+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "8分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6989208"
+    "url": "https://voicy.jp/channel/2834/6620298"
   },
   {
     "id": "7021789",
@@ -260,224 +70,194 @@
     "url": "https://voicy.jp/channel/2834/7021789"
   },
   {
-    "id": "6962790",
-    "title": "雑談回・AI時代",
-    "date": "2025-08-23 06:30:45",
-    "date_iso": "2025-08-22T21:30:45.018485+00:00",
+    "id": "6989208",
+    "title": "雑談回・舌戦",
+    "date": "2025-08-24 06:30:20",
+    "date_iso": "2025-08-23T21:30:20.377716+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "9分前",
+    "original_date_text": "8分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6962790"
+    "url": "https://voicy.jp/channel/2834/6989208"
   },
   {
-    "id": "6965783",
-    "title": "『Shibuya_Zensen』とAIフル活用（事前登録受付中）",
-    "date": "2025-08-17 06:30:54",
-    "date_iso": "2025-08-16T21:30:54.196045+00:00",
+    "id": "6743336",
+    "title": "AI覇権争い、Claude4も凄い",
+    "date": "2025-05-26 06:31:03",
+    "date_iso": "2025-05-25T21:31:03.130900+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "9分前",
+    "original_date_text": "8分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6965783"
+    "url": "https://voicy.jp/channel/2834/6743336"
   },
   {
-    "id": "6767641",
-    "title": "AI時代のラジオアプリをバイブコーディングで開発中",
-    "date": "2025-06-09 06:30:07",
-    "date_iso": "2025-06-08T21:30:07.656079+00:00",
+    "id": "6696611",
+    "title": "AIに奪われない意外性スキルを磨く方法（AIによる実験的配信）",
+    "date": "2025-05-25 06:30:47",
+    "date_iso": "2025-05-24T21:30:47.552744+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "9分前",
+    "original_date_text": "8分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6767641"
+    "url": "https://voicy.jp/channel/2834/6696611"
   },
   {
-    "id": "6711003",
+    "id": "6694786",
+    "title": "AIクローン時代は近い",
+    "date": "2025-05-15 06:30:38",
+    "date_iso": "2025-05-14T21:30:38.596743+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "8分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6694786"
+  },
+  {
+    "id": "6670060",
+    "title": "雑談回",
+    "date": "2025-05-11 06:30:30",
+    "date_iso": "2025-05-10T21:30:30.472828+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "8分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6670060"
+  },
+  {
+    "id": "6639433",
+    "title": "雑談回",
+    "date": "2025-05-04 06:30:17",
+    "date_iso": "2025-05-03T21:30:17.760705+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "8分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6639433"
+  },
+  {
+    "id": "6673793",
+    "title": "AI談義90分、GWのお供にどうぞ",
+    "date": "2025-05-02 06:30:58",
+    "date_iso": "2025-05-01T21:30:58.930890+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "8分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6673793"
+  },
+  {
+    "id": "6591283",
+    "title": "AI自動開発でTikTok向けショート動画を編集しようとした話",
+    "date": "2025-04-12 06:30:46",
+    "date_iso": "2025-04-11T21:30:46.472830+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "8分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6591283"
+  },
+  {
+    "id": "6568290",
+    "title": "AI時代とブロックチェーン",
+    "date": "2025-04-10 06:30:10",
+    "date_iso": "2025-04-09T21:30:10.904960+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "8分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6568290"
+  },
+  {
+    "id": "6594290",
+    "title": "『メタバース麻雀』二連覇",
+    "date": "2025-04-05 06:30:39",
+    "date_iso": "2025-04-04T21:30:39.861389+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "8分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6594290"
+  },
+  {
+    "id": "6556324",
+    "title": "AI自動開発「バイブコーティング」の実践",
+    "date": "2025-04-04 06:30:59",
+    "date_iso": "2025-04-03T21:30:59.034434+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "8分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6556324"
+  },
+  {
+    "id": "6513786",
     "title": "AI雑感",
-    "date": "2025-06-08 06:30:45",
-    "date_iso": "2025-06-07T21:30:45.056297+00:00",
+    "date": "2025-04-06 06:30:05",
+    "date_iso": "2025-04-05T21:30:05.054645+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "9分前",
+    "original_date_text": "8分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6711003"
+    "url": "https://voicy.jp/channel/2834/6513786"
   },
   {
-    "id": "6735801",
-    "title": "AI談義",
-    "date": "2025-05-31 06:30:40",
-    "date_iso": "2025-05-30T21:30:40.882198+00:00",
+    "id": "6589499",
+    "title": "NFTはここまで簡単に購入できる",
+    "date": "2025-04-07 06:30:52",
+    "date_iso": "2025-04-06T21:30:52.745076+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "9分前",
+    "original_date_text": "8分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6735801"
+    "url": "https://voicy.jp/channel/2834/6589499"
   },
   {
-    "id": "6715797",
-    "title": "雑談回・Netflix「ブリジャートン家」が凄い",
-    "date": "2025-05-24 06:30:53",
-    "date_iso": "2025-05-23T21:30:53.050250+00:00",
+    "id": "6561796",
+    "title": "AIエージェントの未来",
+    "date": "2025-04-13 06:30:46",
+    "date_iso": "2025-04-12T21:30:46.743490+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "9分前",
+    "original_date_text": "8分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6715797"
+    "url": "https://voicy.jp/channel/2834/6561796"
   },
   {
-    "id": "6699788",
-    "title": "Gemini 2.5 proがヤバい",
-    "date": "2025-05-10 06:30:46",
-    "date_iso": "2025-05-09T21:30:46.932835+00:00",
+    "id": "6636297",
+    "title": "AIヤバい、o3は何かを超えてきている件",
+    "date": "2025-04-19 06:30:56",
+    "date_iso": "2025-04-18T21:30:56.178876+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "9分前",
+    "original_date_text": "8分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6699788"
+    "url": "https://voicy.jp/channel/2834/6636297"
   },
   {
-    "id": "6667278",
-    "title": "ChatGPT o3のヤバさ",
-    "date": "2025-05-08 06:30:51",
-    "date_iso": "2025-05-07T21:30:51.828138+00:00",
+    "id": "6625790",
+    "title": "AIクローン時代が近づいている",
+    "date": "2025-04-21 06:31:07",
+    "date_iso": "2025-04-20T21:31:07.254758+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "9分前",
+    "original_date_text": "8分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6667278"
+    "url": "https://voicy.jp/channel/2834/6625790"
   },
   {
-    "id": "6639552",
-    "title": "AGI社会における再分配とブロックチェーン",
-    "date": "2025-04-30 06:30:54",
-    "date_iso": "2025-04-29T21:30:54.196760+00:00",
+    "id": "6697419",
+    "title": "AI時代の異常な加速",
+    "date": "2025-05-12 06:30:21",
+    "date_iso": "2025-05-11T21:30:21.564466+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "9分前",
+    "original_date_text": "8分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6639552"
+    "url": "https://voicy.jp/channel/2834/6697419"
   },
   {
-    "id": "6589761",
-    "title": "AIヤバい、今度はプレゼン資料デザインも",
-    "date": "2025-04-23 06:30:25",
-    "date_iso": "2025-04-22T21:30:25.519459+00:00",
+    "id": "6616993",
+    "title": "ブロックチェーンでアニメ製作委員会をアップデートする意義",
+    "date": "2025-05-18 06:30:53",
+    "date_iso": "2025-05-17T21:30:53.165309+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "9分前",
+    "original_date_text": "8分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6589761"
+    "url": "https://voicy.jp/channel/2834/6616993"
   },
   {
-    "id": "6603219",
-    "title": "投機性のないNFTに魅力はあるのか",
-    "date": "2025-04-15 06:30:22",
-    "date_iso": "2025-04-14T21:30:22.531271+00:00",
+    "id": "6702605",
+    "title": "AI時代とベーシックインカム",
+    "date": "2025-05-19 06:30:38",
+    "date_iso": "2025-05-18T21:30:38.945735+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "9分前",
+    "original_date_text": "8分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6603219"
-  },
-  {
-    "id": "6412787",
-    "title": "NFTの未来",
-    "date": "2025-04-11 06:30:17",
-    "date_iso": "2025-04-10T21:30:17.293566+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "9分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6412787"
-  },
-  {
-    "id": "6603783",
-    "title": "景気後退とAI化社会が同時進行中",
-    "date": "2025-04-09 06:30:59",
-    "date_iso": "2025-04-08T21:30:59.615812+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "9分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6603783"
-  },
-  {
-    "id": "6584288",
-    "title": "AIバイブ・コーティングによってプロダクトのカンブリア爆発が起こる",
-    "date": "2025-04-16 06:30:28",
-    "date_iso": "2025-04-15T21:30:28.776204+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "9分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6584288"
-  },
-  {
-    "id": "6614300",
-    "title": "AGIのいる世界線",
-    "date": "2025-04-18 06:30:39",
-    "date_iso": "2025-04-17T21:30:39.009609+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "9分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6614300"
-  },
-  {
-    "id": "6655834",
-    "title": "AIとブレストの実際",
-    "date": "2025-04-29 06:30:39",
-    "date_iso": "2025-04-28T21:30:39.206171+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "9分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6655834"
-  },
-  {
-    "id": "6680289",
-    "title": "AIアバターはここまで来ている",
-    "date": "2025-05-05 06:30:40",
-    "date_iso": "2025-05-04T21:30:40.279800+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "9分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6680289"
-  },
-  {
-    "id": "6508528",
-    "title": "雑談回",
-    "date": "2025-05-17 06:30:45",
-    "date_iso": "2025-05-16T21:30:45.556244+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "9分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6508528"
-  },
-  {
-    "id": "6721788",
-    "title": "雑談回",
-    "date": "2025-06-01 06:30:33",
-    "date_iso": "2025-05-31T21:30:33.929122+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "9分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6721788"
-  },
-  {
-    "id": "6754289",
-    "title": "AI時代の視聴者の目と耳の奪い合い",
-    "date": "2025-06-02 06:30:37",
-    "date_iso": "2025-06-01T21:30:37.977215+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "9分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6754289"
-  },
-  {
-    "id": "6744789",
-    "title": "AIはどんどん易しくなる",
-    "date": "2025-06-04 06:30:58",
-    "date_iso": "2025-06-03T21:30:58.132273+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "9分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6744789"
-  },
-  {
-    "id": "7000283",
-    "title": "本日17時、『Shibuya_Zensen』NFT販売",
-    "date": "2025-08-20 06:31:02",
-    "date_iso": "2025-08-19T21:31:02.994362+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "9分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/7000283"
+    "url": "https://voicy.jp/channel/2834/6702605"
   },
   {
     "id": "6974946",
@@ -490,364 +270,224 @@
     "url": "https://voicy.jp/channel/2834/6974946"
   },
   {
-    "id": "7002756",
-    "title": "祝『Shibuya_Zensen』完売",
-    "date": "2025-08-21 06:30:37",
-    "date_iso": "2025-08-20T21:30:37.094994+00:00",
+    "id": "7000283",
+    "title": "本日17時、『Shibuya_Zensen』NFT販売",
+    "date": "2025-08-20 06:31:02",
+    "date_iso": "2025-08-19T21:31:02.994362+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
+    "original_date_text": "9分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/7002756"
+    "url": "https://voicy.jp/channel/2834/7000283"
   },
   {
-    "id": "6987286",
-    "title": "『Shibuya_Zensen』に込める新しいNFTの姿",
-    "date": "2025-08-19 06:30:19",
-    "date_iso": "2025-08-18T21:30:19.300765+00:00",
+    "id": "6744789",
+    "title": "AIはどんどん易しくなる",
+    "date": "2025-06-04 06:30:58",
+    "date_iso": "2025-06-03T21:30:58.132273+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
+    "original_date_text": "9分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6987286"
+    "url": "https://voicy.jp/channel/2834/6744789"
   },
   {
-    "id": "6972809",
-    "title": "『Shibuya_Zensen』のAIフル活用漫画制作をAI企業CEOに語ってもらいました",
-    "date": "2025-08-18 06:30:55",
-    "date_iso": "2025-08-17T21:30:55.623718+00:00",
+    "id": "6754289",
+    "title": "AI時代の視聴者の目と耳の奪い合い",
+    "date": "2025-06-02 06:30:37",
+    "date_iso": "2025-06-01T21:30:37.977215+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
+    "original_date_text": "9分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6972809"
+    "url": "https://voicy.jp/channel/2834/6754289"
   },
   {
-    "id": "6958794",
+    "id": "6721788",
+    "title": "雑談回",
+    "date": "2025-06-01 06:30:33",
+    "date_iso": "2025-05-31T21:30:33.929122+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "9分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6721788"
+  },
+  {
+    "id": "6508528",
+    "title": "雑談回",
+    "date": "2025-05-17 06:30:45",
+    "date_iso": "2025-05-16T21:30:45.556244+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "9分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6508528"
+  },
+  {
+    "id": "6680289",
+    "title": "AIアバターはここまで来ている",
+    "date": "2025-05-05 06:30:40",
+    "date_iso": "2025-05-04T21:30:40.279800+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "9分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6680289"
+  },
+  {
+    "id": "6655834",
+    "title": "AIとブレストの実際",
+    "date": "2025-04-29 06:30:39",
+    "date_iso": "2025-04-28T21:30:39.206171+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "9分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6655834"
+  },
+  {
+    "id": "6614300",
+    "title": "AGIのいる世界線",
+    "date": "2025-04-18 06:30:39",
+    "date_iso": "2025-04-17T21:30:39.009609+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "9分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6614300"
+  },
+  {
+    "id": "6584288",
+    "title": "AIバイブ・コーティングによってプロダクトのカンブリア爆発が起こる",
+    "date": "2025-04-16 06:30:28",
+    "date_iso": "2025-04-15T21:30:28.776204+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "9分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6584288"
+  },
+  {
+    "id": "6603783",
+    "title": "景気後退とAI化社会が同時進行中",
+    "date": "2025-04-09 06:30:59",
+    "date_iso": "2025-04-08T21:30:59.615812+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "9分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6603783"
+  },
+  {
+    "id": "6412787",
+    "title": "NFTの未来",
+    "date": "2025-04-11 06:30:17",
+    "date_iso": "2025-04-10T21:30:17.293566+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "9分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6412787"
+  },
+  {
+    "id": "6603219",
+    "title": "投機性のないNFTに魅力はあるのか",
+    "date": "2025-04-15 06:30:22",
+    "date_iso": "2025-04-14T21:30:22.531271+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "9分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6603219"
+  },
+  {
+    "id": "6589761",
+    "title": "AIヤバい、今度はプレゼン資料デザインも",
+    "date": "2025-04-23 06:30:25",
+    "date_iso": "2025-04-22T21:30:25.519459+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "9分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6589761"
+  },
+  {
+    "id": "6639552",
+    "title": "AGI社会における再分配とブロックチェーン",
+    "date": "2025-04-30 06:30:54",
+    "date_iso": "2025-04-29T21:30:54.196760+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "9分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6639552"
+  },
+  {
+    "id": "6667278",
+    "title": "ChatGPT o3のヤバさ",
+    "date": "2025-05-08 06:30:51",
+    "date_iso": "2025-05-07T21:30:51.828138+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "9分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6667278"
+  },
+  {
+    "id": "6699788",
+    "title": "Gemini 2.5 proがヤバい",
+    "date": "2025-05-10 06:30:46",
+    "date_iso": "2025-05-09T21:30:46.932835+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "9分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6699788"
+  },
+  {
+    "id": "6715797",
+    "title": "雑談回・Netflix「ブリジャートン家」が凄い",
+    "date": "2025-05-24 06:30:53",
+    "date_iso": "2025-05-23T21:30:53.050250+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "9分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6715797"
+  },
+  {
+    "id": "6735801",
+    "title": "AI談義",
+    "date": "2025-05-31 06:30:40",
+    "date_iso": "2025-05-30T21:30:40.882198+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "9分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6735801"
+  },
+  {
+    "id": "6711003",
+    "title": "AI雑感",
+    "date": "2025-06-08 06:30:45",
+    "date_iso": "2025-06-07T21:30:45.056297+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "9分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6711003"
+  },
+  {
+    "id": "6767641",
+    "title": "AI時代のラジオアプリをバイブコーディングで開発中",
+    "date": "2025-06-09 06:30:07",
+    "date_iso": "2025-06-08T21:30:07.656079+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "9分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6767641"
+  },
+  {
+    "id": "6965783",
     "title": "『Shibuya_Zensen』とAIフル活用（事前登録受付中）",
-    "date": "2025-08-16 06:30:16",
-    "date_iso": "2025-08-15T21:30:16.686101+00:00",
+    "date": "2025-08-17 06:30:54",
+    "date_iso": "2025-08-16T21:30:54.196045+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
+    "original_date_text": "9分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6958794"
+    "url": "https://voicy.jp/channel/2834/6965783"
   },
   {
-    "id": "6863688",
-    "title": "【前編】AIバイブコーティング対談：スペシャルゲスト・コムギ氏",
-    "date": "2025-07-07 06:30:36",
-    "date_iso": "2025-07-06T21:30:36.173474+00:00",
+    "id": "6962790",
+    "title": "雑談回・AI時代",
+    "date": "2025-08-23 06:30:45",
+    "date_iso": "2025-08-22T21:30:45.018485+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
+    "original_date_text": "9分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6863688"
-  },
-  {
-    "id": "6831413",
-    "title": "雑談回・VoicyとSpotify",
-    "date": "2025-07-06 06:30:32",
-    "date_iso": "2025-07-05T21:30:32.341767+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6831413"
-  },
-  {
-    "id": "6831646",
-    "title": "AI＆スタートアップ談義スペシャルコラボ沼崎氏",
-    "date": "2025-06-30 06:30:31",
-    "date_iso": "2025-06-29T21:30:31.188519+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6831646"
-  },
-  {
-    "id": "6799918",
-    "title": "AI開発バイブコーディングはどこまで発展するのか",
-    "date": "2025-06-23 06:30:46",
-    "date_iso": "2025-06-22T21:30:46.932314+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6799918"
-  },
-  {
-    "id": "6787800",
-    "title": "音声配信SNS『Mugen♾️Radio』を作ってます",
-    "date": "2025-06-22 06:30:31",
-    "date_iso": "2025-06-21T21:30:31.458306+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6787800"
-  },
-  {
-    "id": "6681050",
-    "title": "雑談回",
-    "date": "2025-06-21 06:30:39",
-    "date_iso": "2025-06-20T21:30:39.615304+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6681050"
-  },
-  {
-    "id": "6807289",
-    "title": "AIバイブコーディングで実装できたこと",
-    "date": "2025-06-16 06:30:49",
-    "date_iso": "2025-06-15T21:30:49.125590+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6807289"
-  },
-  {
-    "id": "6659801",
-    "title": "雑談回",
-    "date": "2025-06-15 06:30:13",
-    "date_iso": "2025-06-14T21:30:13.279132+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6659801"
-  },
-  {
-    "id": "6784790",
-    "title": "AI時代のラジオSNS『Mugen♾️Radio』とは",
-    "date": "2025-06-07 06:30:34",
-    "date_iso": "2025-06-06T21:30:34.908791+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6784790"
-  },
-  {
-    "id": "6778791",
-    "title": "AIチャット開発、バイブコーディングここまできてる",
-    "date": "2025-06-06 06:30:53",
-    "date_iso": "2025-06-05T21:30:53.088368+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6778791"
-  },
-  {
-    "id": "6740298",
-    "title": "コンテンツが溢れすぎたAI時代に何が残るのか",
-    "date": "2025-05-28 06:31:03",
-    "date_iso": "2025-05-27T21:31:03.190143+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6740298"
-  },
-  {
-    "id": "6733787",
-    "title": "AIコーディングが瞬間になる",
-    "date": "2025-05-22 06:30:38",
-    "date_iso": "2025-05-21T21:30:38.521476+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6733787"
-  },
-  {
-    "id": "6704783",
-    "title": "AIのハルシネーションを考える",
-    "date": "2025-05-20 06:30:10",
-    "date_iso": "2025-05-19T21:30:10.266290+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6704783"
-  },
-  {
-    "id": "6687286",
-    "title": "AI時代にパーソナルブランディングは重要か",
-    "date": "2025-05-16 06:30:31",
-    "date_iso": "2025-05-15T21:30:31.211656+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6687286"
-  },
-  {
-    "id": "6661134",
-    "title": "AI開発をAIがアシストし進化が加速する",
-    "date": "2025-05-14 06:30:31",
-    "date_iso": "2025-05-13T21:30:31.477569+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6661134"
-  },
-  {
-    "id": "6648501",
-    "title": "AIが電話予約する時代",
-    "date": "2025-05-03 06:30:37",
-    "date_iso": "2025-05-02T21:30:37.084799+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6648501"
-  },
-  {
-    "id": "6582789",
-    "title": "AI時代に高めたい能力10選",
-    "date": "2025-04-17 06:30:33",
-    "date_iso": "2025-04-16T21:30:33.033142+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6582789"
-  },
-  {
-    "id": "6549289",
-    "title": "AIエージェント実践から見える未来",
-    "date": "2025-04-08 06:30:55",
-    "date_iso": "2025-04-07T21:30:55.772333+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6549289"
-  },
-  {
-    "id": "6596829",
-    "title": "AIに奪われない仕事のヒント",
-    "date": "2025-04-22 06:30:03",
-    "date_iso": "2025-04-21T21:30:03.797393+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6596829"
-  },
-  {
-    "id": "6639795",
-    "title": "AI発展と認知度",
-    "date": "2025-04-24 06:30:58",
-    "date_iso": "2025-04-23T21:30:58.088532+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6639795"
-  },
-  {
-    "id": "6602520",
-    "title": "AIに取られてきた領域",
-    "date": "2025-04-26 06:30:47",
-    "date_iso": "2025-04-25T21:30:47.471307+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6602520"
-  },
-  {
-    "id": "6584004",
-    "title": "AI自動開発の現在地",
-    "date": "2025-05-01 06:30:19",
-    "date_iso": "2025-04-30T21:30:19.930424+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6584004"
-  },
-  {
-    "id": "6656551",
-    "title": "AGI時代の中盤以降は読めない",
-    "date": "2025-05-07 06:30:47",
-    "date_iso": "2025-05-06T21:30:47.467566+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6656551"
-  },
-  {
-    "id": "6602663",
-    "title": "AIエージェントの現在地",
-    "date": "2025-05-09 06:30:31",
-    "date_iso": "2025-05-08T21:30:31.707719+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6602663"
-  },
-  {
-    "id": "6683559",
-    "title": "AIによる知的生産活動のコモディティ化は本当に起こるのか",
-    "date": "2025-05-13 06:30:19",
-    "date_iso": "2025-05-12T21:30:19.257294+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6683559"
-  },
-  {
-    "id": "6725631",
-    "title": "Google検索がAI回答に切り替わる意味",
-    "date": "2025-05-23 06:30:14",
-    "date_iso": "2025-05-22T21:30:14.637138+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6725631"
-  },
-  {
-    "id": "6702717",
-    "title": "AIバイブ・コーディングの先にあるもの",
-    "date": "2025-05-27 06:30:51",
-    "date_iso": "2025-05-26T21:30:51.081292+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6702717"
-  },
-  {
-    "id": "6723317",
-    "title": "AI時代の序盤戦",
-    "date": "2025-05-29 06:30:18",
-    "date_iso": "2025-05-28T21:30:18.540057+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6723317"
-  },
-  {
-    "id": "6696565",
-    "title": "バイブ・コーディングが予見するAIの未来",
-    "date": "2025-05-30 06:30:06",
-    "date_iso": "2025-05-29T21:30:06.648327+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6696565"
-  },
-  {
-    "id": "6767498",
-    "title": "ReplitがAIバイブコーディング完成形へ近づきつつある",
-    "date": "2025-06-13 06:30:09",
-    "date_iso": "2025-06-12T21:30:09.447906+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6767498"
-  },
-  {
-    "id": "6863372",
-    "title": "雑談回・イカゲーム3",
-    "date": "2025-07-13 06:30:53",
-    "date_iso": "2025-07-12T21:30:53.292536+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6863372"
-  },
-  {
-    "id": "6869290",
-    "title": "今こそロールモデルになるNFTプロジェクトを始める時",
-    "date": "2025-07-14 06:30:57",
-    "date_iso": "2025-07-13T21:30:57.996362+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "10分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6869290"
+    "url": "https://voicy.jp/channel/2834/6962790"
   },
   {
     "id": "7010247",
@@ -860,264 +500,364 @@
     "url": "https://voicy.jp/channel/2834/7010247"
   },
   {
-    "id": "6939150",
-    "title": "『Shibuya_Zensen』のあえての話",
-    "date": "2025-08-14 06:30:47",
-    "date_iso": "2025-08-13T21:30:47.646233+00:00",
+    "id": "6869290",
+    "title": "今こそロールモデルになるNFTプロジェクトを始める時",
+    "date": "2025-07-14 06:30:57",
+    "date_iso": "2025-07-13T21:30:57.996362+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
+    "original_date_text": "10分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6939150"
+    "url": "https://voicy.jp/channel/2834/6869290"
   },
   {
-    "id": "6964495",
-    "title": "『Shibuya_Zensen』スケジュール（事前登録受付中）",
-    "date": "2025-08-13 06:30:56",
-    "date_iso": "2025-08-12T21:30:56.334570+00:00",
+    "id": "6863372",
+    "title": "雑談回・イカゲーム3",
+    "date": "2025-07-13 06:30:53",
+    "date_iso": "2025-07-12T21:30:53.292536+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
+    "original_date_text": "10分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6964495"
+    "url": "https://voicy.jp/channel/2834/6863372"
   },
   {
-    "id": "6942784",
-    "title": "『Shibuya_Zensen』はAIフル活用プロジェクト",
-    "date": "2025-08-12 06:30:35",
-    "date_iso": "2025-08-11T21:30:35.586349+00:00",
+    "id": "6767498",
+    "title": "ReplitがAIバイブコーディング完成形へ近づきつつある",
+    "date": "2025-06-13 06:30:09",
+    "date_iso": "2025-06-12T21:30:09.447906+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
+    "original_date_text": "10分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6942784"
+    "url": "https://voicy.jp/channel/2834/6767498"
   },
   {
-    "id": "6962785",
-    "title": "『Shibuya_Zensen』に込める次のNFTプロジェクトの姿",
-    "date": "2025-08-11 06:30:27",
-    "date_iso": "2025-08-10T21:30:27.827291+00:00",
+    "id": "6696565",
+    "title": "バイブ・コーディングが予見するAIの未来",
+    "date": "2025-05-30 06:30:06",
+    "date_iso": "2025-05-29T21:30:06.648327+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
+    "original_date_text": "10分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6962785"
+    "url": "https://voicy.jp/channel/2834/6696565"
   },
   {
-    "id": "6920191",
-    "title": "雑談回・法定通貨",
-    "date": "2025-08-10 06:30:26",
-    "date_iso": "2025-08-09T21:30:26.020340+00:00",
+    "id": "6723317",
+    "title": "AI時代の序盤戦",
+    "date": "2025-05-29 06:30:18",
+    "date_iso": "2025-05-28T21:30:18.540057+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
+    "original_date_text": "10分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6920191"
+    "url": "https://voicy.jp/channel/2834/6723317"
   },
   {
-    "id": "6846425",
-    "title": "NFTプロジェクト、仕込み中",
-    "date": "2025-07-08 06:30:29",
-    "date_iso": "2025-07-07T21:30:29.368668+00:00",
+    "id": "6702717",
+    "title": "AIバイブ・コーディングの先にあるもの",
+    "date": "2025-05-27 06:30:51",
+    "date_iso": "2025-05-26T21:30:51.081292+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
+    "original_date_text": "10分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6846425"
+    "url": "https://voicy.jp/channel/2834/6702717"
   },
   {
-    "id": "6815790",
-    "title": "雑談回・財政規律",
-    "date": "2025-07-05 06:30:09",
-    "date_iso": "2025-07-04T21:30:09.155899+00:00",
+    "id": "6725631",
+    "title": "Google検索がAI回答に切り替わる意味",
+    "date": "2025-05-23 06:30:14",
+    "date_iso": "2025-05-22T21:30:14.637138+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
+    "original_date_text": "10分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6815790"
+    "url": "https://voicy.jp/channel/2834/6725631"
   },
   {
-    "id": "6863429",
-    "title": "AI＆エンジニア対談：スペシャルゲスト：ユウキ氏",
-    "date": "2025-07-04 06:30:40",
-    "date_iso": "2025-07-03T21:30:40.352545+00:00",
+    "id": "6683559",
+    "title": "AIによる知的生産活動のコモディティ化は本当に起こるのか",
+    "date": "2025-05-13 06:30:19",
+    "date_iso": "2025-05-12T21:30:19.257294+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
+    "original_date_text": "10分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6863429"
+    "url": "https://voicy.jp/channel/2834/6683559"
   },
   {
-    "id": "6834286",
-    "title": "音声SNS『Mugen♾️Radio』を習作している理由",
-    "date": "2025-07-03 06:30:44",
-    "date_iso": "2025-07-02T21:30:44.663279+00:00",
+    "id": "6602663",
+    "title": "AIエージェントの現在地",
+    "date": "2025-05-09 06:30:31",
+    "date_iso": "2025-05-08T21:30:31.707719+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
+    "original_date_text": "10分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6834286"
+    "url": "https://voicy.jp/channel/2834/6602663"
   },
   {
-    "id": "6849288",
-    "title": "対談から考えたAIバイブコーディングの未来",
-    "date": "2025-07-02 06:31:10",
-    "date_iso": "2025-07-01T21:31:10.444102+00:00",
+    "id": "6656551",
+    "title": "AGI時代の中盤以降は読めない",
+    "date": "2025-05-07 06:30:47",
+    "date_iso": "2025-05-06T21:30:47.467566+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
+    "original_date_text": "10分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6849288"
+    "url": "https://voicy.jp/channel/2834/6656551"
   },
   {
-    "id": "6854286",
-    "title": "AIにブログ記事をアシストしてもらった結果",
-    "date": "2025-07-01 06:30:52",
-    "date_iso": "2025-06-30T21:30:52.783609+00:00",
+    "id": "6584004",
+    "title": "AI自動開発の現在地",
+    "date": "2025-05-01 06:30:19",
+    "date_iso": "2025-04-30T21:30:19.930424+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
+    "original_date_text": "10分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6854286"
+    "url": "https://voicy.jp/channel/2834/6584004"
   },
   {
-    "id": "6778792",
+    "id": "6602520",
+    "title": "AIに取られてきた領域",
+    "date": "2025-04-26 06:30:47",
+    "date_iso": "2025-04-25T21:30:47.471307+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "10分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6602520"
+  },
+  {
+    "id": "6639795",
+    "title": "AI発展と認知度",
+    "date": "2025-04-24 06:30:58",
+    "date_iso": "2025-04-23T21:30:58.088532+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "10分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6639795"
+  },
+  {
+    "id": "6596829",
+    "title": "AIに奪われない仕事のヒント",
+    "date": "2025-04-22 06:30:03",
+    "date_iso": "2025-04-21T21:30:03.797393+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "10分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6596829"
+  },
+  {
+    "id": "6549289",
+    "title": "AIエージェント実践から見える未来",
+    "date": "2025-04-08 06:30:55",
+    "date_iso": "2025-04-07T21:30:55.772333+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "10分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6549289"
+  },
+  {
+    "id": "6582789",
+    "title": "AI時代に高めたい能力10選",
+    "date": "2025-04-17 06:30:33",
+    "date_iso": "2025-04-16T21:30:33.033142+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "10分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6582789"
+  },
+  {
+    "id": "6648501",
+    "title": "AIが電話予約する時代",
+    "date": "2025-05-03 06:30:37",
+    "date_iso": "2025-05-02T21:30:37.084799+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "10分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6648501"
+  },
+  {
+    "id": "6661134",
+    "title": "AI開発をAIがアシストし進化が加速する",
+    "date": "2025-05-14 06:30:31",
+    "date_iso": "2025-05-13T21:30:31.477569+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "10分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6661134"
+  },
+  {
+    "id": "6687286",
+    "title": "AI時代にパーソナルブランディングは重要か",
+    "date": "2025-05-16 06:30:31",
+    "date_iso": "2025-05-15T21:30:31.211656+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "10分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6687286"
+  },
+  {
+    "id": "6704783",
+    "title": "AIのハルシネーションを考える",
+    "date": "2025-05-20 06:30:10",
+    "date_iso": "2025-05-19T21:30:10.266290+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "10分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6704783"
+  },
+  {
+    "id": "6733787",
+    "title": "AIコーディングが瞬間になる",
+    "date": "2025-05-22 06:30:38",
+    "date_iso": "2025-05-21T21:30:38.521476+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "10分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6733787"
+  },
+  {
+    "id": "6740298",
+    "title": "コンテンツが溢れすぎたAI時代に何が残るのか",
+    "date": "2025-05-28 06:31:03",
+    "date_iso": "2025-05-27T21:31:03.190143+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "10分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6740298"
+  },
+  {
+    "id": "6778791",
+    "title": "AIチャット開発、バイブコーディングここまできてる",
+    "date": "2025-06-06 06:30:53",
+    "date_iso": "2025-06-05T21:30:53.088368+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "10分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6778791"
+  },
+  {
+    "id": "6784790",
+    "title": "AI時代のラジオSNS『Mugen♾️Radio』とは",
+    "date": "2025-06-07 06:30:34",
+    "date_iso": "2025-06-06T21:30:34.908791+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "10分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6784790"
+  },
+  {
+    "id": "6659801",
     "title": "雑談回",
-    "date": "2025-06-29 06:30:09",
-    "date_iso": "2025-06-28T21:30:09.928091+00:00",
+    "date": "2025-06-15 06:30:13",
+    "date_iso": "2025-06-14T21:30:13.279132+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
+    "original_date_text": "10分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6778792"
+    "url": "https://voicy.jp/channel/2834/6659801"
   },
   {
-    "id": "6812291",
-    "title": "雑談回・減税",
-    "date": "2025-06-28 06:30:33",
-    "date_iso": "2025-06-27T21:30:33.609787+00:00",
+    "id": "6807289",
+    "title": "AIバイブコーディングで実装できたこと",
+    "date": "2025-06-16 06:30:49",
+    "date_iso": "2025-06-15T21:30:49.125590+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
+    "original_date_text": "10分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6812291"
+    "url": "https://voicy.jp/channel/2834/6807289"
   },
   {
-    "id": "6843316",
-    "title": "AI談義・web3エンジニアはやっち氏スペシャルコラボ",
-    "date": "2025-06-27 06:30:53",
-    "date_iso": "2025-06-26T21:30:53.683343+00:00",
+    "id": "6681050",
+    "title": "雑談回",
+    "date": "2025-06-21 06:30:39",
+    "date_iso": "2025-06-20T21:30:39.615304+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
+    "original_date_text": "10分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6843316"
+    "url": "https://voicy.jp/channel/2834/6681050"
   },
   {
-    "id": "6820813",
-    "title": "AIバイブ・コーディング実践で苦戦したこと",
-    "date": "2025-06-25 06:30:44",
-    "date_iso": "2025-06-24T21:30:44.305626+00:00",
+    "id": "6787800",
+    "title": "音声配信SNS『Mugen♾️Radio』を作ってます",
+    "date": "2025-06-22 06:30:31",
+    "date_iso": "2025-06-21T21:30:31.458306+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
+    "original_date_text": "10分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6820813"
+    "url": "https://voicy.jp/channel/2834/6787800"
   },
   {
-    "id": "6817363",
-    "title": "AI対談・Fujinさんスペシャルコラボ（前編）",
-    "date": "2025-06-24 06:30:28",
-    "date_iso": "2025-06-23T21:30:28.031830+00:00",
+    "id": "6799918",
+    "title": "AI開発バイブコーディングはどこまで発展するのか",
+    "date": "2025-06-23 06:30:46",
+    "date_iso": "2025-06-22T21:30:46.932314+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
+    "original_date_text": "10分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6817363"
+    "url": "https://voicy.jp/channel/2834/6799918"
   },
   {
-    "id": "6787926",
-    "title": "AI性能向上待ちというスタンス",
-    "date": "2025-06-19 06:30:13",
-    "date_iso": "2025-06-18T21:30:13.728604+00:00",
+    "id": "6831646",
+    "title": "AI＆スタートアップ談義スペシャルコラボ沼崎氏",
+    "date": "2025-06-30 06:30:31",
+    "date_iso": "2025-06-29T21:30:31.188519+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
+    "original_date_text": "10分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6787926"
+    "url": "https://voicy.jp/channel/2834/6831646"
   },
   {
-    "id": "6751799",
-    "title": "AI時代に新しい仕事が創られるというが",
-    "date": "2025-06-17 06:30:37",
-    "date_iso": "2025-06-16T21:30:37.672663+00:00",
+    "id": "6831413",
+    "title": "雑談回・VoicyとSpotify",
+    "date": "2025-07-06 06:30:32",
+    "date_iso": "2025-07-05T21:30:32.341767+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
+    "original_date_text": "10分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6751799"
+    "url": "https://voicy.jp/channel/2834/6831413"
   },
   {
-    "id": "6795303",
-    "title": "AI時代の音声SNS『Mugen♾️Radio』テスター募集",
-    "date": "2025-06-12 06:30:31",
-    "date_iso": "2025-06-11T21:30:31.582568+00:00",
+    "id": "6863688",
+    "title": "【前編】AIバイブコーティング対談：スペシャルゲスト・コムギ氏",
+    "date": "2025-07-07 06:30:36",
+    "date_iso": "2025-07-06T21:30:36.173474+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
+    "original_date_text": "10分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6795303"
+    "url": "https://voicy.jp/channel/2834/6863688"
   },
   {
-    "id": "6771787",
-    "title": "AI時代に欲しかったラジオアプリを作ってます",
-    "date": "2025-06-11 06:30:37",
-    "date_iso": "2025-06-10T21:30:37.181038+00:00",
+    "id": "6958794",
+    "title": "『Shibuya_Zensen』とAIフル活用（事前登録受付中）",
+    "date": "2025-08-16 06:30:16",
+    "date_iso": "2025-08-15T21:30:16.686101+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
+    "original_date_text": "10分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6771787"
+    "url": "https://voicy.jp/channel/2834/6958794"
   },
   {
-    "id": "6626850",
-    "title": "AIクローンとSNSの未来",
-    "date": "2025-05-06 06:30:11",
-    "date_iso": "2025-05-05T21:30:11.839825+00:00",
+    "id": "6972809",
+    "title": "『Shibuya_Zensen』のAIフル活用漫画制作をAI企業CEOに語ってもらいました",
+    "date": "2025-08-18 06:30:55",
+    "date_iso": "2025-08-17T21:30:55.623718+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
+    "original_date_text": "10分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6626850"
+    "url": "https://voicy.jp/channel/2834/6972809"
   },
   {
-    "id": "6633303",
-    "title": "AI＆ヒューマノイド時代をどう生きるか",
-    "date": "2025-04-25 06:30:30",
-    "date_iso": "2025-04-24T21:30:30.090505+00:00",
+    "id": "6987286",
+    "title": "『Shibuya_Zensen』に込める新しいNFTの姿",
+    "date": "2025-08-19 06:30:19",
+    "date_iso": "2025-08-18T21:30:19.300765+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
+    "original_date_text": "10分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6633303"
+    "url": "https://voicy.jp/channel/2834/6987286"
   },
   {
-    "id": "6721787",
-    "title": "AIとエンジニアリング",
-    "date": "2025-05-21 06:30:37",
-    "date_iso": "2025-05-20T21:30:37.751722+00:00",
+    "id": "7002756",
+    "title": "祝『Shibuya_Zensen』完売",
+    "date": "2025-08-21 06:30:37",
+    "date_iso": "2025-08-20T21:30:37.094994+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
+    "original_date_text": "10分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6721787"
-  },
-  {
-    "id": "6829790",
-    "title": "AIバイブコーディングはどこまで発展するのか",
-    "date": "2025-07-09 06:30:49",
-    "date_iso": "2025-07-08T21:30:49.093968+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6829790"
-  },
-  {
-    "id": "6857292",
-    "title": "量産される名作コンテンツとAI",
-    "date": "2025-07-12 06:30:47",
-    "date_iso": "2025-07-11T21:30:47.301824+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6857292"
-  },
-  {
-    "id": "6860266",
-    "title": "麻雀クイズ『#何切る』、LINEで密かにリリース",
-    "date": "2025-07-15 06:30:36",
-    "date_iso": "2025-07-14T21:30:36.504510+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "11分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6860266"
+    "url": "https://voicy.jp/channel/2834/7002756"
   },
   {
     "id": "6853786",
@@ -1130,164 +870,264 @@
     "url": "https://voicy.jp/channel/2834/6853786"
   },
   {
-    "id": "6955294",
-    "title": "2年かけたNFTプロジェクトのEL申込受付中",
-    "date": "2025-08-15 06:30:32",
-    "date_iso": "2025-08-14T21:30:32.938711+00:00",
+    "id": "6860266",
+    "title": "麻雀クイズ『#何切る』、LINEで密かにリリース",
+    "date": "2025-07-15 06:30:36",
+    "date_iso": "2025-07-14T21:30:36.504510+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "12分前",
+    "original_date_text": "11分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6955294"
+    "url": "https://voicy.jp/channel/2834/6860266"
   },
   {
-    "id": "6974452",
-    "title": "NFT談話：スペシャルゲストroadさん",
-    "date": "2025-08-09 06:31:02",
-    "date_iso": "2025-08-08T21:31:02.200711+00:00",
+    "id": "6857292",
+    "title": "量産される名作コンテンツとAI",
+    "date": "2025-07-12 06:30:47",
+    "date_iso": "2025-07-11T21:30:47.301824+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "12分前",
+    "original_date_text": "11分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6974452"
+    "url": "https://voicy.jp/channel/2834/6857292"
   },
   {
-    "id": "6953486",
-    "title": "AI時代と『Shibuya_Zensen』",
-    "date": "2025-08-04 06:31:04",
-    "date_iso": "2025-08-03T21:31:04.292298+00:00",
+    "id": "6829790",
+    "title": "AIバイブコーディングはどこまで発展するのか",
+    "date": "2025-07-09 06:30:49",
+    "date_iso": "2025-07-08T21:30:49.093968+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "12分前",
+    "original_date_text": "11分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6953486"
+    "url": "https://voicy.jp/channel/2834/6829790"
   },
   {
-    "id": "6775783",
-    "title": "AIバイブコーディングで作っている『Mugen♾️Radio』とは",
-    "date": "2025-06-26 06:30:11",
-    "date_iso": "2025-06-25T21:30:11.208000+00:00",
+    "id": "6721787",
+    "title": "AIとエンジニアリング",
+    "date": "2025-05-21 06:30:37",
+    "date_iso": "2025-05-20T21:30:37.751722+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "12分前",
+    "original_date_text": "11分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6775783"
+    "url": "https://voicy.jp/channel/2834/6721787"
   },
   {
-    "id": "6783794",
-    "title": "AIが人と人とのコミュニケーションの間を取り持つ時代",
-    "date": "2025-06-10 06:30:08",
-    "date_iso": "2025-06-09T21:30:08.682113+00:00",
+    "id": "6633303",
+    "title": "AI＆ヒューマノイド時代をどう生きるか",
+    "date": "2025-04-25 06:30:30",
+    "date_iso": "2025-04-24T21:30:30.090505+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "12分前",
+    "original_date_text": "11分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6783794"
+    "url": "https://voicy.jp/channel/2834/6633303"
   },
   {
-    "id": "6759282",
-    "title": "AIは他のテクノロジーと異なる",
-    "date": "2025-06-03 06:30:13",
-    "date_iso": "2025-06-02T21:30:13.395281+00:00",
+    "id": "6626850",
+    "title": "AIクローンとSNSの未来",
+    "date": "2025-05-06 06:30:11",
+    "date_iso": "2025-05-05T21:30:11.839825+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "12分前",
+    "original_date_text": "11分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6759282"
+    "url": "https://voicy.jp/channel/2834/6626850"
   },
   {
-    "id": "6786783",
+    "id": "6771787",
+    "title": "AI時代に欲しかったラジオアプリを作ってます",
+    "date": "2025-06-11 06:30:37",
+    "date_iso": "2025-06-10T21:30:37.181038+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "11分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6771787"
+  },
+  {
+    "id": "6795303",
+    "title": "AI時代の音声SNS『Mugen♾️Radio』テスター募集",
+    "date": "2025-06-12 06:30:31",
+    "date_iso": "2025-06-11T21:30:31.582568+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "11分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6795303"
+  },
+  {
+    "id": "6751799",
+    "title": "AI時代に新しい仕事が創られるというが",
+    "date": "2025-06-17 06:30:37",
+    "date_iso": "2025-06-16T21:30:37.672663+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "11分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6751799"
+  },
+  {
+    "id": "6787926",
+    "title": "AI性能向上待ちというスタンス",
+    "date": "2025-06-19 06:30:13",
+    "date_iso": "2025-06-18T21:30:13.728604+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "11分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6787926"
+  },
+  {
+    "id": "6817363",
+    "title": "AI対談・Fujinさんスペシャルコラボ（前編）",
+    "date": "2025-06-24 06:30:28",
+    "date_iso": "2025-06-23T21:30:28.031830+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "11分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6817363"
+  },
+  {
+    "id": "6820813",
+    "title": "AIバイブ・コーディング実践で苦戦したこと",
+    "date": "2025-06-25 06:30:44",
+    "date_iso": "2025-06-24T21:30:44.305626+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "11分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6820813"
+  },
+  {
+    "id": "6843316",
+    "title": "AI談義・web3エンジニアはやっち氏スペシャルコラボ",
+    "date": "2025-06-27 06:30:53",
+    "date_iso": "2025-06-26T21:30:53.683343+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "11分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6843316"
+  },
+  {
+    "id": "6812291",
+    "title": "雑談回・減税",
+    "date": "2025-06-28 06:30:33",
+    "date_iso": "2025-06-27T21:30:33.609787+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "11分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6812291"
+  },
+  {
+    "id": "6778792",
     "title": "雑談回",
-    "date": "2025-06-14 06:30:16",
-    "date_iso": "2025-06-13T21:30:16.013213+00:00",
+    "date": "2025-06-29 06:30:09",
+    "date_iso": "2025-06-28T21:30:09.928091+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "12分前",
+    "original_date_text": "11分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6786783"
+    "url": "https://voicy.jp/channel/2834/6778792"
   },
   {
-    "id": "6876365",
-    "title": "【前編】AI対談：スペシャルゲスト・Sakaish氏",
-    "date": "2025-07-10 06:30:14",
-    "date_iso": "2025-07-09T21:30:14.735026+00:00",
+    "id": "6854286",
+    "title": "AIにブログ記事をアシストしてもらった結果",
+    "date": "2025-07-01 06:30:52",
+    "date_iso": "2025-06-30T21:30:52.783609+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "12分前",
+    "original_date_text": "11分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6876365"
+    "url": "https://voicy.jp/channel/2834/6854286"
   },
   {
-    "id": "6851687",
-    "title": "あのNFTプロジェクトを本格化させます",
-    "date": "2025-07-11 06:30:44",
-    "date_iso": "2025-07-10T21:30:44.643162+00:00",
+    "id": "6849288",
+    "title": "対談から考えたAIバイブコーディングの未来",
+    "date": "2025-07-02 06:31:10",
+    "date_iso": "2025-07-01T21:31:10.444102+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "12分前",
+    "original_date_text": "11分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6851687"
+    "url": "https://voicy.jp/channel/2834/6849288"
   },
   {
-    "id": "6885047",
-    "title": "ブロックチェーンと投機トレンド",
-    "date": "2025-07-16 06:30:56",
-    "date_iso": "2025-07-15T21:30:56.625444+00:00",
+    "id": "6834286",
+    "title": "音声SNS『Mugen♾️Radio』を習作している理由",
+    "date": "2025-07-03 06:30:44",
+    "date_iso": "2025-07-02T21:30:44.663279+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "12分前",
+    "original_date_text": "11分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6885047"
+    "url": "https://voicy.jp/channel/2834/6834286"
   },
   {
-    "id": "6909780",
-    "title": "イーサリアムからのNFTゲームの流れ",
-    "date": "2025-07-18 06:30:59",
-    "date_iso": "2025-07-17T21:30:59.188846+00:00",
+    "id": "6863429",
+    "title": "AI＆エンジニア対談：スペシャルゲスト：ユウキ氏",
+    "date": "2025-07-04 06:30:40",
+    "date_iso": "2025-07-03T21:30:40.352545+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "12分前",
+    "original_date_text": "11分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6909780"
+    "url": "https://voicy.jp/channel/2834/6863429"
   },
   {
-    "id": "6849885",
+    "id": "6815790",
     "title": "雑談回・財政規律",
-    "date": "2025-07-19 06:30:32",
-    "date_iso": "2025-07-18T21:30:32.480101+00:00",
+    "date": "2025-07-05 06:30:09",
+    "date_iso": "2025-07-04T21:30:09.155899+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "12分前",
+    "original_date_text": "11分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6849885"
+    "url": "https://voicy.jp/channel/2834/6815790"
   },
   {
-    "id": "6871089",
-    "title": "AIはプロが圧勝する世界線",
-    "date": "2025-07-21 06:30:10",
-    "date_iso": "2025-07-20T21:30:10.066817+00:00",
+    "id": "6846425",
+    "title": "NFTプロジェクト、仕込み中",
+    "date": "2025-07-08 06:30:29",
+    "date_iso": "2025-07-07T21:30:29.368668+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "12分前",
+    "original_date_text": "11分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6871089"
+    "url": "https://voicy.jp/channel/2834/6846425"
   },
   {
-    "id": "6863762",
-    "title": "NFTプロジェクト『Shibuya_Zensen』本格始動",
-    "date": "2025-07-25 06:30:06",
-    "date_iso": "2025-07-24T21:30:06.767692+00:00",
+    "id": "6920191",
+    "title": "雑談回・法定通貨",
+    "date": "2025-08-10 06:30:26",
+    "date_iso": "2025-08-09T21:30:26.020340+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "12分前",
+    "original_date_text": "11分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6863762"
+    "url": "https://voicy.jp/channel/2834/6920191"
   },
   {
-    "id": "6885762",
-    "title": "雑談回・アテンション",
-    "date": "2025-07-26 06:30:53",
-    "date_iso": "2025-07-25T21:30:53.578785+00:00",
+    "id": "6962785",
+    "title": "『Shibuya_Zensen』に込める次のNFTプロジェクトの姿",
+    "date": "2025-08-11 06:30:27",
+    "date_iso": "2025-08-10T21:30:27.827291+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "12分前",
+    "original_date_text": "11分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6885762"
+    "url": "https://voicy.jp/channel/2834/6962785"
   },
   {
-    "id": "6895519",
-    "title": "AI雑記",
-    "date": "2025-07-27 06:30:42",
-    "date_iso": "2025-07-26T21:30:42.623657+00:00",
+    "id": "6942784",
+    "title": "『Shibuya_Zensen』はAIフル活用プロジェクト",
+    "date": "2025-08-12 06:30:35",
+    "date_iso": "2025-08-11T21:30:35.586349+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "12分前",
+    "original_date_text": "11分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6895519"
+    "url": "https://voicy.jp/channel/2834/6942784"
+  },
+  {
+    "id": "6964495",
+    "title": "『Shibuya_Zensen』スケジュール（事前登録受付中）",
+    "date": "2025-08-13 06:30:56",
+    "date_iso": "2025-08-12T21:30:56.334570+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "11分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6964495"
+  },
+  {
+    "id": "6939150",
+    "title": "『Shibuya_Zensen』のあえての話",
+    "date": "2025-08-14 06:30:47",
+    "date_iso": "2025-08-13T21:30:47.646233+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "11分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6939150"
   },
   {
     "id": "6924748",
@@ -1300,94 +1140,164 @@
     "url": "https://voicy.jp/channel/2834/6924748"
   },
   {
-    "id": "6957788",
-    "title": "雑談回・ポーカーフェイス",
-    "date": "2025-08-07 06:30:26",
-    "date_iso": "2025-08-06T21:30:26.443476+00:00",
+    "id": "6895519",
+    "title": "AI雑記",
+    "date": "2025-07-27 06:30:42",
+    "date_iso": "2025-07-26T21:30:42.623657+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "13分前",
+    "original_date_text": "12分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6957788"
+    "url": "https://voicy.jp/channel/2834/6895519"
   },
   {
-    "id": "6873289",
-    "title": "AIクリエイターとプラットフォーム",
-    "date": "2025-07-31 06:30:49",
-    "date_iso": "2025-07-30T21:30:49.708874+00:00",
+    "id": "6885762",
+    "title": "雑談回・アテンション",
+    "date": "2025-07-26 06:30:53",
+    "date_iso": "2025-07-25T21:30:53.578785+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "13分前",
+    "original_date_text": "12分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6873289"
+    "url": "https://voicy.jp/channel/2834/6885762"
   },
   {
-    "id": "6788289",
-    "title": "AI音声生成が不気味の谷を超える",
-    "date": "2025-06-18 06:30:48",
-    "date_iso": "2025-06-17T21:30:48.707253+00:00",
+    "id": "6863762",
+    "title": "NFTプロジェクト『Shibuya_Zensen』本格始動",
+    "date": "2025-07-25 06:30:06",
+    "date_iso": "2025-07-24T21:30:06.767692+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "13分前",
+    "original_date_text": "12分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6788289"
+    "url": "https://voicy.jp/channel/2834/6863762"
   },
   {
-    "id": "6838286",
-    "title": "AIバイブコーディングのいま時点の限界",
-    "date": "2025-07-17 06:30:24",
-    "date_iso": "2025-07-16T21:30:24.776806+00:00",
+    "id": "6871089",
+    "title": "AIはプロが圧勝する世界線",
+    "date": "2025-07-21 06:30:10",
+    "date_iso": "2025-07-20T21:30:10.066817+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "13分前",
+    "original_date_text": "12分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6838286"
+    "url": "https://voicy.jp/channel/2834/6871089"
   },
   {
-    "id": "6899039",
-    "title": "AI技術発展とモートの融解",
-    "date": "2025-07-22 06:30:36",
-    "date_iso": "2025-07-21T21:30:36.723816+00:00",
+    "id": "6849885",
+    "title": "雑談回・財政規律",
+    "date": "2025-07-19 06:30:32",
+    "date_iso": "2025-07-18T21:30:32.480101+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "13分前",
+    "original_date_text": "12分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6899039"
+    "url": "https://voicy.jp/channel/2834/6849885"
   },
   {
-    "id": "6867420",
-    "title": "NFTはデジコンに昇華する",
-    "date": "2025-07-23 06:30:31",
-    "date_iso": "2025-07-22T21:30:31.735316+00:00",
+    "id": "6909780",
+    "title": "イーサリアムからのNFTゲームの流れ",
+    "date": "2025-07-18 06:30:59",
+    "date_iso": "2025-07-17T21:30:59.188846+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "13分前",
+    "original_date_text": "12分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6867420"
+    "url": "https://voicy.jp/channel/2834/6909780"
   },
   {
-    "id": "6887292",
-    "title": "次はAIブラウザで世界が驚く",
-    "date": "2025-07-24 06:30:52",
-    "date_iso": "2025-07-23T21:30:52.720071+00:00",
+    "id": "6885047",
+    "title": "ブロックチェーンと投機トレンド",
+    "date": "2025-07-16 06:30:56",
+    "date_iso": "2025-07-15T21:30:56.625444+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "13分前",
+    "original_date_text": "12分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6887292"
+    "url": "https://voicy.jp/channel/2834/6885047"
   },
   {
-    "id": "6886283",
-    "title": "AIブラウザはAIエージェントのための高速道路",
-    "date": "2025-07-29 06:30:47",
-    "date_iso": "2025-07-28T21:30:47.881752+00:00",
+    "id": "6851687",
+    "title": "あのNFTプロジェクトを本格化させます",
+    "date": "2025-07-11 06:30:44",
+    "date_iso": "2025-07-10T21:30:44.643162+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "13分前",
+    "original_date_text": "12分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6886283"
+    "url": "https://voicy.jp/channel/2834/6851687"
   },
   {
-    "id": "6942586",
-    "title": "『Shibuya_Zensen』の競争力はAIフル活用",
-    "date": "2025-08-02 06:30:12",
-    "date_iso": "2025-08-01T21:30:12.290941+00:00",
+    "id": "6876365",
+    "title": "【前編】AI対談：スペシャルゲスト・Sakaish氏",
+    "date": "2025-07-10 06:30:14",
+    "date_iso": "2025-07-09T21:30:14.735026+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "13分前",
+    "original_date_text": "12分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6942586"
+    "url": "https://voicy.jp/channel/2834/6876365"
+  },
+  {
+    "id": "6786783",
+    "title": "雑談回",
+    "date": "2025-06-14 06:30:16",
+    "date_iso": "2025-06-13T21:30:16.013213+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "12分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6786783"
+  },
+  {
+    "id": "6759282",
+    "title": "AIは他のテクノロジーと異なる",
+    "date": "2025-06-03 06:30:13",
+    "date_iso": "2025-06-02T21:30:13.395281+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "12分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6759282"
+  },
+  {
+    "id": "6783794",
+    "title": "AIが人と人とのコミュニケーションの間を取り持つ時代",
+    "date": "2025-06-10 06:30:08",
+    "date_iso": "2025-06-09T21:30:08.682113+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "12分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6783794"
+  },
+  {
+    "id": "6775783",
+    "title": "AIバイブコーディングで作っている『Mugen♾️Radio』とは",
+    "date": "2025-06-26 06:30:11",
+    "date_iso": "2025-06-25T21:30:11.208000+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "12分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6775783"
+  },
+  {
+    "id": "6953486",
+    "title": "AI時代と『Shibuya_Zensen』",
+    "date": "2025-08-04 06:31:04",
+    "date_iso": "2025-08-03T21:31:04.292298+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "12分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6953486"
+  },
+  {
+    "id": "6974452",
+    "title": "NFT談話：スペシャルゲストroadさん",
+    "date": "2025-08-09 06:31:02",
+    "date_iso": "2025-08-08T21:31:02.200711+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "12分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6974452"
+  },
+  {
+    "id": "6955294",
+    "title": "2年かけたNFTプロジェクトのEL申込受付中",
+    "date": "2025-08-15 06:30:32",
+    "date_iso": "2025-08-14T21:30:32.938711+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "12分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6955294"
   },
   {
     "id": "6928490",
@@ -1400,34 +1310,104 @@
     "url": "https://voicy.jp/channel/2834/6928490"
   },
   {
-    "id": "6899789",
-    "title": "AI時代を読む",
-    "date": "2025-08-08 06:30:06",
-    "date_iso": "2025-08-07T21:30:06.127062+00:00",
+    "id": "6942586",
+    "title": "『Shibuya_Zensen』の競争力はAIフル活用",
+    "date": "2025-08-02 06:30:12",
+    "date_iso": "2025-08-01T21:30:12.290941+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "14分前",
+    "original_date_text": "13分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6899789"
+    "url": "https://voicy.jp/channel/2834/6942586"
   },
   {
-    "id": "6903089",
-    "title": "NFTプロジェクト『Shibuya_Zensen』進捗",
-    "date": "2025-08-06 06:30:19",
-    "date_iso": "2025-08-05T21:30:19.137021+00:00",
+    "id": "6886283",
+    "title": "AIブラウザはAIエージェントのための高速道路",
+    "date": "2025-07-29 06:30:47",
+    "date_iso": "2025-07-28T21:30:47.881752+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "14分前",
+    "original_date_text": "13分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6903089"
+    "url": "https://voicy.jp/channel/2834/6886283"
   },
   {
-    "id": "6872639",
-    "title": "『Shibuya_Zensen』で狙う低価格帯NFTの需要",
-    "date": "2025-08-01 06:30:52",
-    "date_iso": "2025-07-31T21:30:52.568542+00:00",
+    "id": "6887292",
+    "title": "次はAIブラウザで世界が驚く",
+    "date": "2025-07-24 06:30:52",
+    "date_iso": "2025-07-23T21:30:52.720071+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "13分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6887292"
+  },
+  {
+    "id": "6867420",
+    "title": "NFTはデジコンに昇華する",
+    "date": "2025-07-23 06:30:31",
+    "date_iso": "2025-07-22T21:30:31.735316+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "13分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6867420"
+  },
+  {
+    "id": "6899039",
+    "title": "AI技術発展とモートの融解",
+    "date": "2025-07-22 06:30:36",
+    "date_iso": "2025-07-21T21:30:36.723816+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "13分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6899039"
+  },
+  {
+    "id": "6838286",
+    "title": "AIバイブコーディングのいま時点の限界",
+    "date": "2025-07-17 06:30:24",
+    "date_iso": "2025-07-16T21:30:24.776806+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "13分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6838286"
+  },
+  {
+    "id": "6788289",
+    "title": "AI音声生成が不気味の谷を超える",
+    "date": "2025-06-18 06:30:48",
+    "date_iso": "2025-06-17T21:30:48.707253+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "13分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6788289"
+  },
+  {
+    "id": "6873289",
+    "title": "AIクリエイターとプラットフォーム",
+    "date": "2025-07-31 06:30:49",
+    "date_iso": "2025-07-30T21:30:49.708874+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "13分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6873289"
+  },
+  {
+    "id": "6957788",
+    "title": "雑談回・ポーカーフェイス",
+    "date": "2025-08-07 06:30:26",
+    "date_iso": "2025-08-06T21:30:26.443476+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "13分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6957788"
+  },
+  {
+    "id": "6946017",
+    "title": "『Shibuya_Zensen』が低単価NFTである理由",
+    "date": "2025-08-05 06:30:54",
+    "date_iso": "2025-08-04T21:30:54.454996+00:00",
     "date_source": "hierarchical_extraction",
     "original_date_text": "14分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6872639"
+    "url": "https://voicy.jp/channel/2834/6946017"
   },
   {
     "id": "6874790",
@@ -1440,14 +1420,34 @@
     "url": "https://voicy.jp/channel/2834/6874790"
   },
   {
-    "id": "6946017",
-    "title": "『Shibuya_Zensen』が低単価NFTである理由",
-    "date": "2025-08-05 06:30:54",
-    "date_iso": "2025-08-04T21:30:54.454996+00:00",
+    "id": "6872639",
+    "title": "『Shibuya_Zensen』で狙う低価格帯NFTの需要",
+    "date": "2025-08-01 06:30:52",
+    "date_iso": "2025-07-31T21:30:52.568542+00:00",
     "date_source": "hierarchical_extraction",
     "original_date_text": "14分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6946017"
+    "url": "https://voicy.jp/channel/2834/6872639"
+  },
+  {
+    "id": "6903089",
+    "title": "NFTプロジェクト『Shibuya_Zensen』進捗",
+    "date": "2025-08-06 06:30:19",
+    "date_iso": "2025-08-05T21:30:19.137021+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "14分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6903089"
+  },
+  {
+    "id": "6899789",
+    "title": "AI時代を読む",
+    "date": "2025-08-08 06:30:06",
+    "date_iso": "2025-08-07T21:30:06.127062+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "14分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6899789"
   },
   {
     "id": "7959972",
@@ -1500,24 +1500,14 @@
     "url": "https://voicy.jp/channel/2834/6827291"
   },
   {
-    "id": "6634446",
-    "title": "AI雑感",
-    "date": "2025-04-26 18:01:02",
-    "date_iso": "2025-04-26T09:01:02.819351+00:00",
+    "id": "6623647",
+    "title": "続・AIヤバい、o3は何かを超えてきている件",
+    "date": "2025-04-19 18:00:47",
+    "date_iso": "2025-04-19T09:00:47.780673+00:00",
     "date_source": "hierarchical_extraction",
     "original_date_text": "38分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6634446"
-  },
-  {
-    "id": "6553470",
-    "title": "NFTはこれからどうなるのか",
-    "date": "2025-04-06 18:00:40",
-    "date_iso": "2025-04-06T09:00:40.197272+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "38分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6553470"
+    "url": "https://voicy.jp/channel/2834/6623647"
   },
   {
     "id": "6556060",
@@ -1530,104 +1520,24 @@
     "url": "https://voicy.jp/channel/2834/6556060"
   },
   {
-    "id": "6623647",
-    "title": "続・AIヤバい、o3は何かを超えてきている件",
-    "date": "2025-04-19 18:00:47",
-    "date_iso": "2025-04-19T09:00:47.780673+00:00",
+    "id": "6553470",
+    "title": "NFTはこれからどうなるのか",
+    "date": "2025-04-06 18:00:40",
+    "date_iso": "2025-04-06T09:00:40.197272+00:00",
     "date_source": "hierarchical_extraction",
     "original_date_text": "38分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6623647"
+    "url": "https://voicy.jp/channel/2834/6553470"
   },
   {
-    "id": "6594787",
-    "title": "雑談回",
-    "date": "2025-04-20 18:00:53",
-    "date_iso": "2025-04-20T09:00:53.524008+00:00",
+    "id": "6634446",
+    "title": "AI雑感",
+    "date": "2025-04-26 18:01:02",
+    "date_iso": "2025-04-26T09:01:02.819351+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "39分前",
+    "original_date_text": "38分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6594787"
-  },
-  {
-    "id": "6570521",
-    "title": "AIエージェント「Manus」にみるチャージ料金を考察",
-    "date": "2025-04-12 18:01:02",
-    "date_iso": "2025-04-12T09:01:02.345006+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "39分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6570521"
-  },
-  {
-    "id": "6652117",
-    "title": "ChatGPT o3は、もうプレAGI",
-    "date": "2025-04-27 18:00:23",
-    "date_iso": "2025-04-27T09:00:23.334681+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "39分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6652117"
-  },
-  {
-    "id": "6648383",
-    "title": "AI開発競争と資本主義",
-    "date": "2025-05-03 18:00:39",
-    "date_iso": "2025-05-03T09:00:39.313562+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "39分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6648383"
-  },
-  {
-    "id": "6491048",
-    "title": "雑談回",
-    "date": "2025-05-04 18:00:58",
-    "date_iso": "2025-05-04T09:00:58.136558+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "39分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6491048"
-  },
-  {
-    "id": "6661032",
-    "title": "NFTは終わったのか",
-    "date": "2025-05-10 18:00:24",
-    "date_iso": "2025-05-10T09:00:24.646154+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "39分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6661032"
-  },
-  {
-    "id": "6740845",
-    "title": "AI時代の希少性（AIによる実験的配信）",
-    "date": "2025-05-24 18:00:29",
-    "date_iso": "2025-05-24T09:00:29.826957+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "39分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6740845"
-  },
-  {
-    "id": "6709290",
-    "title": "雑談回",
-    "date": "2025-05-25 18:00:52",
-    "date_iso": "2025-05-25T09:00:52.485196+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "39分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6709290"
-  },
-  {
-    "id": "6889032",
-    "title": "AIブラウザでウェブから広告がなくなる？",
-    "date": "2025-08-23 18:00:35",
-    "date_iso": "2025-08-23T09:00:35.252503+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "39分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6889032"
+    "url": "https://voicy.jp/channel/2834/6634446"
   },
   {
     "id": "7010794",
@@ -1640,64 +1550,94 @@
     "url": "https://voicy.jp/channel/2834/7010794"
   },
   {
-    "id": "6683678",
+    "id": "6889032",
+    "title": "AIブラウザでウェブから広告がなくなる？",
+    "date": "2025-08-23 18:00:35",
+    "date_iso": "2025-08-23T09:00:35.252503+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "39分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6889032"
+  },
+  {
+    "id": "6709290",
     "title": "雑談回",
-    "date": "2025-06-08 18:00:53",
-    "date_iso": "2025-06-08T09:00:53.871307+00:00",
+    "date": "2025-05-25 18:00:52",
+    "date_iso": "2025-05-25T09:00:52.485196+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "40分前",
+    "original_date_text": "39分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6683678"
+    "url": "https://voicy.jp/channel/2834/6709290"
   },
   {
-    "id": "6749281",
-    "title": "AIと掛け合わせた2025年に挑戦したいNFT活用プロジェクト",
-    "date": "2025-06-07 18:00:31",
-    "date_iso": "2025-06-07T09:00:31.337284+00:00",
+    "id": "6740845",
+    "title": "AI時代の希少性（AIによる実験的配信）",
+    "date": "2025-05-24 18:00:29",
+    "date_iso": "2025-05-24T09:00:29.826957+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "40分前",
+    "original_date_text": "39分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6749281"
+    "url": "https://voicy.jp/channel/2834/6740845"
   },
   {
-    "id": "6619283",
-    "title": "続・ブロックチェーンでアニメ製作委員会をアップデートする意義",
-    "date": "2025-05-18 18:00:05",
-    "date_iso": "2025-05-18T09:00:05.025274+00:00",
+    "id": "6661032",
+    "title": "NFTは終わったのか",
+    "date": "2025-05-10 18:00:24",
+    "date_iso": "2025-05-10T09:00:24.646154+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "40分前",
+    "original_date_text": "39分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6619283"
+    "url": "https://voicy.jp/channel/2834/6661032"
   },
   {
-    "id": "6690285",
-    "title": "雑談回・AGIとSF的展開",
-    "date": "2025-05-17 18:00:15",
-    "date_iso": "2025-05-17T09:00:15.021381+00:00",
+    "id": "6491048",
+    "title": "雑談回",
+    "date": "2025-05-04 18:00:58",
+    "date_iso": "2025-05-04T09:00:58.136558+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "40分前",
+    "original_date_text": "39分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6690285"
+    "url": "https://voicy.jp/channel/2834/6491048"
   },
   {
-    "id": "6669030",
-    "title": "NotebookLMと今後の音声配信の世界",
-    "date": "2025-05-11 18:00:37",
-    "date_iso": "2025-05-11T09:00:37.911230+00:00",
+    "id": "6648383",
+    "title": "AI開発競争と資本主義",
+    "date": "2025-05-03 18:00:39",
+    "date_iso": "2025-05-03T09:00:39.313562+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "40分前",
+    "original_date_text": "39分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6669030"
+    "url": "https://voicy.jp/channel/2834/6648383"
   },
   {
-    "id": "6575711",
-    "title": "『裏・パジちゃんねる』Spotifyにもマルチ配信を開始しました",
-    "date": "2025-04-13 18:00:51",
-    "date_iso": "2025-04-13T09:00:51.150617+00:00",
+    "id": "6652117",
+    "title": "ChatGPT o3は、もうプレAGI",
+    "date": "2025-04-27 18:00:23",
+    "date_iso": "2025-04-27T09:00:23.334681+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "40分前",
+    "original_date_text": "39分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6575711"
+    "url": "https://voicy.jp/channel/2834/6652117"
+  },
+  {
+    "id": "6570521",
+    "title": "AIエージェント「Manus」にみるチャージ料金を考察",
+    "date": "2025-04-12 18:01:02",
+    "date_iso": "2025-04-12T09:01:02.345006+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "39分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6570521"
+  },
+  {
+    "id": "6594787",
+    "title": "雑談回",
+    "date": "2025-04-20 18:00:53",
+    "date_iso": "2025-04-20T09:00:53.524008+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "39分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6594787"
   },
   {
     "id": "6715214",
@@ -1710,184 +1650,64 @@
     "url": "https://voicy.jp/channel/2834/6715214"
   },
   {
-    "id": "6968294",
-    "title": "雑談回・Voicyについて考える",
-    "date": "2025-08-17 18:00:46",
-    "date_iso": "2025-08-17T09:00:46.247293+00:00",
+    "id": "6575711",
+    "title": "『裏・パジちゃんねる』Spotifyにもマルチ配信を開始しました",
+    "date": "2025-04-13 18:00:51",
+    "date_iso": "2025-04-13T09:00:51.150617+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "41分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6968294"
-  },
-  {
-    "id": "6964219",
-    "title": "2025年にNFTを欲しがる人の属性（事前登録受付中）",
-    "date": "2025-08-16 18:00:11",
-    "date_iso": "2025-08-16T09:00:11.542592+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "41分前",
+    "original_date_text": "40分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6964219"
+    "url": "https://voicy.jp/channel/2834/6575711"
   },
   {
-    "id": "6839007",
-    "title": "AGI実現後の未来の妄想",
-    "date": "2025-07-06 18:00:50",
-    "date_iso": "2025-07-06T09:00:50.826859+00:00",
+    "id": "6669030",
+    "title": "NotebookLMと今後の音声配信の世界",
+    "date": "2025-05-11 18:00:37",
+    "date_iso": "2025-05-11T09:00:37.911230+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "41分前",
+    "original_date_text": "40分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6669030"
+  },
+  {
+    "id": "6690285",
+    "title": "雑談回・AGIとSF的展開",
+    "date": "2025-05-17 18:00:15",
+    "date_iso": "2025-05-17T09:00:15.021381+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "40分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6690285"
+  },
+  {
+    "id": "6619283",
+    "title": "続・ブロックチェーンでアニメ製作委員会をアップデートする意義",
+    "date": "2025-05-18 18:00:05",
+    "date_iso": "2025-05-18T09:00:05.025274+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "40分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6619283"
+  },
+  {
+    "id": "6749281",
+    "title": "AIと掛け合わせた2025年に挑戦したいNFT活用プロジェクト",
+    "date": "2025-06-07 18:00:31",
+    "date_iso": "2025-06-07T09:00:31.337284+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "40分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6839007"
+    "url": "https://voicy.jp/channel/2834/6749281"
   },
   {
-    "id": "6841790",
-    "title": "GoogleがAIで本気出している件",
-    "date": "2025-07-05 18:00:32",
-    "date_iso": "2025-07-05T09:00:32.195233+00:00",
+    "id": "6683678",
+    "title": "雑談回",
+    "date": "2025-06-08 18:00:53",
+    "date_iso": "2025-06-08T09:00:53.871307+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "41分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6841790"
-  },
-  {
-    "id": "6839233",
-    "title": "コードを1行も書かず本格的な”音声SNS”を10日間で作った話",
-    "date": "2025-06-29 18:00:51",
-    "date_iso": "2025-06-29T09:00:51.975406+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "41分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6839233"
-  },
-  {
-    "id": "6796303",
-    "title": "SF的なAGI実現後の未来",
-    "date": "2025-06-22 18:00:58",
-    "date_iso": "2025-06-22T09:00:58.396790+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "41分前",
+    "original_date_text": "40分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6796303"
-  },
-  {
-    "id": "6702795",
-    "title": "AIが完全自動開発する未来（AI活用の実験的配信）",
-    "date": "2025-06-21 18:00:39",
-    "date_iso": "2025-06-21T09:00:39.362419+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "41分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6702795"
-  },
-  {
-    "id": "6755794",
-    "title": "AI時代に難しいを理解できる人間になる必要性",
-    "date": "2025-06-15 18:00:30",
-    "date_iso": "2025-06-15T09:00:30.651533+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "41分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6755794"
-  },
-  {
-    "id": "6599796",
-    "title": "イーサリアム財団の宮口あやさんがJoiさんの番組にご出演",
-    "date": "2025-04-18 18:00:29",
-    "date_iso": "2025-04-18T09:00:29.049777+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "41分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6599796"
-  },
-  {
-    "id": "6560775",
-    "title": "AI時代に必要なチカラを考えてAIに聞いてみたらため息が出た話",
-    "date": "2025-04-10 18:00:32",
-    "date_iso": "2025-04-10T09:00:32.413318+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "41分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6560775"
-  },
-  {
-    "id": "6557293",
-    "title": "ブロックチェーンとミームトークンとNFT",
-    "date": "2025-04-08 18:00:58",
-    "date_iso": "2025-04-08T09:00:58.026070+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "41分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6557293"
-  },
-  {
-    "id": "6554790",
-    "title": "AI雑談",
-    "date": "2025-04-03 18:00:22",
-    "date_iso": "2025-04-03T09:00:22.632479+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "41分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6554790"
-  },
-  {
-    "id": "6563953",
-    "title": "2025年春段階のAI自動開発",
-    "date": "2025-04-04 18:00:10",
-    "date_iso": "2025-04-04T09:00:10.048983+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "41分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6563953"
-  },
-  {
-    "id": "6582791",
-    "title": "続・AI時代に高めたい能力10選",
-    "date": "2025-04-17 18:00:52",
-    "date_iso": "2025-04-17T09:00:52.560937+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "41分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6582791"
-  },
-  {
-    "id": "6619962",
-    "title": "続・AIクローン時代が近づいている",
-    "date": "2025-04-21 18:00:16",
-    "date_iso": "2025-04-21T09:00:16.522079+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "41分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6619962"
-  },
-  {
-    "id": "6629793",
-    "title": "AIの気になるニュースと雑感",
-    "date": "2025-04-25 18:00:36",
-    "date_iso": "2025-04-25T09:00:36.731146+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "41分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6629793"
-  },
-  {
-    "id": "6669987",
-    "title": "AI活用で音声配信を自動生成してみた（ヤバすぎる実験的配信）",
-    "date": "2025-05-01 18:00:49",
-    "date_iso": "2025-05-01T09:00:49.106946+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "41分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6669987"
-  },
-  {
-    "id": "6706920",
-    "title": "AI時代にどう備えるのか",
-    "date": "2025-06-01 18:00:06",
-    "date_iso": "2025-06-01T09:00:06.457073+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "41分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6706920"
+    "url": "https://voicy.jp/channel/2834/6683678"
   },
   {
     "id": "6767792",
@@ -1900,194 +1720,184 @@
     "url": "https://voicy.jp/channel/2834/6767792"
   },
   {
-    "id": "7018792",
-    "title": "『Shibuya_Zensen』NFTの連載漫画”出演権”",
-    "date": "2025-08-22 18:00:40",
-    "date_iso": "2025-08-22T09:00:40.674784+00:00",
+    "id": "6706920",
+    "title": "AI時代にどう備えるのか",
+    "date": "2025-06-01 18:00:06",
+    "date_iso": "2025-06-01T09:00:06.457073+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "42分前",
+    "original_date_text": "41分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6706920"
+  },
+  {
+    "id": "6669987",
+    "title": "AI活用で音声配信を自動生成してみた（ヤバすぎる実験的配信）",
+    "date": "2025-05-01 18:00:49",
+    "date_iso": "2025-05-01T09:00:49.106946+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "41分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/7018792"
+    "url": "https://voicy.jp/channel/2834/6669987"
   },
   {
-    "id": "6906706",
-    "title": "AI性能はまだ止まらない",
-    "date": "2025-08-10 18:00:59",
-    "date_iso": "2025-08-10T09:00:59.299641+00:00",
+    "id": "6629793",
+    "title": "AIの気になるニュースと雑感",
+    "date": "2025-04-25 18:00:36",
+    "date_iso": "2025-04-25T09:00:36.731146+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "42分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6906706"
-  },
-  {
-    "id": "6938869",
-    "title": "ChatGPT5以降とバイブコーディング",
-    "date": "2025-08-09 18:00:13",
-    "date_iso": "2025-08-09T09:00:13.961536+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "42分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6938869"
-  },
-  {
-    "id": "6735329",
-    "title": "ビットコイン、ブロックチェーンは死なない",
-    "date": "2025-05-30 18:00:39",
-    "date_iso": "2025-05-30T09:00:39.086927+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "42分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6735329"
-  },
-  {
-    "id": "6707170",
-    "title": "AIが個人の過去データをすべて持つと・・・（AI生成による実験的配信",
-    "date": "2025-05-23 18:00:59",
-    "date_iso": "2025-05-23T09:00:59.344091+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "42分前",
+    "original_date_text": "41分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6707170"
+    "url": "https://voicy.jp/channel/2834/6629793"
   },
   {
-    "id": "6654291",
-    "title": "AGIとブランド",
-    "date": "2025-05-09 18:00:39",
-    "date_iso": "2025-05-09T09:00:39.514367+00:00",
+    "id": "6619962",
+    "title": "続・AIクローン時代が近づいている",
+    "date": "2025-04-21 18:00:16",
+    "date_iso": "2025-04-21T09:00:16.522079+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "42分前",
+    "original_date_text": "41分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6654291"
+    "url": "https://voicy.jp/channel/2834/6619962"
   },
   {
-    "id": "6644289",
-    "title": "AGIはどのように社会変革するのか",
-    "date": "2025-05-02 18:00:08",
-    "date_iso": "2025-05-02T09:00:08.954000+00:00",
+    "id": "6582791",
+    "title": "続・AI時代に高めたい能力10選",
+    "date": "2025-04-17 18:00:52",
+    "date_iso": "2025-04-17T09:00:52.560937+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "42分前",
+    "original_date_text": "41分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6644289"
+    "url": "https://voicy.jp/channel/2834/6582791"
   },
   {
-    "id": "6627926",
-    "title": "ビットコインとイーサリアム、投資的観点から考える",
-    "date": "2025-04-24 18:00:31",
-    "date_iso": "2025-04-24T09:00:31.021232+00:00",
+    "id": "6563953",
+    "title": "2025年春段階のAI自動開発",
+    "date": "2025-04-04 18:00:10",
+    "date_iso": "2025-04-04T09:00:10.048983+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "42分前",
+    "original_date_text": "41分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6627926"
+    "url": "https://voicy.jp/channel/2834/6563953"
   },
   {
-    "id": "6620302",
-    "title": "アニメ製作委員会をブロックチェーンで表現すると",
-    "date": "2025-04-22 18:00:07",
-    "date_iso": "2025-04-22T09:00:07.218974+00:00",
+    "id": "6554790",
+    "title": "AI雑談",
+    "date": "2025-04-03 18:00:22",
+    "date_iso": "2025-04-03T09:00:22.632479+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "42分前",
+    "original_date_text": "41分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6620302"
+    "url": "https://voicy.jp/channel/2834/6554790"
   },
   {
-    "id": "6607788",
-    "title": "Nouns方式のDAOを「取っ付きやすく」する",
-    "date": "2025-04-16 18:00:57",
-    "date_iso": "2025-04-16T09:00:57.116927+00:00",
+    "id": "6557293",
+    "title": "ブロックチェーンとミームトークンとNFT",
+    "date": "2025-04-08 18:00:58",
+    "date_iso": "2025-04-08T09:00:58.026070+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "42分前",
+    "original_date_text": "41分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6607788"
+    "url": "https://voicy.jp/channel/2834/6557293"
   },
   {
-    "id": "6596294",
-    "title": "最近のXは◯◯◯だよね",
-    "date": "2025-04-07 18:00:10",
-    "date_iso": "2025-04-07T09:00:10.877669+00:00",
+    "id": "6560775",
+    "title": "AI時代に必要なチカラを考えてAIに聞いてみたらため息が出た話",
+    "date": "2025-04-10 18:00:32",
+    "date_iso": "2025-04-10T09:00:32.413318+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "42分前",
+    "original_date_text": "41分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6596294"
+    "url": "https://voicy.jp/channel/2834/6560775"
   },
   {
-    "id": "6603286",
-    "title": "景気後退とゲームノミクス",
-    "date": "2025-04-09 18:00:57",
-    "date_iso": "2025-04-09T09:00:57.345997+00:00",
+    "id": "6599796",
+    "title": "イーサリアム財団の宮口あやさんがJoiさんの番組にご出演",
+    "date": "2025-04-18 18:00:29",
+    "date_iso": "2025-04-18T09:00:29.049777+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "42分前",
+    "original_date_text": "41分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6603286"
+    "url": "https://voicy.jp/channel/2834/6599796"
   },
   {
-    "id": "6412290",
-    "title": "続・NFTの未来",
-    "date": "2025-04-11 18:00:09",
-    "date_iso": "2025-04-11T09:00:09.319182+00:00",
+    "id": "6755794",
+    "title": "AI時代に難しいを理解できる人間になる必要性",
+    "date": "2025-06-15 18:00:30",
+    "date_iso": "2025-06-15T09:00:30.651533+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "42分前",
+    "original_date_text": "41分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6412290"
+    "url": "https://voicy.jp/channel/2834/6755794"
   },
   {
-    "id": "6611282",
-    "title": "NFTである理由",
-    "date": "2025-04-15 18:00:10",
-    "date_iso": "2025-04-15T09:00:10.443392+00:00",
+    "id": "6702795",
+    "title": "AIが完全自動開発する未来（AI活用の実験的配信）",
+    "date": "2025-06-21 18:00:39",
+    "date_iso": "2025-06-21T09:00:39.362419+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "42分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6611282"
-  },
-  {
-    "id": "6560788",
-    "title": "web3が実現しつつある",
-    "date": "2025-04-23 18:00:36",
-    "date_iso": "2025-04-23T09:00:36.928603+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "42分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6560788"
-  },
-  {
-    "id": "6648278",
-    "title": "続・AGI社会における再分配とブロックチェーン",
-    "date": "2025-04-30 18:00:49",
-    "date_iso": "2025-04-30T09:00:49.840094+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "42分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6648278"
-  },
-  {
-    "id": "6670056",
-    "title": "AI配信の現状と未来",
-    "date": "2025-05-08 18:00:49",
-    "date_iso": "2025-05-08T09:00:49.570826+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "42分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6670056"
-  },
-  {
-    "id": "6670789",
-    "title": "AIが変えるオンライン体験",
-    "date": "2025-05-14 18:00:49",
-    "date_iso": "2025-05-14T09:00:49.753792+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "42分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6670789"
-  },
-  {
-    "id": "6698350",
-    "title": "AIの3つの進化トレンドから未来を読む（AIによる実験的配信）",
-    "date": "2025-05-16 18:00:51",
-    "date_iso": "2025-05-16T09:00:51.228332+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "42分前",
+    "original_date_text": "41分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6698350"
+    "url": "https://voicy.jp/channel/2834/6702795"
+  },
+  {
+    "id": "6796303",
+    "title": "SF的なAGI実現後の未来",
+    "date": "2025-06-22 18:00:58",
+    "date_iso": "2025-06-22T09:00:58.396790+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "41分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6796303"
+  },
+  {
+    "id": "6839233",
+    "title": "コードを1行も書かず本格的な”音声SNS”を10日間で作った話",
+    "date": "2025-06-29 18:00:51",
+    "date_iso": "2025-06-29T09:00:51.975406+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "41分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6839233"
+  },
+  {
+    "id": "6841790",
+    "title": "GoogleがAIで本気出している件",
+    "date": "2025-07-05 18:00:32",
+    "date_iso": "2025-07-05T09:00:32.195233+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "41分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6841790"
+  },
+  {
+    "id": "6839007",
+    "title": "AGI実現後の未来の妄想",
+    "date": "2025-07-06 18:00:50",
+    "date_iso": "2025-07-06T09:00:50.826859+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "41分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6839007"
+  },
+  {
+    "id": "6964219",
+    "title": "2025年にNFTを欲しがる人の属性（事前登録受付中）",
+    "date": "2025-08-16 18:00:11",
+    "date_iso": "2025-08-16T09:00:11.542592+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "41分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6964219"
+  },
+  {
+    "id": "6968294",
+    "title": "雑談回・Voicyについて考える",
+    "date": "2025-08-17 18:00:46",
+    "date_iso": "2025-08-17T09:00:46.247293+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "41分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6968294"
   },
   {
     "id": "6833288",
@@ -2100,334 +1910,194 @@
     "url": "https://voicy.jp/channel/2834/6833288"
   },
   {
-    "id": "7029292",
-    "title": "WebX2025に参加して感じたこと",
-    "date": "2025-08-26 18:01:07",
-    "date_iso": "2025-08-26T09:01:07.580689+00:00",
+    "id": "6698350",
+    "title": "AIの3つの進化トレンドから未来を読む（AIによる実験的配信）",
+    "date": "2025-05-16 18:00:51",
+    "date_iso": "2025-05-16T09:00:51.228332+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
+    "original_date_text": "42分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/7029292"
+    "url": "https://voicy.jp/channel/2834/6698350"
   },
   {
-    "id": "7011806",
-    "title": "『Shibuya_Zensen』NFT販売中",
-    "date": "2025-08-20 18:00:19",
-    "date_iso": "2025-08-20T09:00:19.789810+00:00",
+    "id": "6670789",
+    "title": "AIが変えるオンライン体験",
+    "date": "2025-05-14 18:00:49",
+    "date_iso": "2025-05-14T09:00:49.753792+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
+    "original_date_text": "42分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6670789"
+  },
+  {
+    "id": "6670056",
+    "title": "AI配信の現状と未来",
+    "date": "2025-05-08 18:00:49",
+    "date_iso": "2025-05-08T09:00:49.570826+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "42分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6670056"
+  },
+  {
+    "id": "6648278",
+    "title": "続・AGI社会における再分配とブロックチェーン",
+    "date": "2025-04-30 18:00:49",
+    "date_iso": "2025-04-30T09:00:49.840094+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "42分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6648278"
+  },
+  {
+    "id": "6560788",
+    "title": "web3が実現しつつある",
+    "date": "2025-04-23 18:00:36",
+    "date_iso": "2025-04-23T09:00:36.928603+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "42分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6560788"
+  },
+  {
+    "id": "6611282",
+    "title": "NFTである理由",
+    "date": "2025-04-15 18:00:10",
+    "date_iso": "2025-04-15T09:00:10.443392+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "42分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6611282"
+  },
+  {
+    "id": "6412290",
+    "title": "続・NFTの未来",
+    "date": "2025-04-11 18:00:09",
+    "date_iso": "2025-04-11T09:00:09.319182+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "42分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6412290"
+  },
+  {
+    "id": "6603286",
+    "title": "景気後退とゲームノミクス",
+    "date": "2025-04-09 18:00:57",
+    "date_iso": "2025-04-09T09:00:57.345997+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "42分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6603286"
+  },
+  {
+    "id": "6596294",
+    "title": "最近のXは◯◯◯だよね",
+    "date": "2025-04-07 18:00:10",
+    "date_iso": "2025-04-07T09:00:10.877669+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "42分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6596294"
+  },
+  {
+    "id": "6607788",
+    "title": "Nouns方式のDAOを「取っ付きやすく」する",
+    "date": "2025-04-16 18:00:57",
+    "date_iso": "2025-04-16T09:00:57.116927+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "42分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6607788"
+  },
+  {
+    "id": "6620302",
+    "title": "アニメ製作委員会をブロックチェーンで表現すると",
+    "date": "2025-04-22 18:00:07",
+    "date_iso": "2025-04-22T09:00:07.218974+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "42分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6620302"
+  },
+  {
+    "id": "6627926",
+    "title": "ビットコインとイーサリアム、投資的観点から考える",
+    "date": "2025-04-24 18:00:31",
+    "date_iso": "2025-04-24T09:00:31.021232+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "42分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6627926"
+  },
+  {
+    "id": "6644289",
+    "title": "AGIはどのように社会変革するのか",
+    "date": "2025-05-02 18:00:08",
+    "date_iso": "2025-05-02T09:00:08.954000+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "42分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6644289"
+  },
+  {
+    "id": "6654291",
+    "title": "AGIとブランド",
+    "date": "2025-05-09 18:00:39",
+    "date_iso": "2025-05-09T09:00:39.514367+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "42分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6654291"
+  },
+  {
+    "id": "6707170",
+    "title": "AIが個人の過去データをすべて持つと・・・（AI生成による実験的配信",
+    "date": "2025-05-23 18:00:59",
+    "date_iso": "2025-05-23T09:00:59.344091+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "42分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/7011806"
+    "url": "https://voicy.jp/channel/2834/6707170"
   },
   {
-    "id": "6988389",
-    "title": "NFTゲーム攻略にChatGPT5を使ってみたら…",
-    "date": "2025-08-15 18:00:48",
-    "date_iso": "2025-08-15T09:00:48.580698+00:00",
+    "id": "6735329",
+    "title": "ビットコイン、ブロックチェーンは死なない",
+    "date": "2025-05-30 18:00:39",
+    "date_iso": "2025-05-30T09:00:39.086927+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
+    "original_date_text": "42分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6988389"
+    "url": "https://voicy.jp/channel/2834/6735329"
   },
   {
-    "id": "6813291",
-    "title": "Gemini APIの上限に困ってます",
-    "date": "2025-06-28 18:01:01",
-    "date_iso": "2025-06-28T09:01:01.760219+00:00",
+    "id": "6938869",
+    "title": "ChatGPT5以降とバイブコーディング",
+    "date": "2025-08-09 18:00:13",
+    "date_iso": "2025-08-09T09:00:13.961536+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
+    "original_date_text": "42分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6813291"
+    "url": "https://voicy.jp/channel/2834/6938869"
   },
   {
-    "id": "6807866",
-    "title": "ARグラスとAGIの悪魔合体",
-    "date": "2025-06-20 18:01:01",
-    "date_iso": "2025-06-20T09:01:01.768588+00:00",
+    "id": "6906706",
+    "title": "AI性能はまだ止まらない",
+    "date": "2025-08-10 18:00:59",
+    "date_iso": "2025-08-10T09:00:59.299641+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
+    "original_date_text": "42分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6807866"
+    "url": "https://voicy.jp/channel/2834/6906706"
   },
   {
-    "id": "6736577",
-    "title": "AI時代に起き出していること",
-    "date": "2025-06-14 18:00:58",
-    "date_iso": "2025-06-14T09:00:58.379654+00:00",
+    "id": "7018792",
+    "title": "『Shibuya_Zensen』NFTの連載漫画”出演権”",
+    "date": "2025-08-22 18:00:40",
+    "date_iso": "2025-08-22T09:00:40.674784+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6736577"
-  },
-  {
-    "id": "6764407",
-    "title": "AIにプロンプトを投げる行為と不可逆化な競争原理",
-    "date": "2025-06-12 18:01:03",
-    "date_iso": "2025-06-12T09:01:03.794847+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6764407"
-  },
-  {
-    "id": "6754264",
-    "title": "AI時代に無料化する世界（AIによる実験的配信",
-    "date": "2025-06-06 18:00:14",
-    "date_iso": "2025-06-06T09:00:14.141999+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
+    "original_date_text": "42分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6754264"
-  },
-  {
-    "id": "6728897",
-    "title": "いま再びNFTを考える２",
-    "date": "2025-05-27 18:00:28",
-    "date_iso": "2025-05-27T09:00:28.079833+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6728897"
-  },
-  {
-    "id": "6681790",
-    "title": "AI雑談",
-    "date": "2025-05-21 18:00:18",
-    "date_iso": "2025-05-21T09:00:18.225244+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6681790"
-  },
-  {
-    "id": "6670251",
-    "title": "NotebookLMの音声生成のポテンシャル",
-    "date": "2025-05-15 18:00:11",
-    "date_iso": "2025-05-15T09:00:11.170173+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6670251"
-  },
-  {
-    "id": "6696336",
-    "title": "「AIの進化の先」を対談形式で語る（実験的配信）",
-    "date": "2025-05-13 18:00:24",
-    "date_iso": "2025-05-13T09:00:24.592712+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6696336"
-  },
-  {
-    "id": "6656636",
-    "title": "ブロックチェーンは死なない、だが",
-    "date": "2025-05-07 18:00:58",
-    "date_iso": "2025-05-07T09:00:58.023152+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6656636"
-  },
-  {
-    "id": "6669696",
-    "title": "AIアバターが自律稼働する未来",
-    "date": "2025-05-05 18:00:52",
-    "date_iso": "2025-05-05T09:00:52.434132+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6669696"
-  },
-  {
-    "id": "6658294",
-    "title": "続・AIとブレストの実際",
-    "date": "2025-04-29 18:00:55",
-    "date_iso": "2025-04-29T09:00:55.686602+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6658294"
-  },
-  {
-    "id": "6609610",
-    "title": "続・AI化される社会でまだ残っている雑務",
-    "date": "2025-04-14 18:00:34",
-    "date_iso": "2025-04-14T09:00:34.152177+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6609610"
-  },
-  {
-    "id": "6413897",
-    "title": "メルカリNFTマーケットプレイスに見る摩擦の少ないサービス",
-    "date": "2025-04-03 06:30:35",
-    "date_iso": "2025-04-02T21:30:35.159867+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6413897"
-  },
-  {
-    "id": "6638283",
-    "title": "AI社会とブランディング",
-    "date": "2025-05-06 18:00:14",
-    "date_iso": "2025-05-06T09:00:14.182267+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6638283"
-  },
-  {
-    "id": "6628267",
-    "title": "AIで加速進化し続ける社会は大変すぎる",
-    "date": "2025-05-12 18:01:04",
-    "date_iso": "2025-05-12T09:01:04.630323+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6628267"
-  },
-  {
-    "id": "6697364",
-    "title": "AIがAIを加速する自己加速ループ（AIによる実験的配信）",
-    "date": "2025-05-20 18:00:43",
-    "date_iso": "2025-05-20T09:00:43.697072+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6697364"
-  },
-  {
-    "id": "6721284",
-    "title": "DAOと経年の強さ",
-    "date": "2025-05-22 18:00:20",
-    "date_iso": "2025-05-22T09:00:20.497187+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6721284"
-  },
-  {
-    "id": "6714945",
-    "title": "LINE Mini Dappに挑戦している話",
-    "date": "2025-05-28 18:00:47",
-    "date_iso": "2025-05-28T09:00:47.385870+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6714945"
-  },
-  {
-    "id": "6725286",
-    "title": "続・AI時代の序盤戦",
-    "date": "2025-05-29 18:00:19",
-    "date_iso": "2025-05-29T09:00:19.795022+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6725286"
-  },
-  {
-    "id": "6729234",
-    "title": "AI時代にNFTのあるべき姿を模索する",
-    "date": "2025-06-04 18:00:59",
-    "date_iso": "2025-06-04T09:00:59.840706+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6729234"
-  },
-  {
-    "id": "6747792",
-    "title": "GoogleのFlow TVにAI生成動画の未来を観た",
-    "date": "2025-06-05 18:00:38",
-    "date_iso": "2025-06-05T09:00:38.388305+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6747792"
-  },
-  {
-    "id": "6760837",
-    "title": "AI＆ヒューマノイド時代に希少性をどう保つのか（AIによる実験的配信）",
-    "date": "2025-06-13 18:00:44",
-    "date_iso": "2025-06-13T09:00:44.997283+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6760837"
-  },
-  {
-    "id": "6856111",
-    "title": "コンテンツ連動NFTプロジェクト",
-    "date": "2025-07-13 18:00:43",
-    "date_iso": "2025-07-13T09:00:43.055408+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6856111"
-  },
-  {
-    "id": "6839784",
-    "title": "AIバイブコーディングの習作『Mugen♾️Radio』で実装した機能",
-    "date": "2025-07-20 18:00:13",
-    "date_iso": "2025-07-20T09:00:13.697001+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6839784"
-  },
-  {
-    "id": "6859917",
-    "title": "雑談回",
-    "date": "2025-07-26 18:00:12",
-    "date_iso": "2025-07-26T09:00:12.233145+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6859917"
-  },
-  {
-    "id": "6895788",
-    "title": "AIへの注目と理解度のギャップ",
-    "date": "2025-07-27 18:00:50",
-    "date_iso": "2025-07-27T09:00:50.153818+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6895788"
-  },
-  {
-    "id": "6986788",
-    "title": "続・『Shibuya_Zensen』に込める新しいNFTの姿",
-    "date": "2025-08-19 18:00:20",
-    "date_iso": "2025-08-19T09:00:20.704345+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6986788"
-  },
-  {
-    "id": "6977795",
-    "title": "AI時代にブロックチェーンは良き",
-    "date": "2025-08-21 18:00:32",
-    "date_iso": "2025-08-21T09:00:32.434809+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6977795"
-  },
-  {
-    "id": "7017838",
-    "title": "NFTの未来",
-    "date": "2025-08-25 18:00:50",
-    "date_iso": "2025-08-25T09:00:50.728068+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "43分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/7017838"
+    "url": "https://voicy.jp/channel/2834/7018792"
   },
   {
     "id": "8255334",
@@ -2440,124 +2110,334 @@
     "url": "https://voicy.jp/channel/2834/8255334"
   },
   {
-    "id": "6920283",
-    "title": "AIと政治のスピード感",
-    "date": "2025-08-03 18:00:18",
-    "date_iso": "2025-08-03T09:00:18.806109+00:00",
+    "id": "7017838",
+    "title": "NFTの未来",
+    "date": "2025-08-25 18:00:50",
+    "date_iso": "2025-08-25T09:00:50.728068+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "44分前",
+    "original_date_text": "43分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/7017838"
+  },
+  {
+    "id": "6977795",
+    "title": "AI時代にブロックチェーンは良き",
+    "date": "2025-08-21 18:00:32",
+    "date_iso": "2025-08-21T09:00:32.434809+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "43分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6977795"
+  },
+  {
+    "id": "6986788",
+    "title": "続・『Shibuya_Zensen』に込める新しいNFTの姿",
+    "date": "2025-08-19 18:00:20",
+    "date_iso": "2025-08-19T09:00:20.704345+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "43分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6920283"
+    "url": "https://voicy.jp/channel/2834/6986788"
   },
   {
-    "id": "6808796",
-    "title": "AIバイブコーディングの実践から見えてきたもの",
-    "date": "2025-07-04 18:00:29",
-    "date_iso": "2025-07-04T09:00:29.040132+00:00",
+    "id": "6895788",
+    "title": "AIへの注目と理解度のギャップ",
+    "date": "2025-07-27 18:00:50",
+    "date_iso": "2025-07-27T09:00:50.153818+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "44分前",
+    "original_date_text": "43分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6808796"
+    "url": "https://voicy.jp/channel/2834/6895788"
   },
   {
-    "id": "6817288",
-    "title": "AIバイブコーディングで陥った罠",
-    "date": "2025-06-27 18:00:26",
-    "date_iso": "2025-06-27T09:00:26.079975+00:00",
+    "id": "6859917",
+    "title": "雑談回",
+    "date": "2025-07-26 18:00:12",
+    "date_iso": "2025-07-26T09:00:12.233145+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "44分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6817288"
-  },
-  {
-    "id": "6786036",
-    "title": "AI開発バイブコーディングの実践",
-    "date": "2025-06-19 18:00:32",
-    "date_iso": "2025-06-19T09:00:32.955810+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "44分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6786036"
-  },
-  {
-    "id": "6810181",
-    "title": "AI談義予告・放送作家SHOWGOさんコラボ",
-    "date": "2025-06-18 18:01:08",
-    "date_iso": "2025-06-18T09:01:08.292565+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "44分前",
+    "original_date_text": "43分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6810181"
+    "url": "https://voicy.jp/channel/2834/6859917"
   },
   {
-    "id": "6764281",
-    "title": "AIが高速化していくと何が起こるのか",
-    "date": "2025-06-11 18:00:34",
-    "date_iso": "2025-06-11T09:00:34.458987+00:00",
+    "id": "6839784",
+    "title": "AIバイブコーディングの習作『Mugen♾️Radio』で実装した機能",
+    "date": "2025-07-20 18:00:13",
+    "date_iso": "2025-07-20T09:00:13.697001+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "44分前",
+    "original_date_text": "43分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6764281"
+    "url": "https://voicy.jp/channel/2834/6839784"
   },
   {
-    "id": "6728290",
-    "title": "AIはどこまで進化してしまうのか",
-    "date": "2025-06-10 18:00:27",
-    "date_iso": "2025-06-10T09:00:27.778389+00:00",
+    "id": "6856111",
+    "title": "コンテンツ連動NFTプロジェクト",
+    "date": "2025-07-13 18:00:43",
+    "date_iso": "2025-07-13T09:00:43.055408+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "44分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6728290"
+    "original_date_text": "43分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6856111"
   },
   {
-    "id": "6758289",
-    "title": "AI活用と論破防止術",
-    "date": "2025-06-09 18:00:32",
-    "date_iso": "2025-06-09T09:00:32.778527+00:00",
+    "id": "6760837",
+    "title": "AI＆ヒューマノイド時代に希少性をどう保つのか（AIによる実験的配信）",
+    "date": "2025-06-13 18:00:44",
+    "date_iso": "2025-06-13T09:00:44.997283+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "44分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6758289"
+    "original_date_text": "43分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6760837"
   },
   {
-    "id": "6662285",
-    "title": "ChatGPT o3レベルが無料の世界",
-    "date": "2025-05-19 18:00:08",
-    "date_iso": "2025-05-19T09:00:08.601882+00:00",
+    "id": "6747792",
+    "title": "GoogleのFlow TVにAI生成動画の未来を観た",
+    "date": "2025-06-05 18:00:38",
+    "date_iso": "2025-06-05T09:00:38.388305+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "44分前",
+    "original_date_text": "43分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6662285"
+    "url": "https://voicy.jp/channel/2834/6747792"
   },
   {
-    "id": "6571294",
-    "title": "続・ブロックチェーンゲームのもうひとつのパターン",
-    "date": "2025-04-02 18:00:17",
-    "date_iso": "2025-04-02T09:00:17.430219+00:00",
+    "id": "6729234",
+    "title": "AI時代にNFTのあるべき姿を模索する",
+    "date": "2025-06-04 18:00:59",
+    "date_iso": "2025-06-04T09:00:59.840706+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "44分前",
+    "original_date_text": "43分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6571294"
+    "url": "https://voicy.jp/channel/2834/6729234"
   },
   {
-    "id": "6760931",
-    "title": "AIの自己改善ループと人間のお仕事",
-    "date": "2025-06-02 18:00:37",
-    "date_iso": "2025-06-02T09:00:37.198847+00:00",
+    "id": "6725286",
+    "title": "続・AI時代の序盤戦",
+    "date": "2025-05-29 18:00:19",
+    "date_iso": "2025-05-29T09:00:19.795022+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "44分前",
+    "original_date_text": "43分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6760931"
+    "url": "https://voicy.jp/channel/2834/6725286"
   },
   {
-    "id": "6764556",
-    "title": "AI時代とデジタル小作人（AIによる実験的配信",
-    "date": "2025-06-03 18:00:26",
-    "date_iso": "2025-06-03T09:00:26.493146+00:00",
+    "id": "6714945",
+    "title": "LINE Mini Dappに挑戦している話",
+    "date": "2025-05-28 18:00:47",
+    "date_iso": "2025-05-28T09:00:47.385870+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "44分前",
+    "original_date_text": "43分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6764556"
+    "url": "https://voicy.jp/channel/2834/6714945"
+  },
+  {
+    "id": "6721284",
+    "title": "DAOと経年の強さ",
+    "date": "2025-05-22 18:00:20",
+    "date_iso": "2025-05-22T09:00:20.497187+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "43分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6721284"
+  },
+  {
+    "id": "6697364",
+    "title": "AIがAIを加速する自己加速ループ（AIによる実験的配信）",
+    "date": "2025-05-20 18:00:43",
+    "date_iso": "2025-05-20T09:00:43.697072+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "43分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6697364"
+  },
+  {
+    "id": "6628267",
+    "title": "AIで加速進化し続ける社会は大変すぎる",
+    "date": "2025-05-12 18:01:04",
+    "date_iso": "2025-05-12T09:01:04.630323+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "43分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6628267"
+  },
+  {
+    "id": "6638283",
+    "title": "AI社会とブランディング",
+    "date": "2025-05-06 18:00:14",
+    "date_iso": "2025-05-06T09:00:14.182267+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "43分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6638283"
+  },
+  {
+    "id": "6413897",
+    "title": "メルカリNFTマーケットプレイスに見る摩擦の少ないサービス",
+    "date": "2025-04-03 06:30:35",
+    "date_iso": "2025-04-02T21:30:35.159867+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "43分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6413897"
+  },
+  {
+    "id": "6609610",
+    "title": "続・AI化される社会でまだ残っている雑務",
+    "date": "2025-04-14 18:00:34",
+    "date_iso": "2025-04-14T09:00:34.152177+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "43分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6609610"
+  },
+  {
+    "id": "6658294",
+    "title": "続・AIとブレストの実際",
+    "date": "2025-04-29 18:00:55",
+    "date_iso": "2025-04-29T09:00:55.686602+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "43分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6658294"
+  },
+  {
+    "id": "6669696",
+    "title": "AIアバターが自律稼働する未来",
+    "date": "2025-05-05 18:00:52",
+    "date_iso": "2025-05-05T09:00:52.434132+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "43分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6669696"
+  },
+  {
+    "id": "6656636",
+    "title": "ブロックチェーンは死なない、だが",
+    "date": "2025-05-07 18:00:58",
+    "date_iso": "2025-05-07T09:00:58.023152+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "43分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6656636"
+  },
+  {
+    "id": "6696336",
+    "title": "「AIの進化の先」を対談形式で語る（実験的配信）",
+    "date": "2025-05-13 18:00:24",
+    "date_iso": "2025-05-13T09:00:24.592712+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "43分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6696336"
+  },
+  {
+    "id": "6670251",
+    "title": "NotebookLMの音声生成のポテンシャル",
+    "date": "2025-05-15 18:00:11",
+    "date_iso": "2025-05-15T09:00:11.170173+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "43分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6670251"
+  },
+  {
+    "id": "6681790",
+    "title": "AI雑談",
+    "date": "2025-05-21 18:00:18",
+    "date_iso": "2025-05-21T09:00:18.225244+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "43分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6681790"
+  },
+  {
+    "id": "6728897",
+    "title": "いま再びNFTを考える２",
+    "date": "2025-05-27 18:00:28",
+    "date_iso": "2025-05-27T09:00:28.079833+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "43分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6728897"
+  },
+  {
+    "id": "6754264",
+    "title": "AI時代に無料化する世界（AIによる実験的配信",
+    "date": "2025-06-06 18:00:14",
+    "date_iso": "2025-06-06T09:00:14.141999+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "43分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6754264"
+  },
+  {
+    "id": "6764407",
+    "title": "AIにプロンプトを投げる行為と不可逆化な競争原理",
+    "date": "2025-06-12 18:01:03",
+    "date_iso": "2025-06-12T09:01:03.794847+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "43分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6764407"
+  },
+  {
+    "id": "6736577",
+    "title": "AI時代に起き出していること",
+    "date": "2025-06-14 18:00:58",
+    "date_iso": "2025-06-14T09:00:58.379654+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "43分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6736577"
+  },
+  {
+    "id": "6807866",
+    "title": "ARグラスとAGIの悪魔合体",
+    "date": "2025-06-20 18:01:01",
+    "date_iso": "2025-06-20T09:01:01.768588+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "43分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6807866"
+  },
+  {
+    "id": "6813291",
+    "title": "Gemini APIの上限に困ってます",
+    "date": "2025-06-28 18:01:01",
+    "date_iso": "2025-06-28T09:01:01.760219+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "43分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6813291"
+  },
+  {
+    "id": "6988389",
+    "title": "NFTゲーム攻略にChatGPT5を使ってみたら…",
+    "date": "2025-08-15 18:00:48",
+    "date_iso": "2025-08-15T09:00:48.580698+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "43分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6988389"
+  },
+  {
+    "id": "7011806",
+    "title": "『Shibuya_Zensen』NFT販売中",
+    "date": "2025-08-20 18:00:19",
+    "date_iso": "2025-08-20T09:00:19.789810+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "43分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/7011806"
+  },
+  {
+    "id": "7029292",
+    "title": "WebX2025に参加して感じたこと",
+    "date": "2025-08-26 18:01:07",
+    "date_iso": "2025-08-26T09:01:07.580689+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "43分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/7029292"
   },
   {
     "id": "6919785",
@@ -2570,84 +2450,124 @@
     "url": "https://voicy.jp/channel/2834/6919785"
   },
   {
-    "id": "6958797",
-    "title": "『Shibuya_Zensen』はぶっちゃけ…",
-    "date": "2025-08-13 18:00:47",
-    "date_iso": "2025-08-13T09:00:47.810849+00:00",
+    "id": "6764556",
+    "title": "AI時代とデジタル小作人（AIによる実験的配信",
+    "date": "2025-06-03 18:00:26",
+    "date_iso": "2025-06-03T09:00:26.493146+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "45分前",
+    "original_date_text": "44分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6958797"
+    "url": "https://voicy.jp/channel/2834/6764556"
   },
   {
-    "id": "6928701",
-    "title": "AIとブロックチェーンとコンテンツ",
-    "date": "2025-08-12 18:00:18",
-    "date_iso": "2025-08-12T09:00:18.589649+00:00",
+    "id": "6760931",
+    "title": "AIの自己改善ループと人間のお仕事",
+    "date": "2025-06-02 18:00:37",
+    "date_iso": "2025-06-02T09:00:37.198847+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "45分前",
+    "original_date_text": "44分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6928701"
+    "url": "https://voicy.jp/channel/2834/6760931"
   },
   {
-    "id": "6804295",
-    "title": "AIバイブコーディングでいかに運用するか",
-    "date": "2025-07-08 18:00:43",
-    "date_iso": "2025-07-08T09:00:43.290630+00:00",
+    "id": "6571294",
+    "title": "続・ブロックチェーンゲームのもうひとつのパターン",
+    "date": "2025-04-02 18:00:17",
+    "date_iso": "2025-04-02T09:00:17.430219+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "45分前",
+    "original_date_text": "44分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6804295"
+    "url": "https://voicy.jp/channel/2834/6571294"
   },
   {
-    "id": "6821156",
-    "title": "AIバイブコーディングとプラットフォームの安心感",
-    "date": "2025-07-03 18:01:06",
-    "date_iso": "2025-07-03T09:01:06.536476+00:00",
+    "id": "6662285",
+    "title": "ChatGPT o3レベルが無料の世界",
+    "date": "2025-05-19 18:00:08",
+    "date_iso": "2025-05-19T09:00:08.601882+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "45分前",
+    "original_date_text": "44分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6821156"
+    "url": "https://voicy.jp/channel/2834/6662285"
   },
   {
-    "id": "6805790",
-    "title": "AIバイブコーディングで本格アプリを作ろうと思った理由",
-    "date": "2025-06-26 18:00:23",
-    "date_iso": "2025-06-26T09:00:23.889373+00:00",
+    "id": "6758289",
+    "title": "AI活用と論破防止術",
+    "date": "2025-06-09 18:00:32",
+    "date_iso": "2025-06-09T09:00:32.778527+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "45分前",
+    "original_date_text": "44分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6805790"
+    "url": "https://voicy.jp/channel/2834/6758289"
   },
   {
-    "id": "6795299",
-    "title": "AIバイブコーディングの実践的小技",
-    "date": "2025-06-24 18:00:46",
-    "date_iso": "2025-06-24T09:00:46.904411+00:00",
+    "id": "6728290",
+    "title": "AIはどこまで進化してしまうのか",
+    "date": "2025-06-10 18:00:27",
+    "date_iso": "2025-06-10T09:00:27.778389+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "45分前",
+    "original_date_text": "44分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6795299"
+    "url": "https://voicy.jp/channel/2834/6728290"
   },
   {
-    "id": "6754247",
-    "title": "AIによる無限コンテンツ生成PDCA",
-    "date": "2025-06-17 18:00:17",
-    "date_iso": "2025-06-17T09:00:17.158854+00:00",
+    "id": "6764281",
+    "title": "AIが高速化していくと何が起こるのか",
+    "date": "2025-06-11 18:00:34",
+    "date_iso": "2025-06-11T09:00:34.458987+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "45分前",
+    "original_date_text": "44分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6754247"
+    "url": "https://voicy.jp/channel/2834/6764281"
   },
   {
-    "id": "6876366",
-    "title": "【後編】AI対談：スペシャルゲスト・Sakaish氏",
-    "date": "2025-07-10 18:00:50",
-    "date_iso": "2025-07-10T09:00:50.546050+00:00",
+    "id": "6810181",
+    "title": "AI談義予告・放送作家SHOWGOさんコラボ",
+    "date": "2025-06-18 18:01:08",
+    "date_iso": "2025-06-18T09:01:08.292565+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "45分前",
+    "original_date_text": "44分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6876366"
+    "url": "https://voicy.jp/channel/2834/6810181"
+  },
+  {
+    "id": "6786036",
+    "title": "AI開発バイブコーディングの実践",
+    "date": "2025-06-19 18:00:32",
+    "date_iso": "2025-06-19T09:00:32.955810+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "44分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6786036"
+  },
+  {
+    "id": "6817288",
+    "title": "AIバイブコーディングで陥った罠",
+    "date": "2025-06-27 18:00:26",
+    "date_iso": "2025-06-27T09:00:26.079975+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "44分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6817288"
+  },
+  {
+    "id": "6808796",
+    "title": "AIバイブコーディングの実践から見えてきたもの",
+    "date": "2025-07-04 18:00:29",
+    "date_iso": "2025-07-04T09:00:29.040132+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "44分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6808796"
+  },
+  {
+    "id": "6920283",
+    "title": "AIと政治のスピード感",
+    "date": "2025-08-03 18:00:18",
+    "date_iso": "2025-08-03T09:00:18.806109+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "44分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6920283"
   },
   {
     "id": "6863506",
@@ -2660,84 +2580,84 @@
     "url": "https://voicy.jp/channel/2834/6863506"
   },
   {
-    "id": "6946286",
-    "title": "続・『Shibuya_Zensen』のあえての話",
-    "date": "2025-08-14 18:00:37",
-    "date_iso": "2025-08-14T09:00:37.469483+00:00",
+    "id": "6876366",
+    "title": "【後編】AI対談：スペシャルゲスト・Sakaish氏",
+    "date": "2025-07-10 18:00:50",
+    "date_iso": "2025-07-10T09:00:50.546050+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "46分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6946286"
-  },
-  {
-    "id": "6863703",
-    "title": "【後編】AIバイブコーティング対談：スペシャルゲスト・コムギ氏",
-    "date": "2025-07-07 18:00:32",
-    "date_iso": "2025-07-07T09:00:32.835249+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "46分前",
+    "original_date_text": "45分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6863703"
+    "url": "https://voicy.jp/channel/2834/6876366"
   },
   {
-    "id": "6847786",
-    "title": "続・対談から考えたAIバイブコーディングの未来",
-    "date": "2025-07-02 18:00:17",
-    "date_iso": "2025-07-02T09:00:17.270787+00:00",
+    "id": "6754247",
+    "title": "AIによる無限コンテンツ生成PDCA",
+    "date": "2025-06-17 18:00:17",
+    "date_iso": "2025-06-17T09:00:17.158854+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "46分前",
+    "original_date_text": "45分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6847786"
+    "url": "https://voicy.jp/channel/2834/6754247"
   },
   {
-    "id": "6808561",
-    "title": "AIと音声コンテンツ",
-    "date": "2025-07-01 18:00:13",
-    "date_iso": "2025-07-01T09:00:13.290269+00:00",
+    "id": "6795299",
+    "title": "AIバイブコーディングの実践的小技",
+    "date": "2025-06-24 18:00:46",
+    "date_iso": "2025-06-24T09:00:46.904411+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "46分前",
+    "original_date_text": "45分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6808561"
+    "url": "https://voicy.jp/channel/2834/6795299"
   },
   {
-    "id": "6846538",
-    "title": "AIバイブコーディングの長文ブログ記事を書きました",
-    "date": "2025-06-30 18:00:44",
-    "date_iso": "2025-06-30T09:00:44.542842+00:00",
+    "id": "6805790",
+    "title": "AIバイブコーディングで本格アプリを作ろうと思った理由",
+    "date": "2025-06-26 18:00:23",
+    "date_iso": "2025-06-26T09:00:23.889373+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "46分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6846538"
-  },
-  {
-    "id": "6823786",
-    "title": "続・AIバイブ・コーディング実践で苦戦したこと",
-    "date": "2025-06-25 18:00:54",
-    "date_iso": "2025-06-25T09:00:54.276737+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "46分前",
+    "original_date_text": "45分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6823786"
+    "url": "https://voicy.jp/channel/2834/6805790"
   },
   {
-    "id": "6796433",
-    "title": "続・AI開発バイブコーディングはどこまで発展するのか",
-    "date": "2025-06-23 18:00:21",
-    "date_iso": "2025-06-23T09:00:21.170958+00:00",
+    "id": "6821156",
+    "title": "AIバイブコーディングとプラットフォームの安心感",
+    "date": "2025-07-03 18:01:06",
+    "date_iso": "2025-07-03T09:01:06.536476+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "46分前",
+    "original_date_text": "45分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6796433"
+    "url": "https://voicy.jp/channel/2834/6821156"
   },
   {
-    "id": "6792767",
-    "title": "続・AIバイブコーディングで実装できたこと",
-    "date": "2025-06-16 18:00:31",
-    "date_iso": "2025-06-16T09:00:31.325795+00:00",
+    "id": "6804295",
+    "title": "AIバイブコーディングでいかに運用するか",
+    "date": "2025-07-08 18:00:43",
+    "date_iso": "2025-07-08T09:00:43.290630+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "46分前",
+    "original_date_text": "45分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6792767"
+    "url": "https://voicy.jp/channel/2834/6804295"
+  },
+  {
+    "id": "6928701",
+    "title": "AIとブロックチェーンとコンテンツ",
+    "date": "2025-08-12 18:00:18",
+    "date_iso": "2025-08-12T09:00:18.589649+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "45分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6928701"
+  },
+  {
+    "id": "6958797",
+    "title": "『Shibuya_Zensen』はぶっちゃけ…",
+    "date": "2025-08-13 18:00:47",
+    "date_iso": "2025-08-13T09:00:47.810849+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "45分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6958797"
   },
   {
     "id": "6824839",
@@ -2750,14 +2670,84 @@
     "url": "https://voicy.jp/channel/2834/6824839"
   },
   {
-    "id": "6999298",
-    "title": "スペシャルゲスト：メルコインCEO中村さんと対談：『Shibuya_Zensen』メルカリでNFT販売記念",
-    "date": "2025-08-18 18:00:39",
-    "date_iso": "2025-08-18T09:00:39.959800+00:00",
+    "id": "6792767",
+    "title": "続・AIバイブコーディングで実装できたこと",
+    "date": "2025-06-16 18:00:31",
+    "date_iso": "2025-06-16T09:00:31.325795+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "47分前",
+    "original_date_text": "46分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6792767"
+  },
+  {
+    "id": "6796433",
+    "title": "続・AI開発バイブコーディングはどこまで発展するのか",
+    "date": "2025-06-23 18:00:21",
+    "date_iso": "2025-06-23T09:00:21.170958+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "46分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6796433"
+  },
+  {
+    "id": "6823786",
+    "title": "続・AIバイブ・コーディング実践で苦戦したこと",
+    "date": "2025-06-25 18:00:54",
+    "date_iso": "2025-06-25T09:00:54.276737+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "46分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6823786"
+  },
+  {
+    "id": "6846538",
+    "title": "AIバイブコーディングの長文ブログ記事を書きました",
+    "date": "2025-06-30 18:00:44",
+    "date_iso": "2025-06-30T09:00:44.542842+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "46分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6999298"
+    "url": "https://voicy.jp/channel/2834/6846538"
+  },
+  {
+    "id": "6808561",
+    "title": "AIと音声コンテンツ",
+    "date": "2025-07-01 18:00:13",
+    "date_iso": "2025-07-01T09:00:13.290269+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "46分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6808561"
+  },
+  {
+    "id": "6847786",
+    "title": "続・対談から考えたAIバイブコーディングの未来",
+    "date": "2025-07-02 18:00:17",
+    "date_iso": "2025-07-02T09:00:17.270787+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "46分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6847786"
+  },
+  {
+    "id": "6863703",
+    "title": "【後編】AIバイブコーティング対談：スペシャルゲスト・コムギ氏",
+    "date": "2025-07-07 18:00:32",
+    "date_iso": "2025-07-07T09:00:32.835249+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "46分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6863703"
+  },
+  {
+    "id": "6946286",
+    "title": "続・『Shibuya_Zensen』のあえての話",
+    "date": "2025-08-14 18:00:37",
+    "date_iso": "2025-08-14T09:00:37.469483+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "46分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6946286"
   },
   {
     "id": "6796306",
@@ -2770,44 +2760,14 @@
     "url": "https://voicy.jp/channel/2834/6796306"
   },
   {
-    "id": "6889288",
-    "title": "NFTに投機熱は必要か",
-    "date": "2025-07-16 18:00:53",
-    "date_iso": "2025-07-16T09:00:53.412620+00:00",
+    "id": "6999298",
+    "title": "スペシャルゲスト：メルコインCEO中村さんと対談：『Shibuya_Zensen』メルカリでNFT販売記念",
+    "date": "2025-08-18 18:00:39",
+    "date_iso": "2025-08-18T09:00:39.959800+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "48分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6889288"
-  },
-  {
-    "id": "6902957",
-    "title": "続・イーサリアムからのNFTゲームの流れ",
-    "date": "2025-07-18 18:00:14",
-    "date_iso": "2025-07-18T09:00:14.677378+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "48分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6902957"
-  },
-  {
-    "id": "6904292",
-    "title": "続・AI技術発展とモートの融解",
-    "date": "2025-07-22 18:00:57",
-    "date_iso": "2025-07-22T09:00:57.358522+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "48分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6904292"
-  },
-  {
-    "id": "6878758",
-    "title": "AGIと利用用途別の頭打ち",
-    "date": "2025-07-24 18:00:27",
-    "date_iso": "2025-07-24T09:00:27.345576+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "48分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6878758"
+    "original_date_text": "47分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6999298"
   },
   {
     "id": "6821554",
@@ -2820,84 +2780,44 @@
     "url": "https://voicy.jp/channel/2834/6821554"
   },
   {
-    "id": "7956078",
-    "title": "【パジしょご#38】GPT5.6の深堀りとイーロン・マスクの野望＋7/9横浜イベント開催など【中編】",
-    "date": "2026-07-02 06:30:10",
-    "date_iso": "2026-07-01T21:30:10.758690+00:00",
+    "id": "6878758",
+    "title": "AGIと利用用途別の頭打ち",
+    "date": "2025-07-24 18:00:27",
+    "date_iso": "2025-07-24T09:00:27.345576+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#38】GPT5.6の深堀りとイーロン・マスクの野望＋7/9横浜イベント開催など【中編】\n33分・49分前・ 20再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/7956078"
-  },
-  {
-    "id": "6931283",
-    "title": "AIと資産と権限",
-    "date": "2025-08-11 18:00:20",
-    "date_iso": "2025-08-11T09:00:20.840515+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "49分前",
+    "original_date_text": "48分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6931283"
+    "url": "https://voicy.jp/channel/2834/6878758"
   },
   {
-    "id": "6894296",
-    "title": "AIブラウザで世界が変わる理由",
-    "date": "2025-08-08 18:00:58",
-    "date_iso": "2025-08-08T09:00:58.304910+00:00",
+    "id": "6904292",
+    "title": "続・AI技術発展とモートの融解",
+    "date": "2025-07-22 18:00:57",
+    "date_iso": "2025-07-22T09:00:57.358522+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "49分前",
+    "original_date_text": "48分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6894296"
+    "url": "https://voicy.jp/channel/2834/6904292"
   },
   {
-    "id": "6936973",
-    "title": "イーサリアムは”デジタルオイル”",
-    "date": "2025-08-07 18:00:54",
-    "date_iso": "2025-08-07T09:00:54.348440+00:00",
+    "id": "6902957",
+    "title": "続・イーサリアムからのNFTゲームの流れ",
+    "date": "2025-07-18 18:00:14",
+    "date_iso": "2025-07-18T09:00:14.677378+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "49分前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6936973"
-  },
-  {
-    "id": "6899273",
-    "title": "AIブラウザによってWebサイトのUIが溶ける",
-    "date": "2025-07-31 18:00:22",
-    "date_iso": "2025-07-31T09:00:22.592030+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "49分前",
+    "original_date_text": "48分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6899273"
+    "url": "https://voicy.jp/channel/2834/6902957"
   },
   {
-    "id": "6872769",
-    "title": "AIによる自律的ブランドの可能性",
-    "date": "2025-07-29 18:00:27",
-    "date_iso": "2025-07-29T09:00:27.731099+00:00",
+    "id": "6889288",
+    "title": "NFTに投機熱は必要か",
+    "date": "2025-07-16 18:00:53",
+    "date_iso": "2025-07-16T09:00:53.412620+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "49分前",
+    "original_date_text": "48分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6872769"
-  },
-  {
-    "id": "6858788",
-    "title": "人類はASIのブートローダー",
-    "date": "2025-07-14 18:01:05",
-    "date_iso": "2025-07-14T09:01:05.196571+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "49分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6858788"
-  },
-  {
-    "id": "6874534",
-    "title": "AI時代のブランド構築",
-    "date": "2025-07-23 18:00:52",
-    "date_iso": "2025-07-23T09:00:52.696394+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "49分前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6874534"
+    "url": "https://voicy.jp/channel/2834/6889288"
   },
   {
     "id": "6878756",
@@ -2910,44 +2830,84 @@
     "url": "https://voicy.jp/channel/2834/6878756"
   },
   {
-    "id": "6908165",
-    "title": "NFTとキャラクターIP",
-    "date": "2025-08-05 18:01:03",
-    "date_iso": "2025-08-05T09:01:03.264817+00:00",
+    "id": "6874534",
+    "title": "AI時代のブランド構築",
+    "date": "2025-07-23 18:00:52",
+    "date_iso": "2025-07-23T09:00:52.696394+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "50分前",
+    "original_date_text": "49分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6908165"
+    "url": "https://voicy.jp/channel/2834/6874534"
   },
   {
-    "id": "6878296",
-    "title": "AIの自律性、そろそろ社会問題化しそう",
-    "date": "2025-07-15 18:00:47",
-    "date_iso": "2025-07-15T09:00:47.058681+00:00",
+    "id": "6858788",
+    "title": "人類はASIのブートローダー",
+    "date": "2025-07-14 18:01:05",
+    "date_iso": "2025-07-14T09:01:05.196571+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "50分前",
+    "original_date_text": "49分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6878296"
+    "url": "https://voicy.jp/channel/2834/6858788"
   },
   {
-    "id": "6913795",
-    "title": "『メタバース麻雀』と「何切る」とSNS",
-    "date": "2025-07-21 18:00:53",
-    "date_iso": "2025-07-21T09:00:53.000379+00:00",
+    "id": "6872769",
+    "title": "AIによる自律的ブランドの可能性",
+    "date": "2025-07-29 18:00:27",
+    "date_iso": "2025-07-29T09:00:27.731099+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "50分前",
+    "original_date_text": "49分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6872769"
+  },
+  {
+    "id": "6899273",
+    "title": "AIブラウザによってWebサイトのUIが溶ける",
+    "date": "2025-07-31 18:00:22",
+    "date_iso": "2025-07-31T09:00:22.592030+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "49分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6899273"
+  },
+  {
+    "id": "6936973",
+    "title": "イーサリアムは”デジタルオイル”",
+    "date": "2025-08-07 18:00:54",
+    "date_iso": "2025-08-07T09:00:54.348440+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "49分前",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6913795"
+    "url": "https://voicy.jp/channel/2834/6936973"
   },
   {
-    "id": "6933789",
-    "title": "イーサロックに見るNFT",
-    "date": "2025-07-28 18:00:31",
-    "date_iso": "2025-07-28T09:00:31.086461+00:00",
+    "id": "6894296",
+    "title": "AIブラウザで世界が変わる理由",
+    "date": "2025-08-08 18:00:58",
+    "date_iso": "2025-08-08T09:00:58.304910+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "50分前",
+    "original_date_text": "49分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6933789"
+    "url": "https://voicy.jp/channel/2834/6894296"
+  },
+  {
+    "id": "6931283",
+    "title": "AIと資産と権限",
+    "date": "2025-08-11 18:00:20",
+    "date_iso": "2025-08-11T09:00:20.840515+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "49分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6931283"
+  },
+  {
+    "id": "7956078",
+    "title": "【パジしょご#38】GPT5.6の深堀りとイーロン・マスクの野望＋7/9横浜イベント開催など【中編】",
+    "date": "2026-07-02 06:30:10",
+    "date_iso": "2026-07-01T21:30:10.758690+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "【パジしょご#38】GPT5.6の深堀りとイーロン・マスクの野望＋7/9横浜イベント開催など【中編】\n33分・49分前・ 20再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/7956078"
   },
   {
     "id": "7927604",
@@ -2960,14 +2920,44 @@
     "url": "https://voicy.jp/channel/2834/7927604"
   },
   {
-    "id": "6945779",
-    "title": "AIで日本社会は変わるのか",
-    "date": "2025-08-06 18:00:52",
-    "date_iso": "2025-08-06T09:00:52.288736+00:00",
+    "id": "6933789",
+    "title": "イーサロックに見るNFT",
+    "date": "2025-07-28 18:00:31",
+    "date_iso": "2025-07-28T09:00:31.086461+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "51分前",
+    "original_date_text": "50分前",
     "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6945779"
+    "url": "https://voicy.jp/channel/2834/6933789"
+  },
+  {
+    "id": "6913795",
+    "title": "『メタバース麻雀』と「何切る」とSNS",
+    "date": "2025-07-21 18:00:53",
+    "date_iso": "2025-07-21T09:00:53.000379+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "50分前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6913795"
+  },
+  {
+    "id": "6878296",
+    "title": "AIの自律性、そろそろ社会問題化しそう",
+    "date": "2025-07-15 18:00:47",
+    "date_iso": "2025-07-15T09:00:47.058681+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "50分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6878296"
+  },
+  {
+    "id": "6908165",
+    "title": "NFTとキャラクターIP",
+    "date": "2025-08-05 18:01:03",
+    "date_iso": "2025-08-05T09:01:03.264817+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "50分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6908165"
   },
   {
     "id": "6913402",
@@ -2978,6 +2968,16 @@
     "original_date_text": "51分前",
     "is_premium": false,
     "url": "https://voicy.jp/channel/2834/6913402"
+  },
+  {
+    "id": "6945779",
+    "title": "AIで日本社会は変わるのか",
+    "date": "2025-08-06 18:00:52",
+    "date_iso": "2025-08-06T09:00:52.288736+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "51分前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6945779"
   },
   {
     "id": "7879120",
@@ -3000,304 +3000,14 @@
     "url": "https://voicy.jp/channel/2834/6937782"
   },
   {
-    "id": "8392369",
-    "title": "【パジしょご#73】RSI目前？社会混乱やセキュリティ対策やコンテンツの未来は【後編】",
-    "date": "2026-11-12 06:57:46",
-    "date_iso": "2026-11-11T21:57:46.512299+00:00",
+    "id": "8392370",
+    "title": "【パジしょご#72】RSI目前？社会混乱やセキュリティ対策やコンテンツの未来は【中編】",
+    "date": "2026-11-10 06:38:12",
+    "date_iso": "2026-11-09T21:38:12.805054+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#73】RSI目前？社会混乱やセキュリティ対策やコンテンツの未来は【後編】\n32分・1時間前・ 37再生",
+    "original_date_text": "【パジしょご#72】RSI目前？社会混乱やセキュリティ対策やコンテンツの未来は【中編】\n32分・1時間前・ 25再生",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/8392369"
-  },
-  {
-    "id": "8321301",
-    "title": "【パジしょご#67】AIで人類滅亡する？特別ゲスト林央さんに詳しく聞いてみた【後編】",
-    "date": "2026-10-23 06:38:34",
-    "date_iso": "2026-10-22T21:38:34.095297+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#67】AIで人類滅亡する？特別ゲスト林央さんに詳しく聞いてみた【後編】\n34分・1時間前・ 30再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/8321301"
-  },
-  {
-    "id": "8315188",
-    "title": "【パジしょご#66】AIで人類滅亡する？特別ゲスト林央さんに詳しく聞いてみた【中後編】",
-    "date": "2026-10-22 06:36:30",
-    "date_iso": "2026-10-21T21:36:30.368964+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#66】AIで人類滅亡する？特別ゲスト林央さんに詳しく聞いてみた【中後編】\n30分・1時間前・ 30再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/8315188"
-  },
-  {
-    "id": "8315187",
-    "title": "【パジしょご#65】AIで人類滅亡する？特別ゲスト林央さんに詳しく聞いてみた【中前編】",
-    "date": "2026-10-21 06:32:08",
-    "date_iso": "2026-10-20T21:32:08.703839+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#65】AIで人類滅亡する？特別ゲスト林央さんに詳しく聞いてみた【中前編】\n31分・1時間前・ 41再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/8315187"
-  },
-  {
-    "id": "8315186",
-    "title": "【パジしょご#64】AIで人類滅亡する？特別ゲスト林央さんに詳しく聞いてみた【前編】",
-    "date": "2026-10-20 06:34:11",
-    "date_iso": "2026-10-19T21:34:11.057181+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#64】AIで人類滅亡する？特別ゲスト林央さんに詳しく聞いてみた【前編】\n31分・1時間前・ 37再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/8315186"
-  },
-  {
-    "id": "8284879",
-    "title": "【パジしょご#63】Opus5.5やらDotsやらGemini4やらローカルLLMやら人類滅亡やら【後編】",
-    "date": "2026-10-15 06:31:22",
-    "date_iso": "2026-10-14T21:31:22.289776+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#63】Opus5.5やらDotsやらGemini4やらローカルLLMやら人類滅亡やら【後編】\n29分・1時間前・ 37再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/8284879"
-  },
-  {
-    "id": "8204002",
-    "title": "【パジしょご#55】Astraから始まるAGI、僕らはどうサバイブすればいいのか【前編】",
-    "date": "2026-09-15 07:20:04",
-    "date_iso": "2026-09-14T22:20:04.530304+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#55】Astraから始まるAGI、僕らはどうサバイブすればいいのか【前編】\n31分・1時間前・ 95再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/8204002"
-  },
-  {
-    "id": "7959975",
-    "title": "【パジしょご#39】GPT5.6の深堀りとイーロン・マスクの野望＋7/9横浜イベント開催など【後編】",
-    "date": "2026-07-07 06:45:25",
-    "date_iso": "2026-07-06T21:45:25.283552+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#39】GPT5.6の深堀りとイーロン・マスクの野望＋7/9横浜イベント開催など【後編】\n33分・1時間前・ 41再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/7959975"
-  },
-  {
-    "id": "7856584",
-    "title": "二年前のバイブコーディングをバイブコーディングしてみた",
-    "date": "2026-06-17 06:54:34",
-    "date_iso": "2026-06-16T21:54:34.652971+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "二年前のバイブコーディングをバイブコーディングしてみた\n5分・1時間前・ 64再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/7856584"
-  },
-  {
-    "id": "7896571",
-    "title": "【パジしょご#32】スペースX上場でAGI時代が一気に加速すると僕らはどう生き残るのか【中編】",
-    "date": "2026-06-11 06:53:15",
-    "date_iso": "2026-06-10T21:53:15.851459+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#32】スペースX上場でAGI時代が一気に加速すると僕らはどう生き残るのか【中編】\n30分・1時間前・ 66再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/7896571"
-  },
-  {
-    "id": "7782776",
-    "title": "スマホがAGI化したら",
-    "date": "2026-06-03 06:34:37",
-    "date_iso": "2026-06-02T21:34:37.685733+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "スマホがAGI化したら\n6分・1時間前・ 36再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/7782776"
-  },
-  {
-    "id": "7735793",
-    "title": "AGI時代",
-    "date": "2026-05-29 06:41:59",
-    "date_iso": "2026-05-28T21:41:59.275060+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "AGI時代\n6分・1時間前・ 57再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/7735793"
-  },
-  {
-    "id": "7721381",
-    "title": "Claude Mythosがえげつない",
-    "date": "2026-05-22 06:49:42",
-    "date_iso": "2026-05-21T21:49:42.994486+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "Claude Mythosがえげつない\n5分・1時間前・ 53再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/7721381"
-  },
-  {
-    "id": "7829861",
-    "title": "【パジしょご#26】AI経営者やMythosやら自動マーケティングやらAGI雑談【中編】",
-    "date": "2026-05-21 06:53:40",
-    "date_iso": "2026-05-20T21:53:40.294243+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#26】AI経営者やMythosやら自動マーケティングやらAGI雑談【中編】\n34分・1時間前・ 62再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/7829861"
-  },
-  {
-    "id": "7712787",
-    "title": "AIエージェント化する社会",
-    "date": "2026-05-14 06:45:55",
-    "date_iso": "2026-05-13T21:45:55.626144+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "AIエージェント化する社会\n6分・1時間前・ 59再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/7712787"
-  },
-  {
-    "id": "7646776",
-    "title": "ユニバーサル・ハイ・インカム",
-    "date": "2026-04-30 06:32:04",
-    "date_iso": "2026-04-29T21:32:04.104307+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "ユニバーサル・ハイ・インカム\n6分・1時間前・ 46再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/7646776"
-  },
-  {
-    "id": "7563507",
-    "title": "AIが人に発注するRentAHuman、その後",
-    "date": "2026-03-13 06:54:08",
-    "date_iso": "2026-03-12T21:54:08.667704+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "AIが人に発注するRentAHuman、その後\n6分・1時間前・ 62再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/7563507"
-  },
-  {
-    "id": "7474291",
-    "title": "AIバイブコーディングと高速PDCA",
-    "date": "2026-02-03 07:09:14",
-    "date_iso": "2026-02-02T22:09:14.902098+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "AIバイブコーディングと高速PDCA\n6分・1時間前・ 72再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/7474291"
-  },
-  {
-    "id": "7270818",
-    "title": "AI時代は”難しいこと”をする",
-    "date": "2025-11-19 06:42:58",
-    "date_iso": "2025-11-18T21:42:58.884520+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "AI時代は”難しいこと”をする\n6分・1時間前・ 61再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/7270818"
-  },
-  {
-    "id": "6564102",
-    "title": "ブロックチェーンゲームのもうひとつのパターン",
-    "date": "2025-04-02 07:26:57",
-    "date_iso": "2025-04-01T22:26:57.231592+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "1時間前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6564102"
-  },
-  {
-    "id": "6648791",
-    "title": "AIを巧みに操るチカラはスキルになるのか",
-    "date": "2025-04-28 18:27:43",
-    "date_iso": "2025-04-28T09:27:43.645205+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "1時間前",
-    "is_premium": true,
-    "url": "https://voicy.jp/channel/2834/6648791"
-  },
-  {
-    "id": "6665373",
-    "title": "AIによる完全自動の音声配信がヤバすぎる（実験的配信／一発出力）",
-    "date": "2025-04-30 10:17:05",
-    "date_iso": "2025-04-30T01:17:05.558201+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "1時間前",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6665373"
-  },
-  {
-    "id": "7865335",
-    "title": "【パジしょご#28】AGIほんときちゃうね、人間の役割をあーだこーだ話す回【前編】",
-    "date": "2026-05-28 06:42:56",
-    "date_iso": "2026-05-27T21:42:56.485260+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#28】AGIほんときちゃうね、人間の役割をあーだこーだ話す回【前編】\n31分・1時間前・ 44再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/7865335"
-  },
-  {
-    "id": "7859250",
-    "title": "【パジしょご#29】AGIほんときちゃうね、人間の役割をあーだこーだ話す回【中編】",
-    "date": "2026-06-02 07:03:33",
-    "date_iso": "2026-06-01T22:03:33.957438+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#29】AGIほんときちゃうね、人間の役割をあーだこーだ話す回【中編】\n33分・1時間前・ 62再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/7859250"
-  },
-  {
-    "id": "7857246",
-    "title": "【パジしょご#30】AGIほんときちゃうね、人間の役割をあーだこーだ話す回【後編】",
-    "date": "2026-06-04 07:06:30",
-    "date_iso": "2026-06-03T22:06:30.602292+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#30】AGIほんときちゃうね、人間の役割をあーだこーだ話す回【後編】\n35分・1時間前・ 71再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/7857246"
-  },
-  {
-    "id": "7851783",
-    "title": "Gemini3.5の強み",
-    "date": "2026-06-19 06:56:59",
-    "date_iso": "2026-06-18T21:56:59.928211+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "Gemini3.5の強み\n5分・1時間前・ 70再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/7851783"
-  },
-  {
-    "id": "8167859",
-    "title": "【パジしょご#53】遂に来たFable5.1の性能から見えてくる覇権争いとAGI時代の生き方【中編】",
-    "date": "2026-09-08 07:19:46",
-    "date_iso": "2026-09-07T22:19:46.348385+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#53】遂に来たFable5.1の性能から見えてくる覇権争いとAGI時代の生き方【中編】\n32分・1時間前・ 96再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/8167859"
-  },
-  {
-    "id": "8202173",
-    "title": "【パジしょご#56】Astraから始まるAGI、僕らはどうサバイブすればいいのか【中編】",
-    "date": "2026-09-17 07:11:19",
-    "date_iso": "2026-09-16T22:11:19.646894+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#56】Astraから始まるAGI、僕らはどうサバイブすればいいのか【中編】\n34分・1時間前・ 60再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/8202173"
-  },
-  {
-    "id": "8198236",
-    "title": "【パジしょご#57】Astraから始まるAGI、僕らはどうサバイブすればいいのか【後編】",
-    "date": "2026-09-24 07:27:25",
-    "date_iso": "2026-09-23T22:27:25.614356+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#57】Astraから始まるAGI、僕らはどうサバイブすればいいのか【後編】\n32分・1時間前・ 104再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/8198236"
-  },
-  {
-    "id": "8256278",
-    "title": "【パジしょご#57】10/12「AIお悩み1000本ノック」新宿ロフトプラスワン告知＆人類滅亡論に立ち向かえ【後編】",
-    "date": "2026-10-06 06:51:29",
-    "date_iso": "2026-10-05T21:51:29.786120+00:00",
-    "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#57】10/12「AIお悩み1000本ノック」新宿ロフトプラスワン告知＆人類滅亡論に立ち向かえ【後編】\n36分・1時間前・ 40再生",
-    "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/8256278"
+    "url": "https://voicy.jp/channel/2834/8392370"
   },
   {
     "id": "8285359",
@@ -3310,74 +3020,304 @@
     "url": "https://voicy.jp/channel/2834/8285359"
   },
   {
-    "id": "8392370",
-    "title": "【パジしょご#72】RSI目前？社会混乱やセキュリティ対策やコンテンツの未来は【中編】",
-    "date": "2026-11-10 06:38:12",
-    "date_iso": "2026-11-09T21:38:12.805054+00:00",
+    "id": "8256278",
+    "title": "【パジしょご#57】10/12「AIお悩み1000本ノック」新宿ロフトプラスワン告知＆人類滅亡論に立ち向かえ【後編】",
+    "date": "2026-10-06 06:51:29",
+    "date_iso": "2026-10-05T21:51:29.786120+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#72】RSI目前？社会混乱やセキュリティ対策やコンテンツの未来は【中編】\n32分・1時間前・ 25再生",
+    "original_date_text": "【パジしょご#57】10/12「AIお悩み1000本ノック」新宿ロフトプラスワン告知＆人類滅亡論に立ち向かえ【後編】\n36分・1時間前・ 40再生",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/8392370"
+    "url": "https://voicy.jp/channel/2834/8256278"
   },
   {
-    "id": "8322357",
-    "title": "【パジしょご#68】特別ゲスト回を振り返る雑談トーク【前編】",
-    "date": "2026-10-27 07:00:40",
-    "date_iso": "2026-10-26T22:00:40.958916+00:00",
+    "id": "8198236",
+    "title": "【パジしょご#57】Astraから始まるAGI、僕らはどうサバイブすればいいのか【後編】",
+    "date": "2026-09-24 07:27:25",
+    "date_iso": "2026-09-23T22:27:25.614356+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#68】特別ゲスト回を振り返る雑談トーク【前編】\n32分・2時間前・ 75再生",
+    "original_date_text": "【パジしょご#57】Astraから始まるAGI、僕らはどうサバイブすればいいのか【後編】\n32分・1時間前・ 104再生",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/8322357"
+    "url": "https://voicy.jp/channel/2834/8198236"
   },
   {
-    "id": "8252344",
-    "title": "【パジしょご#59】10/12「AIお悩み1000本ノック」新宿ロフトプラスワン告知＆人類滅亡論に立ち向かえ【中編】",
-    "date": "2026-10-01 07:05:38",
-    "date_iso": "2026-09-30T22:05:38.893399+00:00",
+    "id": "8202173",
+    "title": "【パジしょご#56】Astraから始まるAGI、僕らはどうサバイブすればいいのか【中編】",
+    "date": "2026-09-17 07:11:19",
+    "date_iso": "2026-09-16T22:11:19.646894+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#59】10/12「AIお悩み1000本ノック」新宿ロフトプラスワン告知＆人類滅亡論に立ち向かえ【中編】\n27分・2時間前・ 103再生",
+    "original_date_text": "【パジしょご#56】Astraから始まるAGI、僕らはどうサバイブすればいいのか【中編】\n34分・1時間前・ 60再生",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/8252344"
+    "url": "https://voicy.jp/channel/2834/8202173"
   },
   {
-    "id": "8135657",
-    "title": "【パジしょご#51】フィジカルAIの進化が止まらない一方でFable性能頭打ち説が浮上？【後編】",
-    "date": "2026-09-01 07:01:11",
-    "date_iso": "2026-08-31T22:01:11.776174+00:00",
+    "id": "8167859",
+    "title": "【パジしょご#53】遂に来たFable5.1の性能から見えてくる覇権争いとAGI時代の生き方【中編】",
+    "date": "2026-09-08 07:19:46",
+    "date_iso": "2026-09-07T22:19:46.348385+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#51】フィジカルAIの進化が止まらない一方でFable性能頭打ち説が浮上？【後編】\n30分・2時間前・ 136再生",
+    "original_date_text": "【パジしょご#53】遂に来たFable5.1の性能から見えてくる覇権争いとAGI時代の生き方【中編】\n32分・1時間前・ 96再生",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/8135657"
+    "url": "https://voicy.jp/channel/2834/8167859"
   },
   {
-    "id": "7590844",
-    "title": "AIエージェントによる自動マーケティング",
-    "date": "2026-03-25 06:55:41",
-    "date_iso": "2026-03-24T21:55:41.273651+00:00",
+    "id": "7851783",
+    "title": "Gemini3.5の強み",
+    "date": "2026-06-19 06:56:59",
+    "date_iso": "2026-06-18T21:56:59.928211+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "AIエージェントによる自動マーケティング\n6分・2時間前・ 45再生",
+    "original_date_text": "Gemini3.5の強み\n5分・1時間前・ 70再生",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/7590844"
+    "url": "https://voicy.jp/channel/2834/7851783"
   },
   {
-    "id": "8320436",
-    "title": "【パジしょご#69】特別ゲスト回を振り返る雑談トーク【後編】",
-    "date": "2026-10-29 07:13:04",
-    "date_iso": "2026-10-28T22:13:04.833044+00:00",
+    "id": "7857246",
+    "title": "【パジしょご#30】AGIほんときちゃうね、人間の役割をあーだこーだ話す回【後編】",
+    "date": "2026-06-04 07:06:30",
+    "date_iso": "2026-06-03T22:06:30.602292+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#69】特別ゲスト回を振り返る雑談トーク【後編】\n33分・2時間前・ 81再生",
+    "original_date_text": "【パジしょご#30】AGIほんときちゃうね、人間の役割をあーだこーだ話す回【後編】\n35分・1時間前・ 71再生",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/8320436"
+    "url": "https://voicy.jp/channel/2834/7857246"
   },
   {
-    "id": "8600315",
-    "title": "【パジしょご#80】暗号が解かれGoogleが巻き返しエージェンティック・コマースが来る【前編】",
-    "date": "2026-12-08 06:58:31",
-    "date_iso": "2026-12-07T21:58:31.413225+00:00",
+    "id": "7859250",
+    "title": "【パジしょご#29】AGIほんときちゃうね、人間の役割をあーだこーだ話す回【中編】",
+    "date": "2026-06-02 07:03:33",
+    "date_iso": "2026-06-01T22:03:33.957438+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#80】暗号が解かれGoogleが巻き返しエージェンティック・コマースが来る【前編】\n31分・2時間前・ 92再生\nAI目次\nAIによって暗号技術が突破される脅威とは\n非中央集権システムのアップデートは間に合うのか\nインターネットの根幹を揺るがすセキュリティの危機\n圧倒的なコスパでGoogleが巻き返しを見せる理由\nOpenAIに迫る危機と激化するAI業界の勢力図",
+    "original_date_text": "【パジしょご#29】AGIほんときちゃうね、人間の役割をあーだこーだ話す回【中編】\n33分・1時間前・ 62再生",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/8600315"
+    "url": "https://voicy.jp/channel/2834/7859250"
+  },
+  {
+    "id": "7865335",
+    "title": "【パジしょご#28】AGIほんときちゃうね、人間の役割をあーだこーだ話す回【前編】",
+    "date": "2026-05-28 06:42:56",
+    "date_iso": "2026-05-27T21:42:56.485260+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "【パジしょご#28】AGIほんときちゃうね、人間の役割をあーだこーだ話す回【前編】\n31分・1時間前・ 44再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/7865335"
+  },
+  {
+    "id": "6665373",
+    "title": "AIによる完全自動の音声配信がヤバすぎる（実験的配信／一発出力）",
+    "date": "2025-04-30 10:17:05",
+    "date_iso": "2025-04-30T01:17:05.558201+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "1時間前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6665373"
+  },
+  {
+    "id": "6648791",
+    "title": "AIを巧みに操るチカラはスキルになるのか",
+    "date": "2025-04-28 18:27:43",
+    "date_iso": "2025-04-28T09:27:43.645205+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "1時間前",
+    "is_premium": true,
+    "url": "https://voicy.jp/channel/2834/6648791"
+  },
+  {
+    "id": "6564102",
+    "title": "ブロックチェーンゲームのもうひとつのパターン",
+    "date": "2025-04-02 07:26:57",
+    "date_iso": "2025-04-01T22:26:57.231592+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "1時間前",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/6564102"
+  },
+  {
+    "id": "7270818",
+    "title": "AI時代は”難しいこと”をする",
+    "date": "2025-11-19 06:42:58",
+    "date_iso": "2025-11-18T21:42:58.884520+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "AI時代は”難しいこと”をする\n6分・1時間前・ 61再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/7270818"
+  },
+  {
+    "id": "7474291",
+    "title": "AIバイブコーディングと高速PDCA",
+    "date": "2026-02-03 07:09:14",
+    "date_iso": "2026-02-02T22:09:14.902098+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "AIバイブコーディングと高速PDCA\n6分・1時間前・ 72再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/7474291"
+  },
+  {
+    "id": "7563507",
+    "title": "AIが人に発注するRentAHuman、その後",
+    "date": "2026-03-13 06:54:08",
+    "date_iso": "2026-03-12T21:54:08.667704+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "AIが人に発注するRentAHuman、その後\n6分・1時間前・ 62再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/7563507"
+  },
+  {
+    "id": "7646776",
+    "title": "ユニバーサル・ハイ・インカム",
+    "date": "2026-04-30 06:32:04",
+    "date_iso": "2026-04-29T21:32:04.104307+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "ユニバーサル・ハイ・インカム\n6分・1時間前・ 46再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/7646776"
+  },
+  {
+    "id": "7712787",
+    "title": "AIエージェント化する社会",
+    "date": "2026-05-14 06:45:55",
+    "date_iso": "2026-05-13T21:45:55.626144+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "AIエージェント化する社会\n6分・1時間前・ 59再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/7712787"
+  },
+  {
+    "id": "7829861",
+    "title": "【パジしょご#26】AI経営者やMythosやら自動マーケティングやらAGI雑談【中編】",
+    "date": "2026-05-21 06:53:40",
+    "date_iso": "2026-05-20T21:53:40.294243+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "【パジしょご#26】AI経営者やMythosやら自動マーケティングやらAGI雑談【中編】\n34分・1時間前・ 62再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/7829861"
+  },
+  {
+    "id": "7721381",
+    "title": "Claude Mythosがえげつない",
+    "date": "2026-05-22 06:49:42",
+    "date_iso": "2026-05-21T21:49:42.994486+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "Claude Mythosがえげつない\n5分・1時間前・ 53再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/7721381"
+  },
+  {
+    "id": "7735793",
+    "title": "AGI時代",
+    "date": "2026-05-29 06:41:59",
+    "date_iso": "2026-05-28T21:41:59.275060+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "AGI時代\n6分・1時間前・ 57再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/7735793"
+  },
+  {
+    "id": "7782776",
+    "title": "スマホがAGI化したら",
+    "date": "2026-06-03 06:34:37",
+    "date_iso": "2026-06-02T21:34:37.685733+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "スマホがAGI化したら\n6分・1時間前・ 36再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/7782776"
+  },
+  {
+    "id": "7896571",
+    "title": "【パジしょご#32】スペースX上場でAGI時代が一気に加速すると僕らはどう生き残るのか【中編】",
+    "date": "2026-06-11 06:53:15",
+    "date_iso": "2026-06-10T21:53:15.851459+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "【パジしょご#32】スペースX上場でAGI時代が一気に加速すると僕らはどう生き残るのか【中編】\n30分・1時間前・ 66再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/7896571"
+  },
+  {
+    "id": "7856584",
+    "title": "二年前のバイブコーディングをバイブコーディングしてみた",
+    "date": "2026-06-17 06:54:34",
+    "date_iso": "2026-06-16T21:54:34.652971+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "二年前のバイブコーディングをバイブコーディングしてみた\n5分・1時間前・ 64再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/7856584"
+  },
+  {
+    "id": "7959975",
+    "title": "【パジしょご#39】GPT5.6の深堀りとイーロン・マスクの野望＋7/9横浜イベント開催など【後編】",
+    "date": "2026-07-07 06:45:25",
+    "date_iso": "2026-07-06T21:45:25.283552+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "【パジしょご#39】GPT5.6の深堀りとイーロン・マスクの野望＋7/9横浜イベント開催など【後編】\n33分・1時間前・ 41再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/7959975"
+  },
+  {
+    "id": "8204002",
+    "title": "【パジしょご#55】Astraから始まるAGI、僕らはどうサバイブすればいいのか【前編】",
+    "date": "2026-09-15 07:20:04",
+    "date_iso": "2026-09-14T22:20:04.530304+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "【パジしょご#55】Astraから始まるAGI、僕らはどうサバイブすればいいのか【前編】\n31分・1時間前・ 95再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/8204002"
+  },
+  {
+    "id": "8284879",
+    "title": "【パジしょご#63】Opus5.5やらDotsやらGemini4やらローカルLLMやら人類滅亡やら【後編】",
+    "date": "2026-10-15 06:31:22",
+    "date_iso": "2026-10-14T21:31:22.289776+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "【パジしょご#63】Opus5.5やらDotsやらGemini4やらローカルLLMやら人類滅亡やら【後編】\n29分・1時間前・ 37再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/8284879"
+  },
+  {
+    "id": "8315186",
+    "title": "【パジしょご#64】AIで人類滅亡する？特別ゲスト林央さんに詳しく聞いてみた【前編】",
+    "date": "2026-10-20 06:34:11",
+    "date_iso": "2026-10-19T21:34:11.057181+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "【パジしょご#64】AIで人類滅亡する？特別ゲスト林央さんに詳しく聞いてみた【前編】\n31分・1時間前・ 37再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/8315186"
+  },
+  {
+    "id": "8315187",
+    "title": "【パジしょご#65】AIで人類滅亡する？特別ゲスト林央さんに詳しく聞いてみた【中前編】",
+    "date": "2026-10-21 06:32:08",
+    "date_iso": "2026-10-20T21:32:08.703839+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "【パジしょご#65】AIで人類滅亡する？特別ゲスト林央さんに詳しく聞いてみた【中前編】\n31分・1時間前・ 41再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/8315187"
+  },
+  {
+    "id": "8315188",
+    "title": "【パジしょご#66】AIで人類滅亡する？特別ゲスト林央さんに詳しく聞いてみた【中後編】",
+    "date": "2026-10-22 06:36:30",
+    "date_iso": "2026-10-21T21:36:30.368964+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "【パジしょご#66】AIで人類滅亡する？特別ゲスト林央さんに詳しく聞いてみた【中後編】\n30分・1時間前・ 30再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/8315188"
+  },
+  {
+    "id": "8321301",
+    "title": "【パジしょご#67】AIで人類滅亡する？特別ゲスト林央さんに詳しく聞いてみた【後編】",
+    "date": "2026-10-23 06:38:34",
+    "date_iso": "2026-10-22T21:38:34.095297+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "【パジしょご#67】AIで人類滅亡する？特別ゲスト林央さんに詳しく聞いてみた【後編】\n34分・1時間前・ 30再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/8321301"
+  },
+  {
+    "id": "8392369",
+    "title": "【パジしょご#73】RSI目前？社会混乱やセキュリティ対策やコンテンツの未来は【後編】",
+    "date": "2026-11-12 06:57:46",
+    "date_iso": "2026-11-11T21:57:46.512299+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "【パジしょご#73】RSI目前？社会混乱やセキュリティ対策やコンテンツの未来は【後編】\n32分・1時間前・ 37再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/8392369"
   },
   {
     "id": "8598817",
@@ -3390,24 +3330,64 @@
     "url": "https://voicy.jp/channel/2834/8598817"
   },
   {
-    "id": "8136153",
-    "title": "【パジしょご#50】フィジカルAIの進化が止まらない一方でFable性能頭打ち説が浮上？【中編】",
-    "date": "2026-08-27 06:31:46",
-    "date_iso": "2026-08-26T21:31:46.470510+00:00",
+    "id": "8600315",
+    "title": "【パジしょご#80】暗号が解かれGoogleが巻き返しエージェンティック・コマースが来る【前編】",
+    "date": "2026-12-08 06:58:31",
+    "date_iso": "2026-12-07T21:58:31.413225+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#50】フィジカルAIの進化が止まらない一方でFable性能頭打ち説が浮上？【中編】\n30分・3時間前・ 122再生",
+    "original_date_text": "【パジしょご#80】暗号が解かれGoogleが巻き返しエージェンティック・コマースが来る【前編】\n31分・2時間前・ 92再生\nAI目次\nAIによって暗号技術が突破される脅威とは\n非中央集権システムのアップデートは間に合うのか\nインターネットの根幹を揺るがすセキュリティの危機\n圧倒的なコスパでGoogleが巻き返しを見せる理由\nOpenAIに迫る危機と激化するAI業界の勢力図",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/8136153"
+    "url": "https://voicy.jp/channel/2834/8600315"
   },
   {
-    "id": "7610741",
-    "title": "AI中心デジタルワールド",
-    "date": "2026-04-13 09:59:01",
-    "date_iso": "2026-04-13T00:59:01.740521+00:00",
+    "id": "8320436",
+    "title": "【パジしょご#69】特別ゲスト回を振り返る雑談トーク【後編】",
+    "date": "2026-10-29 07:13:04",
+    "date_iso": "2026-10-28T22:13:04.833044+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "AI中心デジタルワールド\n6分・3時間前・ 65再生",
+    "original_date_text": "【パジしょご#69】特別ゲスト回を振り返る雑談トーク【後編】\n33分・2時間前・ 81再生",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/7610741"
+    "url": "https://voicy.jp/channel/2834/8320436"
+  },
+  {
+    "id": "7590844",
+    "title": "AIエージェントによる自動マーケティング",
+    "date": "2026-03-25 06:55:41",
+    "date_iso": "2026-03-24T21:55:41.273651+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "AIエージェントによる自動マーケティング\n6分・2時間前・ 45再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/7590844"
+  },
+  {
+    "id": "8135657",
+    "title": "【パジしょご#51】フィジカルAIの進化が止まらない一方でFable性能頭打ち説が浮上？【後編】",
+    "date": "2026-09-01 07:01:11",
+    "date_iso": "2026-08-31T22:01:11.776174+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "【パジしょご#51】フィジカルAIの進化が止まらない一方でFable性能頭打ち説が浮上？【後編】\n30分・2時間前・ 136再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/8135657"
+  },
+  {
+    "id": "8252344",
+    "title": "【パジしょご#59】10/12「AIお悩み1000本ノック」新宿ロフトプラスワン告知＆人類滅亡論に立ち向かえ【中編】",
+    "date": "2026-10-01 07:05:38",
+    "date_iso": "2026-09-30T22:05:38.893399+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "【パジしょご#59】10/12「AIお悩み1000本ノック」新宿ロフトプラスワン告知＆人類滅亡論に立ち向かえ【中編】\n27分・2時間前・ 103再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/8252344"
+  },
+  {
+    "id": "8322357",
+    "title": "【パジしょご#68】特別ゲスト回を振り返る雑談トーク【前編】",
+    "date": "2026-10-27 07:00:40",
+    "date_iso": "2026-10-26T22:00:40.958916+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "【パジしょご#68】特別ゲスト回を振り返る雑談トーク【前編】\n32分・2時間前・ 75再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/8322357"
   },
   {
     "id": "8517869",
@@ -3420,14 +3400,24 @@
     "url": "https://voicy.jp/channel/2834/8517869"
   },
   {
-    "id": "8453668",
-    "title": "【パジしょご#76】Fable5.2へ順調な発展とAI時代に真に大事なこと【後編】",
-    "date": "2026-11-24 07:29:51",
-    "date_iso": "2026-11-23T22:29:51.456321+00:00",
+    "id": "7610741",
+    "title": "AI中心デジタルワールド",
+    "date": "2026-04-13 09:59:01",
+    "date_iso": "2026-04-13T00:59:01.740521+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "【パジしょご#76】Fable5.2へ順調な発展とAI時代に真に大事なこと【後編】\n33分・4時間前・ 118再生\nAI目次\n防御的AI活用のキャリアパス\nAIが加速させる競争の現実\nAI時代の不況とセキュリティ脅威\n企業向けAI安全利用の最前線\nAI覇権争奪戦はインフラが鍵",
+    "original_date_text": "AI中心デジタルワールド\n6分・3時間前・ 65再生",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/8453668"
+    "url": "https://voicy.jp/channel/2834/7610741"
+  },
+  {
+    "id": "8136153",
+    "title": "【パジしょご#50】フィジカルAIの進化が止まらない一方でFable性能頭打ち説が浮上？【中編】",
+    "date": "2026-08-27 06:31:46",
+    "date_iso": "2026-08-26T21:31:46.470510+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "【パジしょご#50】フィジカルAIの進化が止まらない一方でFable性能頭打ち説が浮上？【中編】\n30分・3時間前・ 122再生",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/8136153"
   },
   {
     "id": "8226942",
@@ -3438,6 +3428,16 @@
     "original_date_text": "10/12パジしょご新宿ロフトプラスワン！\n3分・4時間前・ 41再生",
     "is_premium": false,
     "url": "https://voicy.jp/channel/2834/8226942"
+  },
+  {
+    "id": "8453668",
+    "title": "【パジしょご#76】Fable5.2へ順調な発展とAI時代に真に大事なこと【後編】",
+    "date": "2026-11-24 07:29:51",
+    "date_iso": "2026-11-23T22:29:51.456321+00:00",
+    "date_source": "hierarchical_extraction",
+    "original_date_text": "【パジしょご#76】Fable5.2へ順調な発展とAI時代に真に大事なこと【後編】\n33分・4時間前・ 118再生\nAI目次\n防御的AI活用のキャリアパス\nAIが加速させる競争の現実\nAI時代の不況とセキュリティ脅威\n企業向けAI安全利用の最前線\nAI覇権争奪戦はインフラが鍵",
+    "is_premium": false,
+    "url": "https://voicy.jp/channel/2834/8453668"
   },
   {
     "id": "8517870",
@@ -3470,14 +3470,14 @@
     "url": "https://voicy.jp/channel/2834/8517871"
   },
   {
-    "id": "6574799",
-    "title": "やはり来た、バイブコーティングManusとReplitの性能強化を実際に体感",
-    "date": "2025-04-01 08:27:00",
-    "date_iso": "2025-03-31T23:27:00.329793+00:00",
+    "id": "6578292",
+    "title": "現実はSFより奇なり、AGIで世界総生産が1000万倍になる世界線",
+    "date": "2025-04-01 08:26:58",
+    "date_iso": "2025-03-31T23:26:58.787883+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "一昨日",
+    "original_date_text": "昨日",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6574799"
+    "url": "https://voicy.jp/channel/2834/6578292"
   },
   {
     "id": "6539799",
@@ -3490,14 +3490,14 @@
     "url": "https://voicy.jp/channel/2834/6539799"
   },
   {
-    "id": "6578292",
-    "title": "現実はSFより奇なり、AGIで世界総生産が1000万倍になる世界線",
-    "date": "2025-04-01 08:26:58",
-    "date_iso": "2025-03-31T23:26:58.787883+00:00",
+    "id": "6574799",
+    "title": "やはり来た、バイブコーティングManusとReplitの性能強化を実際に体感",
+    "date": "2025-04-01 08:27:00",
+    "date_iso": "2025-03-31T23:27:00.329793+00:00",
     "date_source": "hierarchical_extraction",
-    "original_date_text": "昨日",
+    "original_date_text": "一昨日",
     "is_premium": false,
-    "url": "https://voicy.jp/channel/2834/6578292"
+    "url": "https://voicy.jp/channel/2834/6574799"
   },
   {
     "id": "8592283",
