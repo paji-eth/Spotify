@@ -15,6 +15,11 @@ permissions:
   contents: write
   actions: write
 
+# 朝はスクレイパーが15分おきに動くので、前の回がまだ動いていたら終わるのを待つ（同じ回を二重に取りに行かない）
+concurrency:
+  group: voicy-mp3
+  cancel-in-progress: false
+
 jobs:
   voicy-mp3-download:
     runs-on: ubuntu-latest
@@ -29,15 +34,6 @@ jobs:
         uses: actions/setup-python@v4
         with:
           python-version: '3.10'
-      
-      - name: Chrome ブラウザのセットアップ
-        uses: browser-actions/setup-chrome@v1
-      
-      - name: FFmpegのインストール
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg
-          ffmpeg -version
       
       - name: 依存関係のインストール
         run: |
@@ -342,15 +338,21 @@ jobs:
           def get_episode_list():
               """エピソード一覧を取得"""
               print(f"::group::エピソード一覧取得")
-              print(f"GitHubからエピソード情報を取得します")
               
               try:
-                  # GitHubからJSONファイルを取得
-                  json_url = f"https://raw.githubusercontent.com/{os.environ.get('GITHUB_REPOSITORY', 'paji-eth/Spotify')}/main/output/voicy_episodes.json"
-                  response = requests.get(json_url)
-                  response.raise_for_status()  # エラーがあれば例外を発生させる
-                  
-                  episodes_data = response.json()
+                  # チェックアウト済みの output/voicy_episodes.json を使う（スクレイパーが直前に更新したもの）。
+                  # raw.githubusercontent.com はキャッシュで数分古いことがあるので、無いときだけ使う
+                  local_json = "output/voicy_episodes.json"
+                  if os.path.exists(local_json):
+                      print(f"ローカルのエピソード情報を読み込みます: {local_json}")
+                      with open(local_json, "r", encoding="utf-8") as f:
+                          episodes_data = json.load(f)
+                  else:
+                      print(f"GitHubからエピソード情報を取得します")
+                      json_url = f"https://raw.githubusercontent.com/{os.environ.get('GITHUB_REPOSITORY', 'paji-eth/Spotify')}/main/output/voicy_episodes.json"
+                      response = requests.get(json_url)
+                      response.raise_for_status()  # エラーがあれば例外を発生させる
+                      episodes_data = response.json()
                   
                   # channel/2834のエピソードのみをフィルタリング
                   filtered_episodes = []
@@ -800,6 +802,14 @@ jobs:
               def get_github_mp3_files():
                   """GitHubリポジトリからmp3ファイル一覧を取得する関数"""
                   print(f"::group::GitHubリポジトリからmp3ファイル一覧を取得")
+                  # 前のステップで git から作った一覧があれば、それを使う（API の回数制限や1000件の上限が無い）
+                  list_file = os.environ.get("GH_PAGES_MP3_LIST", "")
+                  if list_file and os.path.exists(list_file):
+                      with open(list_file, "r", encoding="utf-8") as f:
+                          mp3_files = [line.rstrip("\n") for line in f if line.strip()]
+                      print(f"gitの一覧から取得したmp3ファイル数: {len(mp3_files)}")
+                      print(f"::endgroup::")
+                      return mp3_files
                   github_api_url = f"https://api.github.com/repos/{os.environ.get('GITHUB_REPOSITORY', 'paji-eth/Spotify')}/contents/docs/podcast?ref=gh-pages"
                   print(f"GitHub API URL: {github_api_url}")
                   
@@ -846,6 +856,22 @@ jobs:
               filtered_episodes = []
               skipped_premium_count = 0
               skipped_existing_count = 0
+              skipped_old_count = 0
+              
+              # 自動の実行では、直近 RECENT_DAYS 日の回だけを取りに行く。
+              # 2025年春の一部の回はMP3が無いまま毎回取りに行って失敗していたため（手動実行では 0 = 全部の回を試す）
+              recent_days = int(os.environ.get("RECENT_DAYS") or 0)
+              def _is_too_old(ep):
+                  if recent_days <= 0:
+                      return False
+                  try:
+                      from datetime import timezone, timedelta
+                      d = datetime.fromisoformat(ep.get("date_iso", ""))
+                      if d.tzinfo is None:
+                          d = d.replace(tzinfo=timezone.utc)
+                      return datetime.now(timezone.utc) - d > timedelta(days=recent_days)
+                  except Exception:
+                      return False  # 日付が読めない回は、これまで通り試す
               
               for episode in episodes:
                   episode_id = episode["id"]
@@ -865,6 +891,11 @@ jobs:
                       skipped_existing_count += 1
                       continue
                   
+                  # 古い回は自動の実行では試さない
+                  if _is_too_old(episode):
+                      skipped_old_count += 1
+                      continue
+                  
                   filtered_episodes.append(episode)
                   
                   # 最大エピソード数に達したらループを終了
@@ -873,7 +904,17 @@ jobs:
               
               print(f"有料配信のためスキップしたエピソード数: {skipped_premium_count}")
               print(f"既存のmp3ファイルが存在するためスキップしたエピソード数: {skipped_existing_count}")
+              if skipped_old_count:
+                  print(f"{recent_days}日より前の回のためスキップしたエピソード数: {skipped_old_count}（手動実行なら試します）")
               print(f"処理対象のエピソード数: {len(filtered_episodes)}")
+              
+              # 下見だけのとき: 取りに行く回の数を次のステップに渡して終わる
+              if os.environ.get("PLAN_ONLY") == "1":
+                  github_output = os.environ.get("GITHUB_OUTPUT")
+                  if github_output:
+                      with open(github_output, "a", encoding="utf-8") as f:
+                          f.write(f"todo={len(filtered_episodes)}\n")
+                  return
               
               downloaded_files = []
               failed_episodes = []
@@ -942,41 +983,56 @@ jobs:
               main()
           EOF
       
-      - name: MP3ダウンロードスクリプトを実行
+      - name: gh-pagesにあるMP3の一覧を取得（中身はダウンロードしない）
+        run: |
+          git fetch --no-tags --depth=1 --filter=blob:none origin gh-pages
+          python scripts/actions/gh_pages_mp3.py names gh_pages_mp3_names.txt
+      
+      - name: 取りに行く回があるか下見
+        id: plan
+        env:
+          PLAN_ONLY: '1'
+          GH_PAGES_MP3_LIST: gh_pages_mp3_names.txt
+          RECENT_DAYS: ${{ github.event_name == 'workflow_dispatch' && '0' || '30' }}
         run: |
           python voicy_mp3_downloader_v3.py
       
-      - name: gh-pagesブランチをチェックアウト
+      # ここから下の重い準備とダウンロードは、取りに行く回があるときだけ
+      - name: Chrome ブラウザのセットアップ
+        if: steps.plan.outputs.todo != '0'
+        uses: browser-actions/setup-chrome@v1
+      
+      - name: FFmpegのインストール
+        if: steps.plan.outputs.todo != '0'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          ffmpeg -version
+      
+      - name: MP3ダウンロードスクリプトを実行
+        if: steps.plan.outputs.todo != '0'
+        env:
+          GH_PAGES_MP3_LIST: gh_pages_mp3_names.txt
+          RECENT_DAYS: ${{ github.event_name == 'workflow_dispatch' && '0' || '30' }}
+        run: |
+          python voicy_mp3_downloader_v3.py
+      
+      - name: 変更をコミットしてプッシュ
+        if: steps.plan.outputs.todo != '0'
         run: |
           git config --global user.name "GitHub Actions"
           git config --global user.email "actions@github.com"
-          git fetch origin gh-pages:gh-pages || git checkout --orphan gh-pages
-          git checkout gh-pages
-      
-      - name: MP3ファイルをgh-pagesブランチに移動
-        run: |
-          mkdir -p docs/podcast
-          cp -f mp3_downloads/*.mp3 docs/podcast/ 2>/dev/null || true
-          git add docs/podcast/*.mp3
-      
-      - name: 変更をコミットしてプッシュ
-        run: |
-          set +e
-          if git diff --cached --quiet; then
+          shopt -s nullglob
+          files=(mp3_downloads/*.mp3)
+          if [ ${#files[@]} -eq 0 ]; then
             echo "新規MP3なし。コミット・プッシュをスキップします。"
             exit 0
           fi
-          git commit -m "Update MP3 files"
-          for attempt in 1 2 3 4 5; do
-            git push origin gh-pages && { echo "プッシュ成功 (試行 ${attempt} 回目)"; exit 0; }
-            echo "プッシュ拒否 (試行 ${attempt} 回目)。gh-pages を再同期して再試行します。"
-            git pull --rebase origin gh-pages || git rebase --abort
-            sleep $(( (RANDOM % 15) + 5 ))
-          done
-          echo "リトライ上限に達しました。プッシュ失敗。"
-          exit 1
+          # gh-pages をチェックアウトせずに、新しいMP3だけを載せたコミットを作ってプッシュする
+          bash scripts/actions/gh_pages_commit.sh "Update MP3 files" docs/podcast "${files[@]}"
       
       - name: MP3ダウンロードスクリプト（デバッグ用）
+        if: steps.plan.outputs.todo != '0'
         run: |
           cat > debug_mp3_downloader.py << 'EOF'
           import os
@@ -1032,7 +1088,6 @@ jobs:
       
       - name: 最新回を取得できたか確認
         run: |
-          # gh-pagesに切り替えた後もワークスペース直下のファイルは残る
           if [ -f newest_episode_failed.txt ]; then
             echo "最新の放送をダウンロードできませんでした:"
             cat newest_episode_failed.txt
