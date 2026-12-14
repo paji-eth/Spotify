@@ -17,8 +17,8 @@
       "file": "note_articles/080_8600315.md",
       "status": "post_failed",
       "generated_at": "2026-12-14T05:45:39+00:00",
-      "post_attempts": 1,
-      "last_error": "RuntimeError: noteのエディタを開けませんでした: Locator.wait_for: Timeout 45000ms exceeded.\nCall log:\n  - waiting for locator(\"textarea[placeholder*=\\\"タイトル\\\"], input[placeholder*=\\\"タイトル\\\"]\").first to be visible\n"
+      "post_attempts": 2,
+      "last_error": "RuntimeError: 記事の枠を作れませんでした: 403 '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\"> <HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text'"
     }
   }
 }
