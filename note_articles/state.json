@@ -100,6 +100,26 @@
       "generated_at": "2026-12-14T07:55:30+00:00",
       "post_attempts": 0,
       "source": "backlog"
+    },
+    "7927604": {
+      "number": 34,
+      "voicy_title": "【パジしょご#34】Fableと過ごした極上AI体験の3日間と7/9横浜イベント開催など【前編】",
+      "series": "Fableと過ごした極上AI体験の3日間と7/9横浜イベント開催など",
+      "note_title": "【パジしょご】毎回100点を出すFableを知ったら、もう戻れない。3日で止まった最強AIとOpenAI逆襲の行方【ポッドキャスト対談#34】",
+      "lead": "AnthropicがMythos級の新モデル「Fable」を公開しました。ところが、わずか3日ほどで誰も使えなくなりました。この3日間でパジが体験したのは、毎回100点を出し、ふわっとした指示でも意図を読み取る「人間を超えた」働きぶりです。今回の前編では、Fableが止まった背景として語られている説、6.2兆円の赤字が報じられたOpenAIの逆襲の可能性、7月9日の横浜公開収録の告知、SpaceX上場までを語ります。",
+      "tags": [
+        "Claude",
+        "Anthropic",
+        "OpenAI",
+        "AI",
+        "ポッドキャスト",
+        "パジしょご"
+      ],
+      "file": "note_articles/034_7927604.md",
+      "status": "generated",
+      "generated_at": "2026-12-14T07:58:15+00:00",
+      "post_attempts": 0,
+      "source": "backlog"
     }
   }
 }
