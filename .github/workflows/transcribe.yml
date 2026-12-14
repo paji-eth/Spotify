@@ -6,6 +6,11 @@ on:
     - cron: '8 21 * * *'  # 18時08分に実行
   workflow_dispatch:  # 手動実行用
 
+# 見張り役と定期実行が重なっても、同時に2つ動かない（同じ回を二重に書き起こさない）
+concurrency:
+  group: transcribe
+  cancel-in-progress: false
+
 jobs:
   transcribe:
     runs-on: ubuntu-latest
