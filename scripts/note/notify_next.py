@@ -23,7 +23,7 @@ def main():
         return 0
     number = next_note_number(state)
     title = with_note_number(entry.get("note_title", ""), number)
-    repo = os.environ.get("GITHUB_REPOSITORY", "paji/Spotify")
+    repo = os.environ.get("GITHUB_REPOSITORY", "paji-eth/Spotify")
     page = f"https://github.com/{repo}/blob/main/{entry['file']}"
     print(f"次に公開する1本: Voicy #{entry.get('number')} ({vid}) → note #{number} / 残り{left}本")
     print(f"タイトル: {title}")
