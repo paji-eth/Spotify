@@ -14,6 +14,11 @@ on:
     - cron: '8 9 * * *'    # JST 18:08（バックアップ）
   workflow_dispatch:  # 手動実行用
 
+# 前の回が動いていたら終わるのを待つ（gh-pages への書き込みがぶつからないように）
+concurrency:
+  group: podcast-rss
+  cancel-in-progress: false
+
 jobs:
   generate-rss:
     runs-on: ubuntu-latest
@@ -27,12 +32,14 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           persist-credentials: true
           
-      - name: Checkout gh-pages branch
-        uses: actions/checkout@v3
-        with:
-          ref: gh-pages
-          path: gh-pages
-          token: ${{ secrets.GITHUB_TOKEN }}
+      # RSS は MP3 の「ファイル名」と「サイズ」しか使わないので、4GB超の gh-pages はチェックアウトしない。
+      # ファイル一覧だけを取り、同じ名前・同じサイズの空ファイルを gh-pages/docs/podcast に置く。
+      - name: gh-pagesのMP3一覧を取得（中身はダウンロードしない）
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git fetch --no-tags --depth=1 --filter=blob:none origin gh-pages
+          python3 scripts/actions/gh_pages_mp3.py placeholders gh-pages/docs/podcast
         
       - name: Set up Python
         uses: actions/setup-python@v4
@@ -528,26 +535,11 @@ jobs:
         
       - name: Commit and push changes to gh-pages branch
         run: |
-          cd gh-pages
-          set +e
           git config --global user.name "GitHub Actions"
           git config --global user.email "actions@github.com"
 
           # .feed_updated と rss_debug.log は毎回タイムスタンプが変わり、並列実行時にmerge conflictを引き起こす
-          # feed.rss本体が変わらない限り意味の無い差分なので git add から外す
-          git add docs/feed.rss docs/rss.xml docs/.nojekyll
-
-          if git diff --cached --quiet; then
-            echo "RSSに変更なし。コミット・プッシュをスキップします。"
-            exit 0
-          fi
-          git commit -m "自動更新: Podcast RSS feed $(date +'%Y-%m-%d %H:%M:%S')"
-          REPO_URL="https://${{ github.actor }}:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
-          for attempt in 1 2 3 4 5; do
-            git push "$REPO_URL" gh-pages && { echo "gh-pagesブランチにプッシュしました (試行 ${attempt} 回目)"; exit 0; }
-            echo "プッシュ拒否 (試行 ${attempt} 回目)。gh-pages を再同期して再試行します。"
-            git pull --rebase "$REPO_URL" gh-pages || git rebase --abort
-            sleep $(( (RANDOM % 15) + 5 ))
-          done
-          echo "リトライ上限に達しました。プッシュ失敗。"
-          exit 1
+          # feed.rss本体が変わらない限り意味の無い差分なので載せない
+          # gh-pages をチェックアウトせずに、この3つだけを載せたコミットを作ってプッシュする（変更が無ければ何もしない）
+          bash scripts/actions/gh_pages_commit.sh "自動更新: Podcast RSS feed $(date +'%Y-%m-%d %H:%M:%S')" docs \
+            gh-pages/docs/feed.rss gh-pages/docs/rss.xml gh-pages/docs/.nojekyll
