@@ -17,7 +17,7 @@
       "file": "note_articles/080_8600315.md",
       "status": "post_failed",
       "generated_at": "2026-12-14T05:45:39+00:00",
-      "post_attempts": 3,
+      "post_attempts": 0,
       "last_error": "RuntimeError: noteのエディタを開けませんでした: Locator.wait_for: Timeout 45000ms exceeded.\nCall log:\n  - waiting for locator(\"textarea[placeholder*=\\\"タイトル\\\"], input[placeholder*=\\\"タイトル\\\"]\").first to be visible\n"
     }
   }
