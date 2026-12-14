@@ -92,29 +92,104 @@ def _describe(page):
     return f"URL={page.url} / ページ名={title!r} / 画面の文字={text!r}"
 
 
-def _open_editor(page, artifacts_dir):
-    last = None
-    for i, url in enumerate(EDITOR_NEW_URLS):
-        page.goto(url, wait_until="domcontentloaded", timeout=60_000)
+API_HEADERS = {
+    "Origin": "https://editor.note.com",
+    "Referer": "https://editor.note.com/",
+    "X-Requested-With": "XMLHttpRequest",
+}
+
+
+def _short(text, n=160):
+    return re.sub(r"\s+", " ", text or "")[:n]
+
+
+def _api_probe(page):
+    """note のAPIに届くかを調べてログに出す（個人情報は出さない）。"""
+    req = page.context.request
+    try:
+        r = req.get("https://note.com/api/v2/current_user", headers=API_HEADERS, timeout=30_000)
+        ok = False
         try:
-            page.wait_for_load_state("networkidle", timeout=20_000)
+            ok = bool((r.json() or {}).get("data"))
         except Exception:  # noqa: BLE001
             pass
+        print(f"確認: ログイン中のユーザー情報 → {r.status}（ログイン{'できている' if ok else 'が確認できない'}）", flush=True)
+    except Exception as e:  # noqa: BLE001
+        print(f"確認: ユーザー情報の取得に失敗 {e}", flush=True)
+    try:
+        r = req.fetch(
+            "https://note.com/api/v1/text_notes",
+            method="OPTIONS",
+            headers={
+                "Origin": "https://editor.note.com",
+                "Access-Control-Request-Method": "POST",
+                "Access-Control-Request-Headers": "content-type,x-requested-with",
+            },
+            timeout=30_000,
+        )
+        extra = "" if r.ok else f" / 中身={_short(r.text())!r}"
+        print(f"確認: 記事作成APIの事前確認 → {r.status} server={r.headers.get('server')}{extra}", flush=True)
+    except Exception as e:  # noqa: BLE001
+        print(f"確認: 記事作成APIの事前確認に失敗 {e}", flush=True)
+
+
+def _create_note_via_api(page):
+    """ブラウザからの記事作成が通らないときに、同じログイン状態で直接記事の枠を作る。"""
+    req = page.context.request
+    r = req.post(
+        "https://note.com/api/v1/text_notes",
+        data={"template_key": None},
+        headers=API_HEADERS,
+        timeout=30_000,
+    )
+    if not r.ok:
+        raise RuntimeError(f"記事の枠を作れませんでした: {r.status} {_short(r.text())!r}")
+    data = (r.json() or {}).get("data") or {}
+    key = data.get("key")
+    if not key:
+        raise RuntimeError("記事の枠を作れましたが、記事の番号が返ってきませんでした")
+    print(f"記事の枠を作りました: {key}", flush=True)
+    return key
+
+
+def _wait_title(page, artifacts_dir, label, timeout):
+    title_box = page.locator(TITLE_SELECTOR).first
+    try:
+        title_box.wait_for(timeout=timeout)
+        print(f"エディタを開きました: {page.url}", flush=True)
+        return title_box
+    except Exception:  # noqa: BLE001
+        print(f"{label} でタイトル欄が見つかりませんでした。{_describe(page)}", flush=True)
+        _shot(page, artifacts_dir, f"00_open_failed_{label}")
         if "login" in page.url:
             raise NoteLoginExpired(f"ログイン画面に移動しました: {page.url}")
-        title_box = page.locator(TITLE_SELECTOR).first
-        try:
-            title_box.wait_for(timeout=45_000)
-            print(f"エディタを開きました: {page.url}", flush=True)
-            return title_box
-        except Exception as e:  # noqa: BLE001
-            last = e
-            print(f"{url} でタイトル欄が見つかりませんでした。{_describe(page)}", flush=True)
-            _shot(page, artifacts_dir, f"00_open_failed_{i}")
-            if "login" in page.url:
-                raise NoteLoginExpired(f"ログイン画面に移動しました: {page.url}")
-    raise RuntimeError(f"noteのエディタを開けませんでした: {last}")
+        return None
 
+
+def _goto(page, url):
+    page.goto(url, wait_until="domcontentloaded", timeout=60_000)
+    try:
+        page.wait_for_load_state("networkidle", timeout=20_000)
+    except Exception:  # noqa: BLE001
+        pass
+    if "login" in page.url:
+        raise NoteLoginExpired(f"ログイン画面に移動しました: {page.url}")
+
+
+def _open_editor(page, artifacts_dir):
+    _api_probe(page)
+    # 1) 普段どおり新規作成の画面を開く
+    _goto(page, EDITOR_NEW_URLS[0])
+    box = _wait_title(page, artifacts_dir, "new", 30_000)
+    if box:
+        return box
+    # 2) 記事の枠を直接作ってから、その記事の編集画面を開く
+    key = _create_note_via_api(page)
+    _goto(page, f"https://editor.note.com/notes/{key}/edit/")
+    box = _wait_title(page, artifacts_dir, "edit", 45_000)
+    if box:
+        return box
+    raise RuntimeError("noteのエディタを開けませんでした")
 
 def _fill_body(page, markdown_body):
     editor = page.locator('.ProseMirror[contenteditable="true"]').first
