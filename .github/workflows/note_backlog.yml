@@ -1,0 +1,98 @@
+name: Note Backlog Articles
+
+# 記事のない過去の回（#30〜#81）を、数本ずつ記事にして note_articles/ に保存する。
+# noteへの投稿はしない。公開は1日1回の通知（Note Daily Notify）を見てから行う。
+on:
+  schedule:
+    - cron: '15 */3 * * *'  # 3時間ごと。過去回が全部記事になったら、すぐ終わる
+  workflow_dispatch:
+    inputs:
+      count:
+        description: '1回の実行で作る本数'
+        required: false
+        default: '6'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: note-article
+  cancel-in-progress: false
+
+jobs:
+  backlog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      NOTE_START_FROM_EPISODE: ${{ vars.NOTE_START_FROM_EPISODE || '82' }}
+      NOTE_BACKLOG_FROM: ${{ vars.NOTE_BACKLOG_FROM || '30' }}
+      SPOTIFY_SHOW_URL: ${{ vars.SPOTIFY_SHOW_URL }}
+      COUNT: ${{ github.event.inputs.count || '6' }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Count backlog
+        id: count
+        run: python scripts/note/pipeline.py generate --backlog --count-only
+
+      - name: Set up Node.js
+        if: steps.count.outputs.backlog != '0'
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install dependencies
+        if: steps.count.outputs.backlog != '0'
+        run: |
+          python -m pip install --upgrade pip
+          pip install markdown requests
+          npm install -g @anthropic-ai/claude-code
+          claude --version
+
+      - name: Generate backlog articles
+        if: steps.count.outputs.backlog != '0'
+        run: |
+          git config --local user.email "actions@github.com"
+          git config --local user.name "GitHub Actions"
+          push() {
+            for attempt in 1 2 3 4 5; do
+              git push origin HEAD:main && return 0
+              git pull --rebase origin main || git rebase --abort
+              sleep $((attempt * 5))
+            done
+            echo "::error::記事をプッシュできませんでした"; return 1
+          }
+          made=0
+          for i in $(seq 1 "$COUNT"); do
+            set +e
+            python scripts/note/pipeline.py generate --backlog
+            rc=$?
+            set -e
+            if [ -n "$(git status --porcelain note_articles)" ]; then
+              git add note_articles/
+              if [ $rc -eq 0 ]; then
+                git commit -m "Add backlog note article - $(date +'%Y-%m-%d %H:%M:%S')"
+              else
+                git commit -m "Record backlog article failure - $(date +'%Y-%m-%d %H:%M:%S')"
+              fi
+              push
+            fi
+            if [ $rc -eq 3 ]; then echo "記事のない過去回は残っていません"; break; fi
+            if [ $rc -ne 0 ]; then
+              echo "::warning::記事づくりが止まりました（プランの利用枠の上限かもしれません）。次の実行で続きをします。"
+              break
+            fi
+            made=$((made + 1))
+          done
+          echo "この実行で作った記事: ${made}本"
+          python scripts/note/pipeline.py generate --backlog --count-only

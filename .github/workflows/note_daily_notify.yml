@@ -1,0 +1,28 @@
+name: Note Daily Notify
+
+# 1日1回、次に公開する記事を1本だけスマホ（ntfy）に知らせる。
+on:
+  schedule:
+    - cron: '0 0 * * *'  # JST 9:00
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      NTFY_SERVER: ${{ vars.NTFY_SERVER }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - name: Notify the next article
+        run: python scripts/note/notify_next.py
