@@ -66,3 +66,29 @@ Actions → 「Note Article Publisher」→ Run workflow
 ## 記事の末尾
 
 出演者プロフィールなどの共通部分は `scripts/note/footer.md` を編集すると変わります。
+
+## 過去の回の記事と、1日1本の公開通知
+
+note の記事がまだない過去の回（`NOTE_BACKLOG_FROM`=30 〜 `NOTE_START_FROM_EPISODE` の1つ前）は、
+`.github/workflows/note_backlog.yml`（Note Backlog Articles）が3時間ごとに数本ずつ記事にして、このフォルダに保存します。
+noteへの投稿はしません。全部できたあとは、実行してもすぐに終わります。
+
+- #70（#64〜#67 のフル版）は記事が重なるので作りません。
+- Voicy のタイトルが「#57」になっている 10/6 の回（ID 8256278）は #60 として扱います。
+- 記事の形が3回続けて崩れた回は飛ばし、ログに警告を出します。
+
+### 公開の順番（キュー）
+
+`queue.json` の `order`（Voicy ID の並び）が公開の順番です。
+上から順に、`state.json` の `status` が `published` でない最初の回が「次に公開する1本」です。
+新しくできた記事は回番号の順に入ります。`order` を手で並べ替えれば、公開の順番が変わります。
+
+### 1日1本の通知
+
+`.github/workflows/note_daily_notify.yml`（Note Daily Notify）が毎日 JST 9:00 に、次に公開する1本を ntfy で知らせます。
+タイトルの【ポッドキャスト対談#NN】は、note での通し番号（`state.json` の `note_number` の最大値 + 1）に直して表示します。
+
+### 公開したら
+
+`state.json` のその回に `status: "published"`、`note_url`、`note_number`、`posted_at` を書きます。
+次の通知は、その次の回になります。
