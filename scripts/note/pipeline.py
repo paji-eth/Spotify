@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -202,30 +203,75 @@ def parse_model_output(text):
 
 
 def call_claude(system, user):
-    import anthropic
+    """Claude Code CLI（claude -p）で記事を書く。
 
-    client = anthropic.Anthropic(max_retries=4)
-    with client.beta.messages.stream(
-        model=MODEL,
-        max_tokens=32000,
-        system=system,
-        messages=[{"role": "user", "content": user}],
-        output_config={"effort": "high"},
-        # 安全判定で断られたときに、サーバー側で別モデルに切り替えて続ける
-        betas=["server-side-fallback-2026-07-01"],
-        fallbacks="default",
-    ) as stream:
-        message = stream.get_final_message()
-    if message.stop_reason == "refusal":
-        raise RuntimeError("モデルが記事の生成を断りました")
-    if message.stop_reason == "max_tokens":
-        raise RuntimeError("出力が長すぎて途中で切れました")
-    text = "".join(b.text for b in message.content if b.type == "text")
-    usage = message.usage
-    log(
-        f"Claude 使用量: 入力 {usage.input_tokens} トークン / 出力 {usage.output_tokens} トークン"
-    )
-    return text
+    認証は Claude のサブスクリプションで発行した CLAUDE_CODE_OAUTH_TOKEN を使う。
+    API キーは使わないので、API の従量課金は発生しない（プランの利用枠を使う）。
+    """
+    import subprocess
+    import tempfile
+
+    env = dict(os.environ)
+    # API キーが混ざっていると優先されてしまうので、確実に外す
+    env.pop("ANTHROPIC_API_KEY", None)
+    env.pop("ANTHROPIC_AUTH_TOKEN", None)
+    env["CLAUDE_CODE_SKIP_PROMPT_HISTORY"] = "1"
+
+    with tempfile.NamedTemporaryFile(
+        "w", suffix=".txt", delete=False, encoding="utf-8"
+    ) as f:
+        f.write(system)
+        system_file = f.name
+
+    cmd = [
+        "claude",
+        "-p",
+        "--model", MODEL,
+        "--effort", "high",
+        "--system-prompt-file", system_file,
+        # 文章を書くだけなので、ファイル操作やコマンド実行などの道具は使わせない
+        "--tools", "",
+        "--disallowedTools", "mcp__*",
+        "--strict-mcp-config",
+        "--max-turns", "1",
+        "--no-session-persistence",
+        "--output-format", "json",
+    ]
+    last_err = None
+    try:
+        for attempt in range(1, 4):
+            proc = subprocess.run(
+                cmd,
+                input=user,
+                capture_output=True,
+                text=True,
+                env=env,
+                cwd=tempfile.gettempdir(),
+                timeout=1800,
+            )
+            out = (proc.stdout or "").strip()
+            try:
+                data = json.loads(out.splitlines()[-1]) if out else {}
+            except (json.JSONDecodeError, IndexError):
+                data = {}
+            text = data.get("result") or ""
+            if proc.returncode == 0 and not data.get("is_error") and text.strip():
+                usage = data.get("usage") or {}
+                log(
+                    "Claude 使用量: 入力 {} トークン / 出力 {} トークン".format(
+                        usage.get("input_tokens", "?"), usage.get("output_tokens", "?")
+                    )
+                )
+                return text
+            last_err = (
+                f"終了コード {proc.returncode} / {data.get('subtype') or ''} / "
+                f"{(text or proc.stderr or '')[-800:]}"
+            )
+            log(f"::warning::Claude の呼び出しに失敗しました（{attempt}回目）: {last_err}")
+            time.sleep(30 * attempt)
+    finally:
+        os.unlink(system_file)
+    raise RuntimeError(f"Claude で記事を書けませんでした: {last_err}")
 
 
 def compose_article(ep, title, body):
@@ -264,8 +310,8 @@ def cmd_generate(args):
         log("新しく記事にする回はありません。")
         gh_output(generated="false")
         return 0
-    if not os.environ.get("ANTHROPIC_API_KEY"):
-        log("::warning::ANTHROPIC_API_KEY が未設定のため、記事の生成をスキップしました。")
+    if not os.environ.get("CLAUDE_CODE_OAUTH_TOKEN"):
+        log("::warning::CLAUDE_CODE_OAUTH_TOKEN が未設定のため、記事の生成をスキップしました。")
         gh_output(generated="false")
         return 0
 
