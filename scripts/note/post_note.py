@@ -13,7 +13,9 @@ import re
 import tempfile
 from pathlib import Path
 
-EDITOR_NEW_URL = "https://editor.note.com/new"
+# 新しい記事のエディタを開くURL。上から順に試す。
+EDITOR_NEW_URLS = ["https://note.com/notes/new", "https://editor.note.com/new"]
+TITLE_SELECTOR = 'textarea[placeholder*="タイトル"], input[placeholder*="タイトル"]'
 
 
 class NoteLoginExpired(RuntimeError):
@@ -74,6 +76,44 @@ def _shot(page, artifacts_dir, name):
         page.screenshot(path=str(Path(artifacts_dir) / f"{name}.png"), full_page=True)
     except Exception:  # noqa: BLE001
         pass
+
+
+def _describe(page):
+    """失敗したときに、どの画面にいたかをログに出す（本文の先頭だけ）。"""
+    try:
+        text = page.locator("body").inner_text(timeout=5000)
+    except Exception:  # noqa: BLE001
+        text = ""
+    text = re.sub(r"\s+", " ", text)[:300]
+    try:
+        title = page.title()
+    except Exception:  # noqa: BLE001
+        title = ""
+    return f"URL={page.url} / ページ名={title!r} / 画面の文字={text!r}"
+
+
+def _open_editor(page, artifacts_dir):
+    last = None
+    for i, url in enumerate(EDITOR_NEW_URLS):
+        page.goto(url, wait_until="domcontentloaded", timeout=60_000)
+        try:
+            page.wait_for_load_state("networkidle", timeout=20_000)
+        except Exception:  # noqa: BLE001
+            pass
+        if "login" in page.url:
+            raise NoteLoginExpired(f"ログイン画面に移動しました: {page.url}")
+        title_box = page.locator(TITLE_SELECTOR).first
+        try:
+            title_box.wait_for(timeout=45_000)
+            print(f"エディタを開きました: {page.url}", flush=True)
+            return title_box
+        except Exception as e:  # noqa: BLE001
+            last = e
+            print(f"{url} でタイトル欄が見つかりませんでした。{_describe(page)}", flush=True)
+            _shot(page, artifacts_dir, f"00_open_failed_{i}")
+            if "login" in page.url:
+                raise NoteLoginExpired(f"ログイン画面に移動しました: {page.url}")
+    raise RuntimeError(f"noteのエディタを開けませんでした: {last}")
 
 
 def _fill_body(page, markdown_body):
@@ -152,13 +192,7 @@ def post_article(storage_state, title, markdown_body, tags, publish, creator, ar
             )
             page = context.new_page()
             try:
-                page.goto(EDITOR_NEW_URL, wait_until="domcontentloaded", timeout=60_000)
-                page.wait_for_timeout(3000)
-                if "login" in page.url:
-                    raise NoteLoginExpired(f"ログイン画面に移動しました: {page.url}")
-
-                title_box = page.locator('textarea[placeholder*="タイトル"], input[placeholder*="タイトル"]').first
-                title_box.wait_for(timeout=60_000)
+                title_box = _open_editor(page, artifacts_dir)
                 title_box.click()
                 title_box.fill(title)
 
@@ -167,7 +201,7 @@ def post_article(storage_state, title, markdown_body, tags, publish, creator, ar
                 _shot(page, artifacts_dir, "01_editor")
 
                 if not publish:
-                    _click_button(page, ["下書き保存"])
+                    _click_button(page, ["一時保存", "下書き保存"])
                     page.wait_for_timeout(5000)
                     _shot(page, artifacts_dir, "02_draft_saved")
                     return page.url
