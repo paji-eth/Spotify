@@ -31,16 +31,21 @@ def main():
     page = f"https://github.com/{repo}/blob/main/{entry['file']}"
     server = (os.environ.get("NTFY_SERVER") or "https://ntfy.sh").rstrip("/")
 
-    payload = {
-        "topic": topic,
+    # トピックのURLへ本文をそのまま送り、タイトルなどはURLの後ろに付ける。
+    # （JSONでまとめて送る形は、iPhoneでプッシュが鳴らなかったため）
+    params = {
         "title": f"note記事ができました #{number}",
-        "message": f"{entry.get('note_title', '')}\n\nClaudeのチャットで「OK」と送ると、この回をnoteに入れます。",
-        "tags": ["memo"],
+        "priority": "high",
+        "tags": "memo",
         "click": page,
-        "actions": [{"action": "view", "label": "記事を見る", "url": page}],
+        "actions": f"view, 記事を見る, {page}",
     }
-    r = requests.post(server, data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
-                      headers={"Content-Type": "application/json"}, timeout=30)
+    message = f"{entry.get('note_title', '')}\n\nClaudeのチャットで「OK」と送ると、この回をnoteに入れます。"
+    try:
+        r = requests.post(f"{server}/{topic}", params=params, data=message.encode("utf-8"), timeout=30)
+    except requests.RequestException as e:
+        print(f"::warning::通知を送れませんでした（{e.__class__.__name__}）")
+        return 0
     if r.ok:
         print(f"#{number} の通知を送りました。")
     else:
