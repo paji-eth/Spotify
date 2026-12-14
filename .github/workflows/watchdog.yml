@@ -1,0 +1,46 @@
+name: Watchdog
+
+# 見張り役。GitHub の定期実行（schedule）は混んでいると飛ばされるので、
+# このワークフローが約5時間半動き続けて、時刻になった各ワークフローを自分で起動する。
+# 終わる前に次の Watchdog を呼ぶので、見張りは途切れずに続く。
+# 止めたいときは、Actions の画面でこのワークフローを Disable する。
+on:
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: '見張る時間（分）。ふだんは空のまま'
+        required: false
+        default: ''
+  schedule:
+    # 見張りが途切れたときの再始動用（GitHub が動かせたときだけ）。動いている間は下の concurrency で1つにまとまる
+    - cron: '7 * * * *'
+
+permissions:
+  contents: read
+  actions: write
+
+# 見張り役は常に1つ。次の見張り役は、今の見張り役が終わるまで待つ
+concurrency:
+  group: watchdog
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: チェックアウト
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts/actions
+
+      - name: 見張る
+        run: python3 scripts/actions/watchdog.py --minutes "${{ github.event.inputs.minutes || '330' }}"
+
+      - name: 次の見張り役を呼ぶ
+        # 見張りが失敗しても呼ぶ。手で取り消したときだけ呼ばない
+        if: ${{ !cancelled() }}
+        run: gh workflow run watchdog.yml --ref main
