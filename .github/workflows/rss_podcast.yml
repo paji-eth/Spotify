@@ -69,9 +69,17 @@ jobs:
           PODCAST_DIR = 'gh-pages/docs/podcast'  # gh-pagesブランチのパス
           OUTPUT_DIR = 'gh-pages/docs'  # 出力先
           OUTPUT_FILE = os.path.join(OUTPUT_DIR, 'feed.rss')  # RSSファイル
-          BASE_URL = 'https://paji.github.io/Spotify'
-          MP3_BASE_URL = 'https://raw.githubusercontent.com/paji/Spotify/gh-pages/docs/podcast'
-          SELF_URL = 'https://paji.github.io/Spotify/feed.rss'
+          # 公開先は、このワークフローが動いているリポジトリから決める
+          REPOSITORY = os.environ.get('GITHUB_REPOSITORY', 'paji-eth/Spotify')
+          REPO_OWNER, REPO_NAME = REPOSITORY.split('/', 1)
+          BASE_URL = f'https://{REPO_OWNER.lower()}.github.io/{REPO_NAME}'
+          MP3_BASE_URL = f'https://raw.githubusercontent.com/{REPOSITORY}/gh-pages/docs/podcast'
+          SELF_URL = f'{BASE_URL}/feed.rss'
+          # 各回のGUIDは、paji/Spotify時代のMP3のURLのままにする。
+          # GUIDが変わるとSpotifyが別の回とみなし、全話が重複するため。
+          GUID_BASE_URL = 'https://raw.githubusercontent.com/paji/Spotify/gh-pages/docs/podcast'
+          # 旧フィードから新フィードへ引っ越すときだけ設定する（Variables の NEW_FEED_URL）
+          NEW_FEED_URL = os.environ.get('NEW_FEED_URL', '').strip()
           
           # JSONファイルのURL
           VOICY_EPISODES_URL = f"https://raw.githubusercontent.com/{os.environ.get('GITHUB_REPOSITORY', 'paji-eth/Spotify')}/main/output/voicy_episodes.json"
@@ -90,7 +98,8 @@ jobs:
           PODCAST_OWNER_NAME = 'パジ'
           PODCAST_OWNER_EMAIL = 'hajimeataka@gmail.com'
           PODCAST_CATEGORY = 'Technology'
-          PODCAST_IMAGE_URL = 'https://paji.github.io/Spotify/profile1600.jpeg'
+          # docs/profile1600.jpeg は2025年3月にgh-pagesから消えているため、残っているコミットを直接指す
+          PODCAST_IMAGE_URL = f'https://raw.githubusercontent.com/{REPOSITORY}/a1789a23ba3554473cabe6054e318d461d3910f1/docs/profile1600.jpeg'
 
           def log(message):
               """ログメッセージを出力する"""
@@ -348,6 +357,11 @@ jobs:
               
               ET.SubElement(channel, "itunes:image", {"href": PODCAST_IMAGE_URL})
               
+              # 引っ越し先の通知（NEW_FEED_URL があるときだけ）
+              if NEW_FEED_URL:
+                  add_simple_element(channel, "itunes:new-feed-url", NEW_FEED_URL)
+                  log(f"itunes:new-feed-url を追加しました: {NEW_FEED_URL}")
+              
               # RSSアイテムのリスト（デバッグ用）
               items_debug = []
               
@@ -412,7 +426,7 @@ jobs:
                   
                   # GUID
                   guid = ET.SubElement(item, "guid", {"isPermaLink": "false"})
-                  guid.text = file_url
+                  guid.text = f"{GUID_BASE_URL}/{encoded_filename}"
               
               # XMLを保存
               save_xml(rss)
@@ -506,6 +520,8 @@ jobs:
           EOF
           
       - name: Generate RSS feed
+        env:
+          NEW_FEED_URL: ${{ vars.NEW_FEED_URL }}
         run: |
           chmod +x .github/scripts/generate_podcast_rss.py
           python .github/scripts/generate_podcast_rss.py
