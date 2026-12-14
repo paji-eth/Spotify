@@ -279,6 +279,26 @@
       "generated_at": "2026-12-14T22:46:49+00:00",
       "post_attempts": 0,
       "source": "backlog"
+    },
+    "8027748": {
+      "number": 43,
+      "voicy_title": "【パジしょご#43】Kimi猛追でFable／Anthropicが大ピンチ説【前編】",
+      "series": "Kimi猛追でFable／Anthropicが大ピンチ説",
+      "note_title": "【パジしょご】中国のKimiがFableの一部性能を超え、Anthropicの稼ぎ方が揺らぐ。Maxプランに踏み切った理由と「タブ閉じにFable」の失敗談【ポッドキャスト対談#43】",
+      "lead": "Fableがようやくサブスクで使えるようになった一方で、中国から突然「Kimi」が現れ、Fableの一部ベンチマークを超えてきました。今回の前編では、SHOWGOさんがMaxプランに切り替えた理由と、パジさんの「タブを閉じるのにFableを使っていた」失敗談から始まります。後半はKimiとオープンウェイトの衝撃を掘り下げ、AnthropicやOpenAIのようなフロンティア企業の稼ぎ方が崩れつつあるのではないか、という話に進みます。",
+      "tags": [
+        "Kimi",
+        "Claude",
+        "Anthropic",
+        "オープンウェイト",
+        "AI",
+        "ポッドキャスト"
+      ],
+      "file": "note_articles/043_8027748.md",
+      "status": "generated",
+      "generated_at": "2026-12-14T22:49:15+00:00",
+      "post_attempts": 0,
+      "source": "backlog"
     }
   }
 }
