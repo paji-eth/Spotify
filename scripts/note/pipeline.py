@@ -24,11 +24,18 @@ TRANSCRIPT_DIR = ROOT / "transcriptions"
 EPISODES_JSON = ROOT / "output" / "voicy_episodes.json"
 ARTICLE_DIR = ROOT / "note_articles"
 STATE_PATH = ARTICLE_DIR / "state.json"
+QUEUE_PATH = ARTICLE_DIR / "queue.json"
 FOOTER_PATH = Path(__file__).resolve().parent / "footer.md"
 
 VOICY_CHANNEL = os.environ.get("VOICY_CHANNEL_ID", "2834")
 SERIES_RE = re.compile(r"【パジしょご#(\d+)】")
 MAX_POST_ATTEMPTS = 3
+MAX_GENERATE_FAILURES = 3
+# Voicy 側のタイトルの番号が間違っている回（Voicy ID -> 正しい回番号）
+NUMBER_OVERRIDES = {"8256278": 60}
+# 記事にしない回（#70 は #64〜#67 をまとめたフル版なので、記事が重複する）
+SKIP_IDS = {"8321365"}
+NOTE_NUMBER_RE = re.compile(r"【ポッドキャスト対談#\d+】")
 MODEL = "claude-opus-5-5"
 
 
@@ -60,6 +67,73 @@ def save_state(state):
     STATE_PATH.write_text(
         json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
+    save_queue(state)
+
+
+def load_queue():
+    if QUEUE_PATH.exists():
+        try:
+            return json.loads(QUEUE_PATH.read_text(encoding="utf-8")).get("order", [])
+        except Exception:  # noqa: BLE001
+            pass
+    return []
+
+
+def save_queue(state):
+    """公開の順番（キュー）を note_articles/queue.json に書く。
+
+    order は Voicy ID の並び。すでに並んでいる回の順番は変えず、
+    新しく記事ができた回を回番号順に後ろへ足す。
+    公開済みかどうかは state.json の status で見る（キューには書かない）。
+    """
+    eps = state["episodes"]
+    order = [v for v in load_queue() if v in eps]
+    new = sorted((v for v in eps if v not in order), key=lambda v: eps[v].get("number", 0))
+    for v in new:
+        # 回番号が大きい最初の回の前に入れる（手で並べ替えた順番はそのまま残す）
+        num = eps[v].get("number", 0)
+        pos = next((i for i, o in enumerate(order) if eps[o].get("number", 0) > num), len(order))
+        order.insert(pos, v)
+    data = {
+        "about": "note に公開する順番。上から順に、state.json の status が published でない最初の回が「次に公開する1本」。order を並べ替えると公開の順番が変わる。",
+        "order": order,
+        "items": [
+            {
+                "voicy_id": v,
+                "number": state["episodes"][v].get("number"),
+                "file": state["episodes"][v].get("file"),
+            }
+            for v in order
+        ],
+    }
+    QUEUE_PATH.write_text(
+        json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+
+
+def next_in_queue(state):
+    """次に公開する1本の (Voicy ID, state のエントリ) と、残りの本数を返す。"""
+    eps = state["episodes"]
+    order = [v for v in load_queue() if v in eps]
+    order += sorted(
+        (v for v in eps if v not in order), key=lambda v: eps[v].get("number", 0)
+    )
+    waiting = [v for v in order if eps[v].get("status") != "published"]
+    if not waiting:
+        return None, None, 0
+    return waiting[0], eps[waiting[0]], len(waiting)
+
+
+def next_note_number(state):
+    nums = [v.get("note_number") for v in state["episodes"].values() if v.get("note_number")]
+    return (max(nums) if nums else 25) + 1
+
+
+def with_note_number(title, number):
+    """タイトル末尾の【ポッドキャスト対談#NN】を note での通し番号にする。"""
+    if NOTE_NUMBER_RE.search(title):
+        return NOTE_NUMBER_RE.sub(f"【ポッドキャスト対談#{number}】", title)
+    return f"{title}【ポッドキャスト対談#{number}】"
 
 
 def now_iso():
@@ -84,7 +158,7 @@ def series_base(title):
 
 # ---------------------------------------------------------------- 回の選択
 
-def list_candidates(state, start_from, only_id=None):
+def list_candidates(state, start_from, only_id=None, end_at=None):
     meta = load_episode_meta()
     found = []
     for path in sorted(glob.glob(str(TRANSCRIPT_DIR / "*.json"))):
@@ -99,11 +173,13 @@ def list_candidates(state, start_from, only_id=None):
         m = SERIES_RE.search(title)
         if not m:
             continue  # パジしょご以外の回は対象外
-        number = int(m.group(1))
+        number = NUMBER_OVERRIDES.get(voicy_id, int(m.group(1)))
         if only_id:
             if voicy_id != only_id:
                 continue
-        elif number < start_from:
+        elif number < start_from or (end_at is not None and number > end_at):
+            continue
+        elif voicy_id in SKIP_IDS:
             continue
         if ep_meta.get("is_premium"):
             log(f"スキップ（プレミアム回）: {title}")
@@ -305,15 +381,34 @@ def first_paragraph(body):
 def cmd_generate(args):
     state = load_state()
     start_from = int(os.environ.get("NOTE_START_FROM_EPISODE") or 82)
-    cands = list_candidates(state, start_from, only_id=args.episode_id)
+    if args.backlog:
+        # 過去の回（NOTE_BACKLOG_FROM 〜 NOTE_START_FROM_EPISODE の1つ前）
+        failures = state.get("generate_failures", {})
+        cands = list_candidates(
+            state,
+            int(os.environ.get("NOTE_BACKLOG_FROM") or 30),
+            end_at=start_from - 1,
+        )
+        skipped = [e for e in cands if failures.get(e["voicy_id"], 0) >= MAX_GENERATE_FAILURES]
+        for e in skipped:
+            log(f"::warning::#{e['number']} は記事づくりに{MAX_GENERATE_FAILURES}回失敗したので飛ばします（{e['voicy_id']}）")
+        cands = [e for e in cands if e not in skipped]
+        if args.count_only:
+            log(f"記事のない過去回: {len(cands)}本")
+            for e in cands:
+                log(f"  #{e['number']} {e['title']} ({e['voicy_id']})")
+            gh_output(backlog=len(cands))
+            return 0
+    else:
+        cands = list_candidates(state, start_from, only_id=args.episode_id)
     if not cands:
         log("新しく記事にする回はありません。")
         gh_output(generated="false")
-        return 0
+        return 3 if args.backlog else 0
     if not os.environ.get("CLAUDE_CODE_OAUTH_TOKEN"):
         log("::warning::CLAUDE_CODE_OAUTH_TOKEN が未設定のため、記事の生成をスキップしました。")
         gh_output(generated="false")
-        return 0
+        return 3 if args.backlog else 0
 
     ep = cands[0]
     log(f"記事を作る回: #{ep['number']} {ep['title']} ({ep['voicy_id']})")
@@ -326,8 +421,17 @@ def cmd_generate(args):
     ]
     previous.sort(key=lambda v: v.get("number", 0))
 
-    raw = call_claude(SYSTEM_PROMPT, build_user_prompt(ep, previous[-2:]))
-    title, tags, body = parse_model_output(raw)
+    try:
+        raw = call_claude(SYSTEM_PROMPT, build_user_prompt(ep, previous[-2:]))
+        title, tags, body = parse_model_output(raw)
+    except ValueError:
+        if args.backlog:
+            # 記事の形が崩れる回で何度も止まらないよう、失敗した回数を残す
+            # （利用枠の上限などの呼び出し失敗は数えない）
+            fails = state.setdefault("generate_failures", {})
+            fails[ep["voicy_id"]] = fails.get(ep["voicy_id"], 0) + 1
+            save_state(state)
+        raise
     note_title, full_body = compose_article(ep, title, body)
 
     ARTICLE_DIR.mkdir(parents=True, exist_ok=True)
@@ -351,6 +455,9 @@ def cmd_generate(args):
         "generated_at": now_iso(),
         "post_attempts": 0,
     }
+    if args.backlog:
+        state["episodes"][ep["voicy_id"]]["source"] = "backlog"
+    state.get("generate_failures", {}).pop(ep["voicy_id"], None)
     save_state(state)
     log(f"記事を保存しました: {md_path.relative_to(ROOT)}（{len(full_body)}字）")
     log(f"タイトル: {note_title}")
@@ -469,6 +576,8 @@ def main():
     sub = p.add_subparsers(dest="cmd", required=True)
     g = sub.add_parser("generate")
     g.add_argument("--episode-id", default="")
+    g.add_argument("--backlog", action="store_true", help="記事のない過去の回を1本作る")
+    g.add_argument("--count-only", action="store_true", help="--backlog と一緒に使い、残りの本数だけ表示する")
     q = sub.add_parser("post")
     q.add_argument("--mode", default="publish")
     q.add_argument("--episode-id", default="")
