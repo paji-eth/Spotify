@@ -1,9 +1,15 @@
 {
   "about": "note に公開する順番。上から順に、state.json の status が published でない最初の回が「次に公開する1本」。order を並べ替えると公開の順番が変わる。",
   "order": [
+    "7857246",
     "8600315"
   ],
   "items": [
+    {
+      "voicy_id": "7857246",
+      "number": 30,
+      "file": "note_articles/030_7857246.md"
+    },
     {
       "voicy_id": "8600315",
       "number": 80,
