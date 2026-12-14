@@ -365,6 +365,8 @@ jobs:
                       print(f"::endgroup::")
                       return []
                   
+                  # 新しい放送から処理する（JSONの並び順は日付順とは限らない）
+                  filtered_episodes.sort(key=lambda e: e.get("date_iso") or e.get("date") or "", reverse=True)
                   print(f"取得したエピソード数: {len(filtered_episodes)}")
                   print(f"::endgroup::")
                   return filtered_episodes
@@ -538,10 +540,12 @@ jobs:
                   
                   # 【改良】まずエピソード本体のメイン「再生する」ボタンを堅牢にクリック（複数セレクタ・長め待機）
                   main_play_clicked = False
+                  # 2026-12頃からVoicyのプレイヤーの再生ボタンは文字のないアイコン（aria-label="再生"）になった。
+                  # 文字で「再生」を探すと「再生順」ボタンを押してしまうので、aria-labelを先に試す。
                   for _xp in [
+                      "//button[contains(@class, 'rewind15sec')]/following-sibling::button[@aria-label='再生'][1]",
+                      "(//button[@aria-label='再生'])[1]",
                       "(//button[contains(normalize-space(.), '再生する')])[1]",
-                      "(//button[contains(normalize-space(.), '再生')])[1]",
-                      "(//*[@role='button'][contains(normalize-space(.), '再生')])[1]",
                   ]:
                       try:
                           main_btn = WebDriverWait(driver, 20).until(
@@ -638,12 +642,16 @@ jobs:
                   audio_url = None
                   
                   # 方法1: キャプチャしたリクエストから取得
+                  # サイト自体の効果音（例: assets/sound/bgm/no-sound-30sec.mp3）を拾わないよう、
+                  # 放送音声（files.voicy.jp の m3u8）を優先する
                   if audio_requests:
-                      for url in audio_requests:
-                          if '.m3u8' in url or '.mp3' in url:
-                              audio_url = url
-                              print(f"方法1: オーディオURLを見つけました: {audio_url}")
-                              break
+                      def _is_site_asset(u):
+                          return '/assets/' in u or 'no-sound' in u
+                      candidates = [u for u in audio_requests if ('.m3u8' in u or '.mp3' in u) and not _is_site_asset(u)]
+                      candidates.sort(key=lambda u: (0 if '.m3u8' in u.split('?')[0] else 1, 0 if 'files.voicy.jp' in u else 1))
+                      if candidates:
+                          audio_url = candidates[0]
+                          print(f"方法1: オーディオURLを見つけました: {audio_url.split('?')[0]}")
                   
                   # 方法2: HTMLから直接検索
                   if not audio_url:
@@ -868,10 +876,30 @@ jobs:
               print(f"処理対象のエピソード数: {len(filtered_episodes)}")
               
               downloaded_files = []
+              failed_episodes = []
               for episode in filtered_episodes:
                   mp3_file = download_episode(episode)
                   if mp3_file:
                       downloaded_files.append(mp3_file)
+                  else:
+                      failed_episodes.append(episode)
+              
+              # 直近14日以内の一番新しい未取得の放送が取れなかったら印を残す（後のステップでジョブを失敗にする）
+              # ずっと取れていない古い放送では失敗にしない
+              def _is_recent(ep, days=14):
+                  try:
+                      from datetime import timezone, timedelta
+                      d = datetime.fromisoformat(ep.get("date_iso", ""))
+                      if d.tzinfo is None:
+                          d = d.replace(tzinfo=timezone.utc)
+                      return datetime.now(timezone.utc) - d <= timedelta(days=days)
+                  except Exception:
+                      return False
+              if filtered_episodes and filtered_episodes[0] in failed_episodes and _is_recent(filtered_episodes[0]):
+                  newest = filtered_episodes[0]
+                  with open("newest_episode_failed.txt", "w", encoding="utf-8") as f:
+                      f.write(f"{newest['id']} {newest['date']} {newest['title']}\n")
+                  print(f"::error::最新の放送をダウンロードできませんでした: {newest['title']} (ID: {newest['id']})")
               
               # ダウンロード結果を表示
               print("\nダウンロード結果:")
@@ -1001,3 +1029,13 @@ jobs:
           EOF
           
           python debug_mp3_downloader.py mp3_downloads || true
+      
+      - name: 最新回を取得できたか確認
+        run: |
+          # gh-pagesに切り替えた後もワークスペース直下のファイルは残る
+          if [ -f newest_episode_failed.txt ]; then
+            echo "最新の放送をダウンロードできませんでした:"
+            cat newest_episode_failed.txt
+            exit 1
+          fi
+          echo "最新の放送は取得済みです。"
