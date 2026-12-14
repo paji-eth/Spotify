@@ -299,6 +299,26 @@
       "generated_at": "2026-12-14T22:49:15+00:00",
       "post_attempts": 0,
       "source": "backlog"
+    },
+    "8028245": {
+      "number": 44,
+      "voicy_title": "【パジしょご#44】Kimi猛追でFable／Anthropicが大ピンチ説【中編】",
+      "series": "Kimi猛追でFable／Anthropicが大ピンチ説",
+      "note_title": "【パジしょご】頭のいいAIを作った会社が勝つとは限らない。Kimiの猛追、出てこないGemini 3.5 Pro、Fableが解いた数学の難問【ポッドキャスト対談#44】",
+      "lead": "前編では、SHOWGOさんがMaxプランに切り替えた理由と、中国から現れた「Kimi」がFableの一部性能を超えた衝撃を話しました。中編は、Fableの回答が「長すぎる」「小難しい」という贅沢な不満と、AIの口癖への小さなイライラから始まります。そこから、Kimiの圧倒的なコスパと中国製モデルとの付き合い方、なかなか出てこないGoogleのGemini 3.5 Pro、GoogleとAnthropicが組む可能性へと話が進みます。最後は、Fableが長年の数学の未解決問題を解いたニュースをきっかけに、「頭のいいAIを作った会社が勝つとは限らない」という話にたどり着きます。",
+      "tags": [
+        "Fable",
+        "Kimi",
+        "Anthropic",
+        "Gemini",
+        "AI",
+        "ポッドキャスト"
+      ],
+      "file": "note_articles/044_8028245.md",
+      "status": "generated",
+      "generated_at": "2026-12-14T22:51:44+00:00",
+      "post_attempts": 0,
+      "source": "backlog"
     }
   }
 }
