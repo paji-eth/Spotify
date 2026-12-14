@@ -36,7 +36,7 @@ jobs:
     env:
       INPUT_MODE: ${{ github.event.inputs.mode }}
       INPUT_EPISODE_ID: ${{ github.event.inputs.episode_id }}
-      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
       NOTE_STORAGE_STATE: ${{ secrets.NOTE_STORAGE_STATE }}
       NOTE_START_FROM_EPISODE: ${{ vars.NOTE_START_FROM_EPISODE || '82' }}
       NOTE_CREATOR: ${{ vars.NOTE_CREATOR || 'paji_showgo' }}
@@ -64,10 +64,18 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install anthropic markdown requests playwright
+          pip install markdown requests playwright
+          # 記事は Claude Code（Claude のサブスクリプション）で書く
+          npm install -g @anthropic-ai/claude-code
+          claude --version
 
       - name: Generate article
         id: generate
