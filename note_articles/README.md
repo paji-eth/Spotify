@@ -7,7 +7,7 @@ Voicy の『パジしょご』の新しい回が文字起こしされると、
 
 1. 「Transcribe Audio Files」が終わると、このワークフローが自動で動きます（朝夕のバックアップ実行もあり）。
 2. `transcriptions/` から、まだ記事にしていない【パジしょご#NN】の回を1つ選びます（`NOTE_START_FROM_EPISODE` 以降、プレミアム回は除く）。
-3. Claude（claude-opus-5-5）が文字起こしから記事を書き、このフォルダに `NNN_<VoicyID>.md` として保存します。
+3. Claude Code（claude-opus-5-5、Claude のサブスクリプションで動かす）が文字起こしから記事を書き、このフォルダに `NNN_<VoicyID>.md` として保存します。
 4. Playwright で note のエディタを操作し、記事を公開します。結果は `state.json` に記録されます。
 
 1回の実行で記事は1本だけです。投稿に失敗した記事は、次の実行で最大3回まで再挑戦します。
@@ -17,7 +17,7 @@ Voicy の『パジしょご』の新しい回が文字起こしされると、
 ### Secrets
 | 名前 | 中身 |
 |---|---|
-| `ANTHROPIC_API_KEY` | Anthropic Console（https://console.anthropic.com/）で作った API キー |
+| `CLAUDE_CODE_OAUTH_TOKEN` | Claude のサブスクリプション（Pro / Max など）のトークン。下の「Claude のトークンの作り方」で作る |
 | `NOTE_STORAGE_STATE` | `scripts/note/save_login.py` で作った `note_auth.json` の中身（JSON をそのまま貼る） |
 
 ### Variables（任意）
@@ -30,7 +30,22 @@ Voicy の『パジしょご』の新しい回が文字起こしされると、
 
 Secrets が未設定のあいだは、記事の生成や投稿をスキップするだけで、ワークフローは失敗扱いになりません。
 
-## ログイン状態の作り方
+## Claude のトークンの作り方
+
+API キーは使いません。記事は Claude のサブスクリプションの利用枠の中で書くので、API の従量課金はかかりません。
+
+```
+npm install -g @anthropic-ai/claude-code
+claude setup-token
+```
+
+ブラウザで Claude にログインして許可すると、ターミナルにトークンが表示されます。
+それを `CLAUDE_CODE_OAUTH_TOKEN` に登録してください（チャットなどには貼らないでください）。
+
+- トークンの有効期限は1年です。切れたら同じ手順で作り直して登録し直します。
+- プランの利用枠を使い切っているときは、その回の記事づくりが失敗し、次の実行でもう一度試します。
+
+## note のログイン状態の作り方
 
 ```
 pip install playwright
