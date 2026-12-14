@@ -34,7 +34,7 @@ def main():
     payload = {
         "topic": topic,
         "title": f"note記事ができました #{number}",
-        "message": f"{entry.get('note_title', '')}\n\nClaudeに「#{number}を投稿して」と送ると、noteに入れます。",
+        "message": f"{entry.get('note_title', '')}\n\nClaudeのチャットで「OK」と送ると、この回をnoteに入れます。",
         "tags": ["memo"],
         "click": page,
         "actions": [{"action": "view", "label": "記事を見る", "url": page}],
