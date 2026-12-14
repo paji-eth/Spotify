@@ -1,0 +1,203 @@
+#!/usr/bin/env python3
+"""Playwright で note のエディタを操作し、記事を公開（または下書き保存）する。
+
+note には個人向けの公式投稿APIがないため、ブラウザ操作で投稿する。
+ログインは、事前に保存したログイン状態（Playwright の storage state）を使う。
+パスワードはどこにも保存しない。作り方は scripts/note/save_login.py を参照。
+"""
+
+import base64
+import json
+import os
+import re
+import tempfile
+from pathlib import Path
+
+EDITOR_NEW_URL = "https://editor.note.com/new"
+
+
+class NoteLoginExpired(RuntimeError):
+    pass
+
+
+def _storage_file(storage_state):
+    """JSON そのまま、または base64 のどちらで渡されても受け付ける。"""
+    text = storage_state.strip()
+    if not text.startswith("{"):
+        text = base64.b64decode(text).decode("utf-8")
+    json.loads(text)  # 形式チェック
+    fd, path = tempfile.mkstemp(suffix=".json")
+    with os.fdopen(fd, "w", encoding="utf-8") as f:
+        f.write(text)
+    return path
+
+
+def markdown_to_html(md_text):
+    import markdown
+
+    md_text = re.sub(r"<!--.*?-->", "", md_text, flags=re.S)
+    html = markdown.markdown(md_text, extensions=["extra", "sane_lists"])
+    # note の見出しは大見出し(h2)と小見出し(h3)だけ
+    html = re.sub(r"<(/?)h1>", r"<\1h2>", html)
+    html = re.sub(r"<(/?)h[4-6]>", r"<\1h3>", html)
+    # 本文中の素のURLをリンクにする
+    html = re.sub(
+        r'(?<![">])(https?://[^\s<]+)', r'<a href="\1">\1</a>', html
+    )
+    return html
+
+
+def _plain_blocks(md_text):
+    md_text = re.sub(r"<!--.*?-->", "", md_text, flags=re.S)
+    return [b.strip() for b in re.split(r"\n\s*\n", md_text) if b.strip()]
+
+
+PASTE_JS = """
+([html, text]) => {
+  const el = document.querySelector('.ProseMirror[contenteditable="true"]');
+  if (!el) return false;
+  el.focus();
+  const dt = new DataTransfer();
+  dt.setData('text/html', html);
+  dt.setData('text/plain', text);
+  el.dispatchEvent(new ClipboardEvent('paste', {clipboardData: dt, bubbles: true, cancelable: true}));
+  return true;
+}
+"""
+
+
+def _shot(page, artifacts_dir, name):
+    if not artifacts_dir:
+        return
+    try:
+        Path(artifacts_dir).mkdir(parents=True, exist_ok=True)
+        page.screenshot(path=str(Path(artifacts_dir) / f"{name}.png"), full_page=True)
+    except Exception:  # noqa: BLE001
+        pass
+
+
+def _fill_body(page, markdown_body):
+    editor = page.locator('.ProseMirror[contenteditable="true"]').first
+    editor.wait_for(timeout=60_000)
+    editor.click()
+    html = markdown_to_html(markdown_body)
+    expected = len(re.sub(r"\s", "", re.sub(r"<[^>]+>", "", html)))
+
+    page.evaluate(PASTE_JS, [html, markdown_body])
+    page.wait_for_timeout(3000)
+    got = len(re.sub(r"\s", "", editor.inner_text()))
+    if got >= expected * 0.8:
+        return
+    print(f"貼り付けで本文が入りきりませんでした（{got}/{expected}字）。1段落ずつ入力します。", flush=True)
+
+    # 予備の方法: Markdown の見出し記法をエディタに打ち込んで変換させる
+    editor.click()
+    page.keyboard.press("Control+A")
+    page.keyboard.press("Delete")
+    for block in _plain_blocks(markdown_body):
+        m = re.match(r"^(#{1,6})\s+(.*)$", block)
+        if m:
+            level = "## " if len(m.group(1)) <= 2 else "### "
+            page.keyboard.type(level)
+            page.keyboard.insert_text(m.group(2))
+        else:
+            page.keyboard.insert_text(block.replace("\n", " "))
+        page.keyboard.press("Enter")
+    page.wait_for_timeout(2000)
+    got = len(re.sub(r"\s", "", editor.inner_text()))
+    if got < expected * 0.8:
+        raise RuntimeError(f"本文を入力できませんでした（{got}/{expected}字）")
+
+
+def _click_button(page, names, timeout=30_000):
+    last = None
+    for name in names:
+        btn = page.get_by_role("button", name=name)
+        try:
+            btn.first.wait_for(state="visible", timeout=timeout)
+            btn.first.click()
+            return name
+        except Exception as e:  # noqa: BLE001
+            last = e
+    raise RuntimeError(f"ボタンが見つかりません: {names} ({last})")
+
+
+def _add_tags(page, tags):
+    if not tags:
+        return
+    try:
+        box = page.locator('input[placeholder*="ハッシュタグ"]').first
+        box.wait_for(timeout=15_000)
+        for tag in tags:
+            box.click()
+            box.fill(tag)
+            page.keyboard.press("Enter")
+            page.wait_for_timeout(500)
+    except Exception as e:  # noqa: BLE001
+        print(f"警告: ハッシュタグを入れられませんでした（投稿は続けます）: {e}", flush=True)
+
+
+def post_article(storage_state, title, markdown_body, tags, publish, creator, artifacts_dir=None):
+    from playwright.sync_api import sync_playwright
+
+    state_file = _storage_file(storage_state)
+    try:
+        with sync_playwright() as p:
+            browser = p.chromium.launch(headless=True)
+            context = browser.new_context(
+                storage_state=state_file,
+                locale="ja-JP",
+                timezone_id="Asia/Tokyo",
+                viewport={"width": 1280, "height": 900},
+            )
+            page = context.new_page()
+            try:
+                page.goto(EDITOR_NEW_URL, wait_until="domcontentloaded", timeout=60_000)
+                page.wait_for_timeout(3000)
+                if "login" in page.url:
+                    raise NoteLoginExpired(f"ログイン画面に移動しました: {page.url}")
+
+                title_box = page.locator('textarea[placeholder*="タイトル"], input[placeholder*="タイトル"]').first
+                title_box.wait_for(timeout=60_000)
+                title_box.click()
+                title_box.fill(title)
+
+                _fill_body(page, markdown_body)
+                page.wait_for_timeout(3000)
+                _shot(page, artifacts_dir, "01_editor")
+
+                if not publish:
+                    _click_button(page, ["下書き保存"])
+                    page.wait_for_timeout(5000)
+                    _shot(page, artifacts_dir, "02_draft_saved")
+                    return page.url
+
+                _click_button(page, ["公開に進む", "公開設定"])
+                page.wait_for_timeout(3000)
+                _add_tags(page, tags)
+                _shot(page, artifacts_dir, "02_publish_settings")
+                _click_button(page, ["投稿する", "更新する"])
+
+                pattern = re.compile(rf"https://note\.com/{re.escape(creator)}/n/n[0-9a-z]+")
+                for _ in range(30):
+                    page.wait_for_timeout(2000)
+                    if pattern.match(page.url):
+                        break
+                    m = pattern.search(page.content())
+                    if m:
+                        break
+                _shot(page, artifacts_dir, "03_published")
+                if pattern.match(page.url):
+                    return pattern.match(page.url).group(0)
+                m = pattern.search(page.content())
+                if m:
+                    return m.group(0)
+                raise RuntimeError(f"公開後のページを確認できませんでした（現在のURL: {page.url}）")
+            except Exception:
+                _shot(page, artifacts_dir, "99_error")
+                raise
+            finally:
+                context.close()
+                browser.close()
+    finally:
+        os.unlink(state_file)
