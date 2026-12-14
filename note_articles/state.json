@@ -339,6 +339,26 @@
       "generated_at": "2026-12-14T22:54:38+00:00",
       "post_attempts": 0,
       "source": "backlog"
+    },
+    "8076865": {
+      "number": 46,
+      "voicy_title": "【パジしょご#46】AIバブル崩壊が近い？OpenAI＆Anthropicの雲行きが怪しい＆ヒューマ",
+      "series": "AIバブル崩壊が近い？OpenAI＆Anthropicの雲行きが怪しい＆ヒューマ",
+      "note_title": "【パジしょご】フロンティアAI企業のバブルは非公式市場ではもう弾けている？中国製オープンモデルの猛追とOpus 5の“劣化”疑惑【ポッドキャスト対談#46】",
+      "lead": "前回の収録から2週間足らず。「OpenAIとAnthropicは追い詰められているのでは」という2人の読みが、現実味を帯びてきました。今回は、DeepSeekやKimi、Qwenといった中国製オープンモデルの猛追、Opus 5に感じる“劣化”への違和感、そして非公式市場で見えはじめた「フロンティアAI企業のバブル崩壊」の兆しまで、AI業界の激動を語り合います。",
+      "tags": [
+        "AI",
+        "生成AI",
+        "Anthropic",
+        "OpenAI",
+        "Claude",
+        "ポッドキャスト"
+      ],
+      "file": "note_articles/046_8076865.md",
+      "status": "generated",
+      "generated_at": "2026-12-14T22:57:52+00:00",
+      "post_attempts": 0,
+      "source": "backlog"
     }
   }
 }
