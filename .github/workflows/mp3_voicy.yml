@@ -346,7 +346,7 @@ jobs:
               
               try:
                   # GitHubからJSONファイルを取得
-                  json_url = "https://raw.githubusercontent.com/paji/Spotify/main/output/voicy_episodes.json"
+                  json_url = f"https://raw.githubusercontent.com/{os.environ.get('GITHUB_REPOSITORY', 'paji-eth/Spotify')}/main/output/voicy_episodes.json"
                   response = requests.get(json_url)
                   response.raise_for_status()  # エラーがあれば例外を発生させる
                   
@@ -800,7 +800,7 @@ jobs:
               def get_github_mp3_files():
                   """GitHubリポジトリからmp3ファイル一覧を取得する関数"""
                   print(f"::group::GitHubリポジトリからmp3ファイル一覧を取得")
-                  github_api_url = "https://api.github.com/repos/paji/Spotify/contents/docs/podcast?ref=gh-pages"
+                  github_api_url = f"https://api.github.com/repos/{os.environ.get('GITHUB_REPOSITORY', 'paji-eth/Spotify')}/contents/docs/podcast?ref=gh-pages"
                   print(f"GitHub API URL: {github_api_url}")
                   
                   try:

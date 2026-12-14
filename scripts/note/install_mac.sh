@@ -1,7 +1,7 @@
 #!/bin/bash
 # Mac から note へ自動投稿するための設定（最初に1回だけ実行する）
 #
-#   git clone https://github.com/paji/Spotify.git ~/note-auto/Spotify
+#   git clone https://github.com/paji-eth/Spotify.git ~/note-auto/Spotify
 #   bash ~/note-auto/Spotify/scripts/note/install_mac.sh
 #
 # noteのログインだけやり直すとき:  bash ~/note-auto/Spotify/scripts/note/install_mac.sh --login

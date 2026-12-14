@@ -74,7 +74,7 @@ jobs:
           SELF_URL = 'https://paji.github.io/Spotify/feed.rss'
           
           # JSONファイルのURL
-          VOICY_EPISODES_URL = "https://raw.githubusercontent.com/paji/Spotify/main/output/voicy_episodes.json"
+          VOICY_EPISODES_URL = f"https://raw.githubusercontent.com/{os.environ.get('GITHUB_REPOSITORY', 'paji-eth/Spotify')}/main/output/voicy_episodes.json"
           LOCAL_JSON_PATH = "output/voicy_episodes.json"
 
           # ポッドキャスト情報
@@ -526,7 +526,7 @@ jobs:
             exit 0
           fi
           git commit -m "自動更新: Podcast RSS feed $(date +'%Y-%m-%d %H:%M:%S')"
-          REPO_URL="https://${{ github.actor }}:${{ secrets.GITHUB_TOKEN }}@github.com/paji/Spotify.git"
+          REPO_URL="https://${{ github.actor }}:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
           for attempt in 1 2 3 4 5; do
             git push "$REPO_URL" gh-pages && { echo "gh-pagesブランチにプッシュしました (試行 ${attempt} 回目)"; exit 0; }
             echo "プッシュ拒否 (試行 ${attempt} 回目)。gh-pages を再同期して再試行します。"

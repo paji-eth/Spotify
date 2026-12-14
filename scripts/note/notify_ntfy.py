@@ -27,7 +27,7 @@ def main():
         return 0
 
     number = entry.get("number")
-    repo = os.environ.get("GITHUB_REPOSITORY", "paji/Spotify")
+    repo = os.environ.get("GITHUB_REPOSITORY", "paji-eth/Spotify")
     page = f"https://github.com/{repo}/blob/main/{entry['file']}"
     server = (os.environ.get("NTFY_SERVER") or "https://ntfy.sh").rstrip("/")
 
