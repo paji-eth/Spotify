@@ -183,7 +183,12 @@ def post_article(storage_state, title, markdown_body, tags, publish, creator, ar
     state_file = _storage_file(storage_state)
     try:
         with sync_playwright() as p:
-            browser = p.chromium.launch(headless=True)
+            # 軽量版（headless shell）ではエディタが表示されなかったため、通常の Chromium を使う
+            try:
+                browser = p.chromium.launch(headless=True, channel="chromium")
+            except Exception as e:  # noqa: BLE001
+                print(f"通常の Chromium を起動できず、軽量版で続けます: {e}", flush=True)
+                browser = p.chromium.launch(headless=True)
             context = browser.new_context(
                 storage_state=state_file,
                 locale="ja-JP",
@@ -191,6 +196,16 @@ def post_article(storage_state, title, markdown_body, tags, publish, creator, ar
                 viewport={"width": 1280, "height": 900},
             )
             page = context.new_page()
+            problems = []
+            page.on("pageerror", lambda e: problems.append(f"ページのエラー: {e}"))
+            page.on(
+                "console",
+                lambda m: problems.append(f"console {m.type}: {m.text[:200]}") if m.type == "error" else None,
+            )
+            page.on(
+                "requestfailed",
+                lambda r: problems.append(f"読み込み失敗: {r.url[:120]} {r.failure}"),
+            )
             try:
                 title_box = _open_editor(page, artifacts_dir)
                 title_box.click()
@@ -229,6 +244,8 @@ def post_article(storage_state, title, markdown_body, tags, publish, creator, ar
                 raise RuntimeError(f"公開後のページを確認できませんでした（現在のURL: {page.url}）")
             except Exception:
                 _shot(page, artifacts_dir, "99_error")
+                for line in problems[:15]:
+                    print(line, flush=True)
                 raise
             finally:
                 context.close()
