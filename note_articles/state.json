@@ -15,10 +15,12 @@
         "ポッドキャスト"
       ],
       "file": "note_articles/080_8600315.md",
-      "status": "post_failed",
+      "status": "published",
       "generated_at": "2026-12-14T05:45:39+00:00",
       "post_attempts": 2,
-      "last_error": "RuntimeError: 記事の枠を作れませんでした: 403 '<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\"> <HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text'"
+      "note_url": "https://note.com/paji_showgo/n/n73a584ef181e",
+      "note_number": 25,
+      "posted_at": "2026-12-14T07:26:55+00:00"
     }
   }
 }
