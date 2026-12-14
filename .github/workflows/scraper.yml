@@ -10,6 +10,11 @@ permissions:
   contents: write
   actions: write
 
+# 見張り役と定期実行が重なっても、同時に2つ動かない（片方は前のが終わるのを待つ）
+concurrency:
+  group: voicy-scraper
+  cancel-in-progress: false
+
 jobs:
   voicy-url-scraper:
     runs-on: ubuntu-latest

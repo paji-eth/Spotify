@@ -9,6 +9,11 @@ on:
     - cron: '38 21 * * *'  # JST 6:38（バックアップ）
     - cron: '3 9 * * *'    # JST 18:03（バックアップ）
   workflow_dispatch:  # 手動実行用
+    inputs:
+      recent_days:
+        description: '直近何日の回を取りに行くか（空なら全部。見張り役は30を渡す）'
+        required: false
+        default: ''
 
 # 明示的に権限を設定
 permissions:
@@ -993,7 +998,7 @@ jobs:
         env:
           PLAN_ONLY: '1'
           GH_PAGES_MP3_LIST: gh_pages_mp3_names.txt
-          RECENT_DAYS: ${{ github.event_name == 'workflow_dispatch' && '0' || '30' }}
+          RECENT_DAYS: ${{ github.event_name == 'workflow_dispatch' && (github.event.inputs.recent_days || '0') || '30' }}
         run: |
           python voicy_mp3_downloader_v3.py
       
@@ -1013,7 +1018,7 @@ jobs:
         if: steps.plan.outputs.todo != '0'
         env:
           GH_PAGES_MP3_LIST: gh_pages_mp3_names.txt
-          RECENT_DAYS: ${{ github.event_name == 'workflow_dispatch' && '0' || '30' }}
+          RECENT_DAYS: ${{ github.event_name == 'workflow_dispatch' && (github.event.inputs.recent_days || '0') || '30' }}
         run: |
           python voicy_mp3_downloader_v3.py
       
