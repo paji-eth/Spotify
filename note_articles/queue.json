@@ -3,6 +3,7 @@
   "order": [
     "7857246",
     "7892682",
+    "7896571",
     "8600315"
   ],
   "items": [
@@ -15,6 +16,11 @@
       "voicy_id": "7892682",
       "number": 31,
       "file": "note_articles/031_7892682.md"
+    },
+    {
+      "voicy_id": "7896571",
+      "number": 32,
+      "file": "note_articles/032_7896571.md"
     },
     {
       "voicy_id": "8600315",
