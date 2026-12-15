@@ -677,6 +677,26 @@
       "generated_at": "2026-12-15T06:19:23+00:00",
       "post_attempts": 0,
       "source": "backlog"
+    },
+    "8284878": {
+      "number": 61,
+      "voicy_title": "【パジしょご#61】Opus5.5やらDotsやらGemini4やらローカルLLMやら人類滅亡やら【前編】",
+      "series": "Opus5.5やらDotsやらGemini4やらローカルLLMやら人類滅亡やら",
+      "note_title": "【パジしょご】同じタスクがソルでは2日、Opus 5.5なら2時間。次の勝負どころはローカルLLMと「器の大きい」PC【ポッドキャスト対談#61】",
+      "lead": "新モデルが次々と出たこの秋、パジはOpenAIの新モデル「アストラ6.1 ソル」で丸2日つまずきました。同じタスクをOpus 5.5に任せたら2時間で終わったという実体験から、モデルの使い分け、ChatGPTの新機能「Dots」や「プライベートインテリジェンス」、そしてクラウドの次に来そうなローカルLLMと高額PCへの投資まで語り合った前編です。",
+      "tags": [
+        "Claude",
+        "OpenAI",
+        "ChatGPT",
+        "ローカルLLM",
+        "AI",
+        "ポッドキャスト"
+      ],
+      "file": "note_articles/061_8284878.md",
+      "status": "generated",
+      "generated_at": "2026-12-15T06:21:53+00:00",
+      "post_attempts": 0,
+      "source": "backlog"
     }
   }
 }
