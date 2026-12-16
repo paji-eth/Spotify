@@ -395,9 +395,12 @@
         "ポッドキャスト"
       ],
       "file": "note_articles/082_8602793.md",
-      "status": "generated",
+      "status": "published",
       "generated_at": "2026-12-14T23:28:44+00:00",
-      "post_attempts": 0
+      "post_attempts": 0,
+      "note_url": "https://note.com/paji_showgo/n/nef118cdb6567",
+      "note_number": 26,
+      "posted_at": "2026-12-16T10:55:03+00:00"
     },
     "8598817": {
       "number": 81,
