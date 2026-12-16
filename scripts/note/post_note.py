@@ -34,11 +34,22 @@ def _storage_file(storage_state):
     return path
 
 
+def _strip_comments(md_text):
+    """HTML コメント（メモ）を本文から外す。
+
+    footer.md のメモのように、コメントの中に「<!--」「-->」という文字そのものが
+    書かれていても、メモの一部が本文に残らないよう、1行まるごとのコメントは行ごと消す。
+    """
+    md_text = re.sub(r"^[ \t]*<!--.*-->[ \t]*$", "", md_text, flags=re.M)
+    return re.sub(r"<!--.*?-->", "", md_text, flags=re.S)
+
+
 def markdown_to_html(md_text):
     import markdown
 
-    md_text = re.sub(r"<!--.*?-->", "", md_text, flags=re.S)
-    html = markdown.markdown(md_text, extensions=["extra", "sane_lists"])
+    md_text = _strip_comments(md_text)
+    # 段落の中の改行（プロフィールの名前と紹介文の間など）は note でも改行にする
+    html = markdown.markdown(md_text, extensions=["extra", "sane_lists", "nl2br"])
     # note の見出しは大見出し(h2)と小見出し(h3)だけ
     html = re.sub(r"<(/?)h1>", r"<\1h2>", html)
     html = re.sub(r"<(/?)h[4-6]>", r"<\1h3>", html)
@@ -50,7 +61,7 @@ def markdown_to_html(md_text):
 
 
 def _plain_blocks(md_text):
-    md_text = re.sub(r"<!--.*?-->", "", md_text, flags=re.S)
+    md_text = _strip_comments(md_text)
     return [b.strip() for b in re.split(r"\n\s*\n", md_text) if b.strip()]
 
 
