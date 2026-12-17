@@ -1034,6 +1034,25 @@
       "generated_at": "2026-12-15T12:17:59+00:00",
       "post_attempts": 0,
       "source": "backlog"
+    },
+    "8661304": {
+      "number": 83,
+      "voicy_title": "【パジしょご#83】Astra6.3でOpenAI覇権盤石？Skydiveも来てリアルタイムAIとYouTubeゲームセンター計画がヤバい【前編】",
+      "series": "Astra6.3でOpenAI覇権盤石？Skydiveも来てリアルタイムAIとYouTubeゲームセンター計画がヤバい",
+      "note_title": "【パジしょご】OpenAIがAstra 6.3で完全復活。賢いのにトークンが減らない“粘り強い新人”で、AIへの無茶ぶりが武器になる【ポッドキャスト対談#83】",
+      "lead": "「来年にはOpenAIは買収されるのでは」。そう語ってからわずか2週間で、状況がひっくり返りました。今回は、OpenAIの新モデル「Astra 6.3」の発表直後にパジが200ドルプランで徹底的に使い込んだレポートが中心です。Fable 5.2より賢いのにトークンがほとんど減らない。思考量の最上位「粘り強く」というモードを備え、AIなのに時間感覚まで持っている。この“規格外の新人”をどう使えばいいのか、FAQ1000問によるAI検索対策から多言語リサーチまで、具体的な使い道を語り合いました。",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "生成AI",
+        "AI",
+        "Claude",
+        "ポッドキャスト"
+      ],
+      "file": "note_articles/083_8661304.md",
+      "status": "generated",
+      "generated_at": "2026-12-17T02:13:56+00:00",
+      "post_attempts": 0
     }
   }
 }
