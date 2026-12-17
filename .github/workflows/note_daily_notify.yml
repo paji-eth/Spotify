@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: read
+  actions: read  # 遅れて動いた定期実行が、その日の通知をもう送ったか確かめるため
 
 jobs:
   notify:
@@ -16,6 +17,7 @@ jobs:
     env:
       NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       NTFY_SERVER: ${{ vars.NTFY_SERVER }}
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
         with:
