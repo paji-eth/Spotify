@@ -1053,9 +1053,12 @@
         "ポッドキャスト"
       ],
       "file": "note_articles/083_8661304.md",
-      "status": "generated",
+      "status": "published",
       "generated_at": "2026-12-17T02:13:56+00:00",
-      "post_attempts": 0
+      "post_attempts": 0,
+      "note_url": "https://note.com/paji_showgo/n/n3a37e8c618f2",
+      "note_number": 28,
+      "posted_at": "2026-12-17T05:27:00+00:00"
     }
   }
 }
