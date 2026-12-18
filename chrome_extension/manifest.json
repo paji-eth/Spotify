@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "パジしょご note公開",
+  "version": "1.0.0",
+  "description": "スマホのntfy通知の「公開」ボタンを受けて、次の1本だけをnoteに公開します。",
+  "permissions": ["alarms", "storage", "scripting"],
+  "host_permissions": [
+    "https://note.com/*",
+    "https://editor.note.com/*",
+    "https://ntfy.sh/*",
+    "https://raw.githubusercontent.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "action": {
+    "default_title": "パジしょご note公開（設定と記録）"
+  }
+}

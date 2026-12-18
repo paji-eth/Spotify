@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>パジしょご note公開 の設定</title>
+<style>
+  body { font-family: -apple-system, "Hiragino Sans", sans-serif; max-width: 640px; margin: 24px auto; padding: 0 16px; line-height: 1.6; }
+  label { display: block; margin-top: 16px; font-weight: 600; }
+  input[type=text] { width: 100%; padding: 6px; font-size: 14px; box-sizing: border-box; }
+  .note { color: #666; font-size: 13px; font-weight: normal; }
+  .warn { color: #b00; }
+  button { margin-top: 20px; padding: 8px 16px; font-size: 14px; }
+  pre { background: #f5f5f5; padding: 8px; font-size: 12px; white-space: pre-wrap; max-height: 320px; overflow: auto; }
+</style>
+</head>
+<body>
+<h1>パジしょご note公開</h1>
+<p class="note">スマホのntfy通知の「公開」ボタンを受けて、次の1本だけをnoteに入れます。トピック名はほかの人に見せないでください。</p>
+
+<label>合図用トピック名（GitHub の NOTE_SIGNAL_TOPIC と同じ名前）
+  <input type="text" id="signalTopic" autocomplete="off" spellcheck="false"></label>
+
+<label>知らせ用トピック名（スマホで購読している NTFY_TOPIC と同じ名前）
+  <span class="note">結果をスマホに知らせます。空なら知らせません。</span>
+  <input type="text" id="notifyTopic" autocomplete="off" spellcheck="false"></label>
+
+<label>動かし方</label>
+<div><label class="note"><input type="radio" name="mode" value="draft"> 下書きで止める（テスト用。公開しない）</label></div>
+<div><label class="note"><input type="radio" name="mode" value="publish"> <span class="warn">公開する</span>（ボタン1回でnoteに公開）</label></div>
+
+<label><input type="checkbox" id="enabled"> 合図を見る（オフにすると何もしません）</label>
+
+<label>リポジトリ <input type="text" id="repo"></label>
+<label>noteのユーザー名 <input type="text" id="creator"></label>
+
+<button id="save">保存</button>
+<button id="pollNow">今すぐ合図を確かめる</button>
+<button id="testNotify">スマホにテスト通知を送る</button>
+<p class="note">テスト通知の「合図のテスト」ボタンをスマホで押して、1分以内に「受け取りました」と届けば、ボタンから拡張機能までつながっています（noteには何もしません）。</p>
+<p id="status" class="note"></p>
+
+<h2>記録</h2>
+<p class="note">最後に合図を確かめた時刻: <span id="lastPoll">-</span></p>
+<pre id="logs"></pre>
+<script src="options.js"></script>
+</body>
+</html>
