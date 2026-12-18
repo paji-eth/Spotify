@@ -44,6 +44,7 @@ JOBS = [
     ("note_article.yml", "Note Article Publisher", at((22, 20), (10, 40)), {}, 30),
     ("note_backlog.yml", "Note Backlog Articles", lambda t: t.minute == 15 and t.hour % 3 == 0, {}, 30),
     ("note_daily_notify.yml", "Note Daily Notify", at((0, 0)), {}, 120),
+    ("note_record.yml", "Note Record Published", lambda t: t.minute == 45, {}, 30),
 ]
 
 # (上流のワークフロー名, 下流のファイル名, 下流のワークフロー名, 下流の入力)

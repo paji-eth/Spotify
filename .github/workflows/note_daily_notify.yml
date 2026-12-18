@@ -16,6 +16,7 @@ jobs:
     timeout-minutes: 10
     env:
       NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      NOTE_SIGNAL_TOPIC: ${{ secrets.NOTE_SIGNAL_TOPIC }}
       NTFY_SERVER: ${{ vars.NTFY_SERVER }}
       GH_TOKEN: ${{ github.token }}
     steps:

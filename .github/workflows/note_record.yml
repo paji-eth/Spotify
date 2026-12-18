@@ -1,0 +1,47 @@
+name: Note Record Published
+
+# 家のMacの拡張機能（chrome_extension/）がnoteに公開した回を、state.json に記録する。
+# 拡張機能は鍵を持たないので、こちらがnoteの公開一覧（だれでも読めるページ）を読んで書く。
+# 見張り役（Watchdog）が毎時45分に動かす。下の schedule は見張りが止まったときの予備。
+on:
+  schedule:
+    - cron: '45 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: note-record
+  cancel-in-progress: false
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - name: Record published articles
+        # ほかのワークフローも state.json を書くので、押し込めなかったら最新の main から作り直す
+        run: |
+          git config --local user.email "actions@github.com"
+          git config --local user.name "GitHub Actions"
+          for attempt in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python scripts/note/record_published.py
+            if [ -z "$(git status --porcelain note_articles)" ]; then
+              echo "記録する変更はありません"; exit 0
+            fi
+            git add note_articles/state.json
+            git commit -q -m "Record published note articles - $(date +'%Y-%m-%d %H:%M:%S')"
+            git push origin HEAD:main && exit 0
+            sleep $((attempt * 5))
+          done
+          echo "::error::記録をプッシュできませんでした"; exit 1
