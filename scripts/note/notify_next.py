@@ -5,6 +5,13 @@ state.json の status が published でない最初の回。
 通知には note での通し番号に直したタイトルと、GitHub の記事ページへのリンクを入れる。
 トピック名は GitHub の Secrets（NTFY_TOPIC）。未設定なら何もしない。
 
+Secrets に NOTE_SIGNAL_TOPIC（合図用トピック）があれば、通知に「#NNを公開」ボタンを付ける。
+押すと合図用トピックに「publish:<Voicy ID>」が届き、家のMacのChromeの拡張機能
+（chrome_extension/）がその回をnoteに公開する。
+
+state.json への記録は少し遅れることがあるので、noteの公開一覧も読み、
+もう公開されている回は飛ばして番号を決める（読めなければ state.json だけで決める）。
+
 GitHub 自身の定期実行（schedule）は何時間も遅れて動くことがあり、
 見張り役（Watchdog）が 9:00 に動かした通知と二重になっていた。
 そこで schedule で動いたときだけ、その日の 9:00（UTC 0:00）以降に
@@ -19,6 +26,7 @@ import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from pipeline import load_state, next_in_queue, next_note_number, with_note_number  # noqa: E402
+from record_published import apply_note_list, fetch_note_list  # noqa: E402
 
 
 def already_sent_today():
@@ -61,6 +69,11 @@ def main():
     if already_sent_today():
         return 0
     state = load_state()
+    try:
+        for v, n, url in apply_note_list(state, fetch_note_list()):
+            print(f"noteに公開済みで、まだ記録されていない回: Voicy ID {v} → note #{n} {url}")
+    except Exception as e:  # noqa: BLE001
+        print(f"::warning::noteの公開一覧を読めませんでした（{e.__class__.__name__}）。state.json だけで決めます。")
     vid, entry, left = next_in_queue(state)
     if not vid:
         print("公開待ちの記事はありません。通知はしませんでした。")
@@ -77,14 +90,24 @@ def main():
         print("NTFY_TOPIC が未設定のため、通知はしませんでした。")
         return 0
     server = (os.environ.get("NTFY_SERVER") or "https://ntfy.sh").rstrip("/")
+    signal = (os.environ.get("NOTE_SIGNAL_TOPIC") or "").strip()
+    actions = f"view, 記事を見る, {page}"
+    chat = f"Claudeのチャットで「#{number}を公開して」と送っても公開できます。"
+    if signal:
+        actions += f"; http, #{number}を公開, {server}/{signal}, method=POST, body=publish:{vid}, clear=true"
+        message = (
+            f"{title}\n\n「#{number}を公開」を押すと、家のMacのChromeがこの回をnoteに公開します。"
+            f"先に「記事を見る」で中身を確かめられます。\n{chat}"
+        )
+    else:
+        message = f"{title}\n\nClaudeのチャットで「#{number}を公開して」と送ると、この回をnoteに公開します。"
     params = {
         "title": f"今日のnote公開 #{number}（残り{left}本）",
         "priority": "high",
         "tags": "memo",
         "click": page,
-        "actions": f"view, 記事を見る, {page}",
+        "actions": actions,
     }
-    message = f"{title}\n\nClaudeのチャットで「OK」と送ると、この回をnoteに公開します。"
     try:
         r = requests.post(f"{server}/{topic}", params=params, data=message.encode("utf-8"), timeout=30)
     except requests.RequestException as e:
