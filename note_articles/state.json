@@ -60,10 +60,13 @@
         "ポッドキャスト"
       ],
       "file": "note_articles/031_7892682.md",
-      "status": "generated",
+      "status": "published",
       "generated_at": "2026-12-14T07:49:19+00:00",
       "post_attempts": 0,
-      "source": "backlog"
+      "source": "backlog",
+      "note_url": "https://note.com/paji_showgo/n/nd915024a1f32",
+      "note_number": 29,
+      "posted_at": "2026-12-18T00:06:27+00:00"
     },
     "7896571": {
       "number": 32,
