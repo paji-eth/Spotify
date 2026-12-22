@@ -1065,6 +1065,25 @@
       "note_url": "https://note.com/paji_showgo/n/n3a37e8c618f2",
       "note_number": 28,
       "posted_at": "2026-12-17T05:27:00+00:00"
+    },
+    "8664807": {
+      "number": 84,
+      "voicy_title": "【パジしょご#84】Astra6.3でOpenAI覇権盤石？Skydiveも来てリアルタイムAIとYouTubeゲームセンター計画がヤバい【中編】",
+      "series": "Astra6.3でOpenAI覇権盤石？Skydiveも来てリアルタイムAIとYouTubeゲームセンター計画がヤバい",
+      "note_title": "【パジしょご】Astra 6.3は“粘り強さ”で1000回ブラッシュアップできる。声だけでPCを動かすSkydiveで、AIとの「一生会議」が始まる【ポッドキャスト対談#84】",
+      "lead": "前編では、OpenAIの新モデル「Astra 6.3」をパジが使い込み、賢いのにトークンがほとんど減らない“粘り強い新人”ぶりを語りました。中編では、BlenderのようなプロのソフトをAIが裏側で操る世界、1000回ループで磨き上げる「無茶ぶり」の実践、そしてOpenAIがここまで跳ねた理由の考察へと話が広がります。後半はAIエージェント各社の差別化、Claudeの立ち位置、ローカルで動く中国のモデル、さらに発表されたばかりのリアルタイム音声エージェント「Skydive」まで、2026年の年末らしい“勢力図の総点検”になりました。",
+      "tags": [
+        "OpenAI",
+        "AI",
+        "生成AI",
+        "AIエージェント",
+        "Claude",
+        "ポッドキャスト"
+      ],
+      "file": "note_articles/084_8664807.md",
+      "status": "generated",
+      "generated_at": "2026-12-22T03:03:36+00:00",
+      "post_attempts": 0
     }
   }
 }
