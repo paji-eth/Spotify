@@ -7,8 +7,6 @@ gh-pages には 4GB を超える MP3 があり、チェックアウトすると�
   git fetch --no-tags --depth=1 --filter=blob:none origin gh-pages
 
   names OUT           MP3 のファイル名一覧を OUT に1行1件で書く（MP3 ダウンローダー用）
-  placeholders DIR    MP3 と同じ名前・同じバイト数の空ファイル（中身なし）を DIR に作る（RSS 生成用。
-                      RSS は名前とサイズしか見ないため）。サイズは GitHub API で木構造から読む
   untranscribed MP3_DIR TEXT_DIR
                       書き起こし（TEXT_DIR/名前.json）がまだ無い MP3 だけを MP3_DIR に取り出す（書き起こし用）。
                       取り出した数を GITHUB_OUTPUT の count に書く
@@ -50,37 +48,33 @@ def cmd_names(out_path):
     print(f"gh-pages の MP3: {len(names)}件 → {out_path}")
 
 
-def cmd_placeholders(dest_dir):
+def mp3_catalog():
+    """RSS 用に名前、長さ（バイト数）、Git blob ID を同じスナップショットから返す。"""
     repo = os.environ["GITHUB_REPOSITORY"]
-    token = os.environ["GITHUB_TOKEN"]
+    token = os.environ.get("GITHUB_TOKEN")
     tree_sha = git("rev-parse", f"{REF}:{PODCAST_DIR}").strip()
     req = urllib.request.Request(
         f"https://api.github.com/repos/{repo}/git/trees/{tree_sha}",
         headers={
-            "Authorization": f"Bearer {token}",
             "Accept": "application/vnd.github+json",
             "X-GitHub-Api-Version": "2022-11-28",
         },
     )
+    if token:
+        req.add_header("Authorization", f"Bearer {token}")
     with urllib.request.urlopen(req, timeout=60) as r:
         data = json.load(r)
     if data.get("truncated"):
         sys.exit("::error::GitHub API のファイル一覧が途中で切れています")
-    sizes = {
-        e["path"]: e["size"]
+    files = {
+        e["path"]: (e["size"], e["sha"])
         for e in data["tree"]
         if e.get("type") == "blob" and e["path"].endswith(".mp3")
     }
     names = mp3_names()
-    if set(sizes) != set(names):
+    if not names or set(files) != set(names):
         sys.exit("::error::GitHub API と git のファイル一覧が一致しません")
-    os.makedirs(dest_dir, exist_ok=True)
-    total = 0
-    for n in names:
-        with open(os.path.join(dest_dir, n), "wb") as f:
-            f.truncate(sizes[n])  # 中身の無い（ディスクを使わない）ファイル
-        total += sizes[n]
-    print(f"{len(names)}件の MP3 を、同じサイズの空ファイルとして {dest_dir} に置きました（合計 {total / 1e9:.2f}GB 相当）")
+    return files
 
 
 def cmd_untranscribed(mp3_dir, text_dir):
@@ -109,8 +103,6 @@ def main():
     cmd, args = sys.argv[1], sys.argv[2:]
     if cmd == "names":
         cmd_names(*args)
-    elif cmd == "placeholders":
-        cmd_placeholders(*args)
     elif cmd == "untranscribed":
         cmd_untranscribed(*args)
     else:
