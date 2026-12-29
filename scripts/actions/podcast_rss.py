@@ -20,9 +20,11 @@ LINE_INVITE = f"噂のLINEオプチャ「裏・パジしょごチャット」は
 TITLE = "裏・パジちゃんねる"
 AUTHOR = "パジ"
 LINK = "https://voicy.jp/channel/2834/all?premium=1"
+LISTEN_URL = "https://listen.style/p/urapaji?JfUxx6YK"
 DESCRIPTION = (
     "ブロックチェーンやAIなど最新テクノロジーについての考察を毎日配信、"
     f"濃密情報はプレミアムへ→ {LINK}  パジの日々の挑戦を記録していきます"
+    f"\nLISTENで聴く → {LISTEN_URL}"
 )
 # The cover was removed from gh-pages. Use the existing pinned artwork.
 COVER_PATH = "a1789a23ba3554473cabe6054e318d461d3910f1/docs/profile1600.jpeg"
