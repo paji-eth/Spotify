@@ -77,6 +77,32 @@ def text(parent, tag, value):
     ET.SubElement(parent, tag).text = value
 
 
+def published_contact(previous, base_url):
+    """Carry over only the matching contact fields of this show's current feed."""
+    if not previous:
+        return ""
+    root = ET.fromstring(previous)
+    ns = {"itunes": "http://www.itunes.com/dtds/podcast-1.0.dtd",
+          "atom": "http://www.w3.org/2005/Atom"}
+    channels = root.findall("channel")
+    if len(channels) != 1:
+        return ""
+    channel = channels[0]
+    links = channel.findall("atom:link[@rel='self']", ns)
+    owners = channel.findall("itunes:owner", ns)
+    webmasters = channel.findall("webMaster")
+    if (channel.findtext("title") != TITLE or len(links) != 1
+            or links[0].get("href") != f"{base_url}/feed.rss"
+            or len(owners) != 1 or len(webmasters) != 1):
+        return ""
+    emails = owners[0].findall("itunes:email", ns)
+    if (owners[0].findtext("itunes:name", namespaces=ns) != AUTHOR
+            or len(emails) != 1 or not emails[0].text
+            or webmasters[0].text != f"{emails[0].text} ({AUTHOR})"):
+        return ""
+    return emails[0].text
+
+
 def render_feed(repository, base_url, episodes, times, email="", new_feed_url=""):
     rss = ET.Element("rss", {
         "xmlns:itunes": "http://www.itunes.com/dtds/podcast-1.0.dtd",
@@ -136,11 +162,15 @@ def main():
     owner, name = repository.split("/", 1)
     base_url = f"https://{owner.lower()}.github.io/{name}"
     voicy = json.loads(Path("output/voicy_episodes.json").read_text(encoding="utf-8"))
-    episodes = select_episodes(mp3_catalog(), voicy, base_url, previous_file("feed.rss"))
+    previous = previous_file("feed.rss")
+    episodes = select_episodes(mp3_catalog(), voicy, base_url, previous)
+    email = os.environ.get("PODCAST_PUBLIC_EMAIL", "").strip()
+    if not email and os.environ.get("PODCAST_KEEP_FEED_CONTACT") == "true":
+        email = published_contact(previous, base_url)
     times = durations(episodes, json.loads(previous_file(CACHE_NAME) or b"{}"))
     xml = render_feed(
         repository, base_url, episodes, times,
-        os.environ.get("PODCAST_PUBLIC_EMAIL", "").strip(),
+        email,
         os.environ.get("NEW_FEED_URL", "").strip(),
     )
     OUTPUT.mkdir(parents=True, exist_ok=True)

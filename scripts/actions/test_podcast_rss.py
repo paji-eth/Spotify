@@ -51,6 +51,27 @@ class FeedTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             render(self.episodes, email="not an email")
 
+    def test_keep_published_contact_only_for_the_same_feed(self):
+        email = "podcast@example.org"
+        feed = rss.render_feed("paji-eth/Spotify", BASE, self.episodes, {"a": 1927}, email)
+        self.assertEqual(rss.published_contact(feed, BASE), email)
+        self.assertEqual(rss.published_contact(feed, BASE + "/copy"), "")
+        self.assertEqual(rss.published_contact(feed.replace(rss.TITLE.encode(), b"Other"), BASE), "")
+        self.assertEqual(rss.published_contact(None, BASE), "")
+        cleared = rss.render_feed("paji-eth/Spotify", BASE, self.episodes, {"a": 1927})
+        self.assertEqual(rss.published_contact(cleared, BASE), "")
+
+    def test_partial_or_conflicting_contacts_are_not_republished(self):
+        feed = rss.render_feed("paji-eth/Spotify", BASE, self.episodes, {"a": 1927},
+                               email="podcast@example.org")
+        for changed in (
+            feed.replace(b"podcast@example.org", b"other@example.org", 1),
+            feed.replace(b"webMaster", b"removed"),
+            feed.replace(b"itunes:owner", b"itunes:removed"),
+            feed.replace(b"</itunes:email>", b"</itunes:email><itunes:email>extra@example.org</itunes:email>"),
+        ):
+            self.assertEqual(rss.published_contact(changed, BASE), "")
+
     def test_tied_dates_preserve_order_and_long_durations(self):
         other = dict(ROW, id="8761331", title="second")
         name = NAME.replace("8761330", "8761331")

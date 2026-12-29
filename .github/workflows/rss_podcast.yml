@@ -39,8 +39,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NEW_FEED_URL: ${{ vars.NEW_FEED_URL }}
-          # Optional public mailbox used for podcast directory verification.
-          PODCAST_PUBLIC_EMAIL: ${{ vars.PODCAST_PUBLIC_EMAIL }}
+          # Keep the verified address only in feed.rss. Remove both contact fields to clear it.
+          PODCAST_KEEP_FEED_CONTACT: "true"
         run: |
           git fetch --no-tags --depth=1 --filter=blob:none origin gh-pages
           python scripts/actions/podcast_rss.py
